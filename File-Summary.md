@@ -1,4 +1,4 @@
-# File Summary
+=File Summary=
 This web-based implementation uses several different kinds of files:
 # HyperText Markup Language (HTML) is used for static files, including high-level entry pages, help documentation, and dialogue templates.  The application uses a subset of HTML5 to best exploit the capabilities of modern browsers.  Features of HTML5 that are not typically supported on still common browsers that do not officially support HTML5, for example IE7, are avoided.  Furthermore the syntax restrictions imposed by XHTML, such as using lower case tag names, quoting all attribute values, expressing boolean attributes in XHTML form, and always including closing tags where required by XHTML and permitted by HTML5, are followed to maximize portability and evolution.  It is particularly important that tags are properly closed in templates, as otherwise template expansion may behave unpredictably. These template files may be customized by the implementer.  The template engine presents an HTML4 document type and <head> section when the client's browser is Internet Explorer release 8 or earlier.
 # Cascading Style Sheets (CSS) style sheets.
