@@ -14,6 +14,7 @@ The implementation divides the functionality into layers:
 * The presentation is controlled using a Cascading Style Sheets (CSS) level 2 style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
 
 [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
+
 [Organization of a Page](https://github.com/jcobban/Genealogy/Organization-of-a-Page)
 
 [PHP Programming Guide](https://github.com/jcobban/Genealogy/PHP-Programming-Guide)
