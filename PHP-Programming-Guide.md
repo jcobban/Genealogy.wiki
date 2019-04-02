@@ -50,4 +50,6 @@ which causes the standard page template to expand the following element inside t
 ```
 Note that the value of $filename does not include the filetype extension .css.  Also if $filename is an array then multiple style sheet links are generated.  If the application specific script does not define an action to take for element  "otherStylesheets" then the element is removed from the generated document.
 
+Table of Contents:
+* [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
 Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
