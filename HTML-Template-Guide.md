@@ -1,6 +1,6 @@
 # HTML Template Guide
 Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page:
-* The text content of the <h1> tag is used to set the contents of the <title> tag in the <head> section.
+* The text content of the &lt;h1&gt; tag is used to set the contents of the &lt;title&gt; tag in the &lt;head&gt; section.
 * The contents of the site tree hierarchy in the page header and footer is copied from the  &lt;div id="breadcrumbs" class="hidden"&gt; tag.
 * The presentation of the layout is contained within a &lt;div class="body"&gt; which permits customizing the appearance through the common styles.css.
 * The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
