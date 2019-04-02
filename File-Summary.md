@@ -6,3 +6,5 @@ This web-based implementation uses several different kinds of files:
 4. PHP Hypertext Pre-processor (PHP) is used to construct HTML web pages and XML response documents based upon information available at the web server, particularly from the database server and HTML template files.
 5. PHP include files are used to implement core object-oriented access to objects on the database.
 6. eXtensible Markup Language (XML) or JavaScript Object Notation (JSON) is used to pass database requests and responses for both queries and updates between the Javascript code in the pages running on the client browser and the PHP code running on the web server.
+
+Next: [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
