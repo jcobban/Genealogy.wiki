@@ -8,4 +8,4 @@ The relative position of the help page within the help tree is described in the 
     </div>
 ```
 
-The body of the help text of the page should be enclosed in a <div class="help">, the appearance of which can be customized in the common styles.css.
+The body of the help text of the page should be enclosed in a &lt;div class="help"&gt;, the appearance of which can be customized in the common styles.css.
