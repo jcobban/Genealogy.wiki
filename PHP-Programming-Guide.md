@@ -7,11 +7,11 @@ In order that all of the pages on the site have a similar appearance the logical
         switch(strtolower($key))
         {		    // act on specific parameters
             case 'lang':
-    	 {
-    	     if (strlen($value) >= 2)
-    		 $lang		= strtolower(substr($value,0, 2));
-    	     break;
-    	 }
+    	    {
+    	       if (strlen($value) >= 2)
+    		    $lang		= strtolower(substr($value,0, 2));
+    	        break;
+    	    }               // lang
             // check other parameters ... 
         }		    // act on specific parameters
     }			    // loop through all parameters
