@@ -1,5 +1,6 @@
 # PHP Global Environment
-Up: [PHP Programming Guide]()
+Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
+
 The PHP scripts running on the Web Server have access to a set of services specific to the implementation: 
 ## common.inc
 The code in all of the following records, and in the PHP scripts that implement the user interface, depends upon common functionality that is implemented in the include file common.inc.  It is included in every script that provides services.  Note, however, that this script uses the services provided by several of the class definitions, so it must be included after the includes for all of the classes that are referenced by the script.  This include file takes care of the following functionality:
