@@ -5,7 +5,7 @@ In order that all of the pages on the site have a similar appearance the logical
     foreach($_GET as $key => $value)
     {					// loop through all parameters
         switch(strtolower($key))
-        {				        // act on specific parameters
+        {				// act on specific parameters
             case 'lang':
     	 {
     	     if (strlen($value) >= 2)
@@ -13,7 +13,7 @@ In order that all of the pages on the site have a similar appearance the logical
     	     break;
     	 }
             // check other parameters ... 
-        }				        // act on specific parameters
+        }				// act on specific parameters
     }			    		// loop through all parameters
 ```
 Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  So, for example, the ISO language code is merely collected here and not validated.  Note that there is not currently support for context specific language codes. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
