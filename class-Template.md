@@ -1,5 +1,7 @@
 # class Template
 
+Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
+
 The Template class provides the ability to load a model of a document into the server and then customize it by inserting information obtained from the user or from the database.  This separates the presentation of information to the client from its internal representation.  There are several reasons to do this:
 * The expertise required for doing web presentation is very different from the expertise required to design the application logic of the system.  Web presentation should be done by staff who are as close to the end user as possible using tools which facilitate this aspect of development.
 * Different environments may require different styles of presentation.  One particular case is support of internationalization.  Another is if a web-site is to be embedded within a site which already has a standard presentation.
@@ -83,3 +85,5 @@ Table of Contents:
 * [$template->switchCase($prefix, $value)]()
 * [$template->ifThenElse($expression, $thenid, $elseid)]()
 * [$template->debug]()
+
+Next: [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
