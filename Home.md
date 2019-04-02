@@ -1,5 +1,5 @@
 # Summary
-The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-, based it facilitates collaborative research.  It is therefore similar in capabilities to the systems deployed by Ancestry.com and FamilySearch.org, rather than simply being an alternative to traditional family history applications.
+The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.  It is therefore similar in capabilities to the systems deployed by Ancestry.com and FamilySearch.org, rather than simply being an alternative to traditional family history applications.
 This document describes the implementation of the product.
 ## Overview
 The implementation divides the functionality into layers:
