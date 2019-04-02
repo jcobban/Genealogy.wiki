@@ -7,3 +7,5 @@ Each script uses one or more context specific templates which define the content
 * The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
 * The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
 * For each &lt;input name=”inputname”&gt; there should be a &lt;div class="balloon" id="Helpinputname"&gt; which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including button, textarea, and select.
+
+Next: [Help-Page-Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
