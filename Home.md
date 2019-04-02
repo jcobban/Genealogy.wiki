@@ -25,4 +25,6 @@ Table of Contents:
 
 * [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Design-Guide)
 
+* [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
+
 Next [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
