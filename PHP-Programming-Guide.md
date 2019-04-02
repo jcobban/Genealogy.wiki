@@ -52,5 +52,9 @@ Note that the value of $filename does not include the filetype extension .css.  
 
 Table of Contents:
 * [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
+* [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
+* [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
+* [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
+* [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
 Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
