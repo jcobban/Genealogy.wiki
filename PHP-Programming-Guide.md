@@ -52,4 +52,5 @@ Note that the value of $filename does not include the filetype extension .css.  
 
 Table of Contents:
 * [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
+
 Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
