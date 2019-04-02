@@ -1,8 +1,8 @@
 # HTML Template Guide
 Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page:
 * The text content of the <h1> tag is used to set the contents of the <title> tag in the <head> section.
-* The contents of the site tree hierarchy in the page header and footer is copied from the  <div id="breadcrumbs" class="hidden"> tag.
-* The presentation of the layout is contained within a <div class="body"> which permits customizing the appearance through the common styles.css.
-* The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow.
+* The contents of the site tree hierarchy in the page header and footer is copied from the  &lt;div id="breadcrumbs" class="hidden"&gt; tag.
+* The presentation of the layout is contained within a &lt;div class="body"&gt; which permits customizing the appearance through the common styles.css.
+* The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
 * The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
-* For each <input name=”inputname”> there should be a <div class="balloon" id="Helpinputname"> which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including button, textarea, and select.
+* For each &lt;input name=”inputname”&gt; there should be a &lt;div class="balloon" id="Helpinputname"&gt; which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including button, textarea, and select.
