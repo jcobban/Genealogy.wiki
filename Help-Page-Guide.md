@@ -6,6 +6,6 @@ The relative position of the help page within the help tree is described in the 
       <a href="/indexHelpen.html">Home</a>: 
       <a href="/genealogyHelpen.html">Genealogy</a>: 
     </div>
-```html
+```
 
 The body of the help text of the page should be enclosed in a <div class="help">, the appearance of which can be customized in the common styles.css.
