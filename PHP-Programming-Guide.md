@@ -31,3 +31,21 @@ The header section displayed for the site can be customized in the base template
 3. The right hand column displays the logo of the site.  
 
 ![Common Page Header Appearance](https://www.jamescobban.net/Images/PageHeaderNew.png)
+
+The main section is displayed using style div.body.  The page script fills this with page-specific content by identifying the application layout for the requested language by:
+
+This code attempts to locate the language specific version of the application layout template. If there is no language specific version this code selects the default English language version and apologizes for the lack of specific support using the message from the Language record for the requested language.   On November 22, 2018 there were 12 languages with language specific apology text.  The code works even if the requested language code is not defined by the ISO standard.  See the documentation of class Language or the source code in Language.inc.  The content of the Languages table is managed by page /Canada/LanguagesEdit.php where the text of the language specific apology can be altered by authorized subscribers.
+
+![Apology for not supporting Polish](https://www.jamescobban.net/Images/PolishApology.png)
+
+If the page requires specific CSS additions then the page PHP script should include:
+```php
+$template->updateTag('otherStylesheets',
+                     array('filename'   => $filename));
+```
+which causes the standard page template to expand the following element inside the <head> tag:
+```html
+<link rel='stylesheet' type='text/css' href='$filename.css'
+            id="otherStylesheets">
+```
+Note that the value of $filename does not include the filetype extension .css.  Also if $filename is an array then multiple style sheet links are generated.  If the application specific script does not define an action to take for element  "otherStylesheets" then the element is removed from the generated document.
