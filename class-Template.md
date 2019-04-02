@@ -42,7 +42,7 @@ Classes derived from Template can define further values based upon the environme
 | CONTACTKEY | if the current page is associated with a particular record in the database, this field contains the key of that record |
 | CONTACTTABLE | if the current page is associated with a particular table in the database, this field contains the name of that table |
 | CONTACTSUBJECT |this is the subject used for messages sent to administration when the user clicks on the "Contact Author" button. |
-| BREADCRUMBS | this is a trail of breadcrumbs, consisting of a set of hyperlinks, which shows the place in the site hierarchy where the current page is located.  This is the contents of a &lt;div id='breadcrumbs'&gt'. |
+| BREADCRUMBS | this is a trail of breadcrumbs, consisting of a set of hyperlinks, which shows the place in the site hierarchy where the current page is located.  This is the contents of a &lt;div id='breadcrumbs'&gt;. |
 
 In addition the application script can apply a set of instructions controlling how a specific tag in an HTML or XML document is to be presented.  Among other services a tag can be removed, or repeated multiple times with any insertion points within the tag expanded with values specific to each copy.  See [TemplateTag::update]().
 
