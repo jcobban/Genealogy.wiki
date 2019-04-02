@@ -17,7 +17,7 @@ Table of Contents:
 
 * [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
 
-* [Organization of a Page](https://github.com/jcobban/Genealogy/Organization-of-a-Page)
+* [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
 
 * [PHP Programming Guide](https://github.com/jcobban/Genealogy/PHP-Programming-Guide)
 
