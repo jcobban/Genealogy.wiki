@@ -1,7 +1,7 @@
 # HTML Template Guide
-Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page:
+Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page.  A template is a file using HTML5 syntax. Aside from the "page" and "dialog" templates, which define the common portions of a page and therefore are a complete HTML document, including the DOCTYPE comment, the &lt;html&gt; tag, the &lt;head&gt; tag, and the &lt;body&gt; tag, most templates only contain the portion of the document that is inserted into the &lt;main&gt; tag.  When the application specific template is inserted into the base page tag:
 * The text content of the &lt;h1&gt; tag is used to set the contents of the &lt;title&gt; tag in the &lt;head&gt; section.
-* The contents of the site tree hierarchy in the page is copied from the  &lt;div id="breadcrumbs" class="hidden"&gt; tag into the division which is displayed when the user clicks on the menu button.
+* The contents of the site tree hierarchy in the page are copied from the  &lt;div id="breadcrumbs" class="hidden"&gt; tag into the division which is displayed when the user clicks on the menu button.
 * Any link to a help page that is in the &lt;h1&gt; tag is  copied to the division which is displayed when the user clicks on the menu button.
 * The presentation of the layout is contained within a &lt;div class="body"&gt; which permits customizing the appearance through CSS.
 * The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
