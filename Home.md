@@ -25,7 +25,7 @@ Table of Contents:
 
 * [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
 
-* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Design-Guide)
+* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
 
 * [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
 
