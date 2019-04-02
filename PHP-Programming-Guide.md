@@ -43,7 +43,7 @@ If the page requires specific CSS additions then the page PHP script should incl
 $template->updateTag('otherStylesheets',
                      array('filename'   => $filename));
 ```
-which causes the standard page template to expand the following element inside the <head> tag:
+which causes the standard page template to expand the following element inside the &lt;head&gt; tag:
 ```html
 <link rel='stylesheet' type='text/css' href='$filename.css'
             id="otherStylesheets">
