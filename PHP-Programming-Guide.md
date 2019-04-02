@@ -29,3 +29,4 @@ The header section displayed for the site can be customized in the base template
 2. The next column is reserved for advertising.
 3. If there is sufficient room then social media links are displayed.
 3. The right hand column displays the logo of the site.  
+![Common Page Header Appearance](https://www.jamescobban.net/Images/PageHeaderNew.png)
