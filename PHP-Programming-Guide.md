@@ -9,7 +9,7 @@ In order that all of the pages on the site have a similar appearance the logical
             case 'lang':
     	    {
     	       if (strlen($value) >= 2)
-    		    $lang		= strtolower(substr($value,0, 2));
+    		    $lang	= strtolower(substr($value,0, 2));
     	        break;
     	    }               // lang
             // check other parameters ... 
