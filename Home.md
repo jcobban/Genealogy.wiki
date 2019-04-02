@@ -3,10 +3,10 @@ The product implements web access to a family history research system that combi
 This document describes the implementation of the product.
 ## Overview
 The implementation divides the functionality into layers:
-    * The database server provides the standard Structured Query Language (SQL) command interface to a relational database.  The current implementation uses the MySQL server© or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
-    * Access to the SQL database is mediated by the PHP Data Objects (PDO) software layer to hide as many of the implementation dependent features of the SQL server as possible from the application.
-    * PHP Hypertext Pre-processor (PHP) is used to define an object-oriented interface to the database.  This layer ensures that the logical consistency of the database records is maintained.  In addition it ensures that the syntax of SQL commands is valid for the server being used and in most cases uses only syntax defined by the SQL standard.
-    * Database query and update requests are exchanged between the browser and the web server using eXtended Markup Language (XML) documents or JavaScript Object Notation (JSON documents using Asynchronous Javascript and XML (AJAX) techniques.
-    * The client browser presents the user interface based on HyperText Markup Language (HTML) version 5 documents constructed by the PHP layer using HTML templates.
-    * Dynamic web page functionality is implemented using Javascript (ECMAscript/JScript).  
-    * The presentation is controlled using a Cascading Style Sheets (CSS) level 2 style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
+* The database server provides the standard Structured Query Language (SQL) command interface to a relational database.  The current implementation uses the MySQL server© or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
+* Access to the SQL database is mediated by the PHP Data Objects (PDO) software layer to hide as many of the implementation dependent features of the SQL server as possible from the application.
+* PHP Hypertext Pre-processor (PHP) is used to define an object-oriented interface to the database.  This layer ensures that the logical consistency of the database records is maintained.  In addition it ensures that the syntax of SQL commands is valid for the server being used and in most cases uses only syntax defined by the SQL standard.
+* Database query and update requests are exchanged between the browser and the web server using eXtended Markup Language (XML) documents or JavaScript Object Notation (JSON documents using Asynchronous Javascript and XML (AJAX) techniques.
+* The client browser presents the user interface based on HyperText Markup Language (HTML) version 5 documents constructed by the PHP layer using HTML templates.
+* Dynamic web page functionality is implemented using Javascript (ECMAscript/JScript).  
+* The presentation is controlled using a Cascading Style Sheets (CSS) level 2 style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
