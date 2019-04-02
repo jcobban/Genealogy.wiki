@@ -62,7 +62,7 @@ It is recommended to include these at the bottom of the file because scripts are
 * Placing scripts at the bottom of the template file ensures these scripts have access to the DOM for all of the tags defined in the template file prior to the &lt;script&gt; tag.  Otherwise the scripts would have to define a method to be called once the entire DOM is loaded and only examine the DOM from that function.
 * Placing script includes at the bottom also speeds up the presentation of the page because the browser does not have to wait for the scripts to be loaded before starting to display the body of the page. 
 
-==Alternate Syntax
+## Alternate Syntax
 The template engine supports an alternate syntax for defining insertion points, enclosing them between double braces.  In this syntax “{{name}}” has the same behavior as “$name” in the PHP style.  The two formats cannot be mixed in the same template file.
 
 Table of Contents:
