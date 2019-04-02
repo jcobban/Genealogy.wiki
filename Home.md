@@ -12,3 +12,5 @@ The implementation divides the functionality into layers:
 * The client browser presents the user interface based on HyperText Markup Language (HTML) version 5 documents constructed by the PHP layer using HTML templates.
 * Dynamic web page functionality is implemented using Javascript (ECMAscript/JScript).  
 * The presentation is controlled using a Cascading Style Sheets (CSS) level 2 style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
+
+[File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
