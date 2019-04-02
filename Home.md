@@ -19,10 +19,10 @@ Table of Contents:
 
 * [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
 
-* [PHP Programming Guide](https://github.com/jcobban/Genealogy/PHP-Programming-Guide)
+* [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
-* [Javascript Programming Guide](https://github.com/jcobban/Genealogy/Javascript-Programming-Guide)
+* [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
 
-* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/HTML-Template-Design-Guide)
+* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Design-Guide)
 
 Next [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
