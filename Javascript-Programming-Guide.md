@@ -19,3 +19,5 @@ element.checkfunc = checkXxxxx;
 The checkXxxxx functions are called by the onchange method.   These functions add the class “error” if they fail and remove it if they succeed.  The class “error” changes the text color to red.   There is a set of common check functions in /jscripts/CommonForm.js which can be used as a model to create custom validation routines.
 
 As an alternative to using the standard alert function, whose appearance and position cannot be customized, this script should use  popupAlert.  This uses a template in the common page template and positions the popup relative to a specific element on the page.
+
+[Next: HTML Template Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
