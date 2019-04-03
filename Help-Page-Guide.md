@@ -9,3 +9,5 @@ The relative position of the help page within the help tree is described in the 
 ```
 
 The body of the help text of the page should be enclosed in a &lt;div class="help"&gt;, the appearance of which can be customized in the common styles.css.
+
+Next: [Home](https://github.com/jcobban/Genealogy/wiki/)
