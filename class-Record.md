@@ -1,49 +1,52 @@
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This is a base class that implements common functionality used by all database record classes.
+This is a base class that implements common functionality used by all database record classes. In particular:
+
+* The value of a column within a record is read and modified by using subscripts, as if it is an array, with the invisible logic maintaining the logical integrity of the database.
+* The database is updated by $record->save() which takes care of details such as whether the UPDATE or INSERT command is required.
 
 ## Table of Contents
-* new Record($dbrow, $newTable)
-* $record->getInfo()
-* Record::getInformation()
-* $record->getTableName()
-* $record->getId()
-* $record->getName($options)
-* $record->isExisting()
-* $record->setTemplate($template)
-* $record->setGetModeHTML($newvalue)
-* record->get($field)
-* $record->set($field, $value)
-* $record->isOwner()
-* $record->addOwner($username)
-* $record->getErrors()
-* $record->dump($label)
-* $record->postUpdate($xml)
-* $record->save($xml)
-* $record->changed()
-* $record->delete($xml)
-* $record->toXml($top, $print, $options)
-* $record->toJson($print, $options)
-* $record->log($cmd, $parms)
-* Record::slog($cmd, $parms, $key, $before, $after)
-* Record::getRealFieldName($fldname)
-* foreach($record as $fieldname => $value)
-* $record[$fieldName]
-* $record->offsetExists($field)
-* $record->offsetGet($field)
-* $record->offsetSet($field,$value)
-* $record->offsetUnset($field)
-* $record->row
-* $record->changed
-* $record->former
-* $record->extras
-* $record->needInsert
-* $record->table
-* $record->prime
-* $record->msg
-* static Record::$initRow
-* static Record::$translate
-* static Record::$defaultOrder
-* debugPrepQuery($sqlCmd, $sqlParms)
+* [new Record($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-Record)
+* [$record->getInfo()](https://github.com/jcobban/Genealogy/wiki/Record::getInfo)
+* [Record::getInformation()](https://github.com/jcobban/Genealogy/wiki/Record::getInformation)
+* [$record->getTableName()](https://github.com/jcobban/Genealogy/wiki/Record::getTableName)
+* [$record->getId()](https://github.com/jcobban/Genealogy/wiki/Record::getId)
+* [$record->getName($options)](https://github.com/jcobban/Genealogy/wiki/Record::getName)
+* [$record->isExisting()](https://github.com/jcobban/Genealogy/wiki/Record::isExisting)
+* [$record->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Record::setTemplate)
+* [$record->setGetModeHTML($newvalue)](https://github.com/jcobban/Genealogy/wiki/Record::setGetModeHTML)
+* [record->get($field)](https://github.com/jcobban/Genealogy/wiki/Record::get)
+* [$record->set($field, $value)](https://github.com/jcobban/Genealogy/wiki/Record::set)
+* [$record->isOwner()](https://github.com/jcobban/Genealogy/wiki/Record::isOwner)
+* [$record->addOwner($username)](https://github.com/jcobban/Genealogy/wiki/Record::addOwner)
+* [$record->getErrors()](https://github.com/jcobban/Genealogy/wiki/Record::getErrors)
+* [$record->dump($label)](https://github.com/jcobban/Genealogy/wiki/Record::dump)
+* [$record->postUpdate($xml)](https://github.com/jcobban/Genealogy/wiki/Record::postUpdate)
+* [$record->save($xml)](https://github.com/jcobban/Genealogy/wiki/Record::save)
+* [$record->changed()](https://github.com/jcobban/Genealogy/wiki/Record::changed)
+* [$record->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Record::delete)
+* [$record->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toXml)
+* [$record->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toJson)
+* [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log)
+* [Record::slog($cmd, $parms, $key, $before, $after)](https://github.com/jcobban/Genealogy/wiki/Record::slog)
+* [Record::getRealFieldName($fldname)](https://github.com/jcobban/Genealogy/wiki/Record::getRealFieldName)
+* [foreach($record as $fieldname => $value)](https://github.com/jcobban/Genealogy/wiki/Record::foreach)
+* [$record[$fieldName]](https://github.com/jcobban/Genealogy/wiki/Record::subscripts)
+* [$record->offsetExists($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetExists)
+* [$record->offsetGet($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetGet)
+* [$record->offsetSet($field,$value)](https://github.com/jcobban/Genealogy/wiki/Record::offsetSet)
+* [$record->offsetUnset($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetUnset)
+* [$record->row](https://github.com/jcobban/Genealogy/wiki/Record::row)
+* [$record->changed](https://github.com/jcobban/Genealogy/wiki/Record::changed)
+* [$record->former](https://github.com/jcobban/Genealogy/wiki/Record::former)
+* [$record->extras](https://github.com/jcobban/Genealogy/wiki/Record::extras)
+* [$record->needInsert](https://github.com/jcobban/Genealogy/wiki/Record::needInsert)
+* [$record->table](https://github.com/jcobban/Genealogy/wiki/Record::table)
+* [$record->prime](https://github.com/jcobban/Genealogy/wiki/Record::prime)
+* [$record->msg](https://github.com/jcobban/Genealogy/wiki/Record::msg)
+* [static Record::$initRow](https://github.com/jcobban/Genealogy/wiki/Record::$initRow)
+* [static Record::$translate](https://github.com/jcobban/Genealogy/wiki/Record::$translate)
+* [static Record::$defaultOrder](https://github.com/jcobban/Genealogy/wiki/Record::$defaultOrder)
+* [debugPrepQuery($sqlCmd, $sqlParms)](https://github.com/jcobban/Genealogy/wiki/debugPrepQuery)
 
 Next: [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
