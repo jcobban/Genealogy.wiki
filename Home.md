@@ -1,10 +1,13 @@
 # Summary
-The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.  It is therefore similar in capabilities to the systems deployed by Ancestry.com and FamilySearch.org, rather than simply being an alternative to traditional family history applications.
-This document describes the implementation of the product.
+The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.
 
-One feature is that the normal view of a family within the tree is as a human-oriented report. That is the display is made to look as much like a page from a published family tree, with an anecdotal style presentation of the facts about the individuals, footnotes, and a bibliography. This presentation is highly dynamic, however, compared to other systems because almost every piece of information is either defined as a hyperlink, or displays information in a pop-up if the mouse hovers over the information.  The site can therefore be used as an alternative to publishing a traditional hard-copy family history, with the advantage that the site enforces privacy rules based upon who is looking at the history. For example no information is displayed about individuals who are less than 105 years old unless the current user is identified as a close relative.
+This product addresses several weaknesses of existing genealogical tools.
 
-A separate data-entry view is used to edit the family tree.
+Most existing products, even the mass genealogical websites, focus primarily on individual research.  This results in massive duplication of effort.  Information on a particular individual may exist in thousands of separate family trees, each maintained by an individual, with only inefficient tools for collaboration.  This tool supports creating multiple trees, but each individual person exists only once as a record even if part of multiple trees.
+
+The normal view of a family within the tree is as a human-oriented report. That is the display is made to look as much like a page from a published family tree, with an anecdotal style presentation of the facts about the individuals, footnotes, and a bibliography. This presentation is highly dynamic, however, compared to other systems because almost every piece of information is either defined as a hyperlink, or displays information in a pop-up if the mouse hovers over the information.  The site can therefore be used as an alternative to publishing a traditional hard-copy family history, with the advantage that the site enforces privacy rules based upon who is looking at the history. For example no information is displayed about individuals who are less than 105 years old unless the current user is identified as a close relative.  A separate data-entry view is used to edit the family tree.
+
+This site measures the completeness of research by tracking what percentage of each original source has been referenced by citations from the family tree.  This also means that when you examine the transcription of a source document you can see which individuals in the family tree are documented by that document.
 
 ## Overview
 The implementation divides the functionality into layers:
