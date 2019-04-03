@@ -31,6 +31,19 @@ where the template file identified by $popupsFileName contains:
       </p>
     </form>
 ```
-This defines a dialog which is displayed at run-time by JavaScript.  If this file were included before text substitutions were made all of the run-time insertions would disappear.
+This defines a dialog which is displayed at run-time by JavaScript.  If this file were included before text substitutions were made all of the run-time insertions would disappear.  The alternative is to escape the dollar signs which must be preserved until run-time:
+```html
+    <!-- select matching names dialog -->
+    <form name='idirChooserForm\$sub' id='idirChooserForm\$sub'>
+      <p class='label'>\$surname, \$givenname born \$birthyear
+      <p>
+      <select name='chooseIdir' id='chooseIdir\$sub' size='5'>
+        <option value='0'>Choose from the following partial matches:</option>
+      </select>
+      <p>
+        <button type='button' id='choose\$line'>Cancel</button>
+      </p>
+    </form>
+```
 
 Next: [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/Template::set)
