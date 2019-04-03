@@ -27,7 +27,7 @@ where the template file identified by $popupsFileName contains:
         <option value='0'>Choose from the following partial matches:</option>
       </select>
       <p>
-        <button type='button' id='choose$line'>Cancel</button>
+        <button type='button' id='choose$sub'>Cancel</button>
       </p>
     </form>
 ```
@@ -41,7 +41,7 @@ This defines a dialog which is displayed at run-time by JavaScript.  If this fil
         <option value='0'>Choose from the following partial matches:</option>
       </select>
       <p>
-        <button type='button' id='choose\$line'>Cancel</button>
+        <button type='button' id='choose\$sub'>Cancel</button>
       </p>
     </form>
 ```
