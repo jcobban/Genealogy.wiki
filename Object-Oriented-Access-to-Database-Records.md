@@ -9,7 +9,7 @@ The family tree database functionality uses the following tables:
 | tblAR | Address/Repository List | [Address](https://github.com/jcobban/Genealogy/wiki/class-Address) |
 | tblBP | Picture Location Path List | |
 | tblBR | Picture/Video/Sound List | [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture) |
-| tblCP | Child to Parent Relationship | |
+| tblCP | Child to Parent Relationship | Does not support i18n |
 | tblCR | Child Table, links children to parents | [Child](https://github.com/jcobban/Genealogy/wiki/class-Child) |
 | tblCS | Child Statuses | Does not support i18n | 
 | tblDM | Don't Merge List, Ids of two individuals | [DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry) | 
@@ -21,7 +21,7 @@ The family tree database functionality uses the following tables:
 | tblIR | Individuals | [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) | 
 | tblLR | Locations | [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) | 
 | tblMR | Marriages | [Family](https://github.com/jcobban/Genealogy/wiki/class-Family) | 
-| tblMS | Marriage Statuses | | 
+| tblMS | Marriage Statuses | Does not support i18n | 
 | tblNR | Surnames | [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname) | 
 | tblNX | Alternate Names | [Name](https://github.com/jcobban/Genealogy/wiki/class-Source) | 
 | tblST | Source Types | Does not support i18n | 
@@ -37,50 +37,116 @@ The design of these tables is ultimately derived from the tables maintained by t
 
 To these are added several tables for managing access by multiple users to a shared resource.
 
-| Table | Description | Class |
-| ----- | ----------- | ----- |
-| Users | Users authorized to update the family tree database | User on page 107 |
+|   Table --|  Description | Class |
+| --------- | ------------ | ----- |
+| Users     | Users authorized to update the family tree database | User on page 107 |
 | RecOwners | Track users who have the authority to update specific records in the database. | RecOwner |
-| Blogs | Record blog entries applying to any table record | Blog |
-| SqlLog | Log SQL updates to trace and permit backing out. | record->log |
+| Blogs     | Record blog entries applying to any table record | Blog |
+| SqlLog    | Log SQL updates to trace and permit backing out. | record->log |
 
 Another group of tables are added to manage transcriptions of original sources:
 
 | Table | Description | Class |
 | ----- | ----------- | ----- |
-| CemeteryData | Cemetery transcription data |  |
-| Census1831 | 1831 Census of Lower Canada (Quebec) | CensusLine |
-| Census1851 | 1851 Imperial Census transcription | CensusLine |
-| Census1861 | 1861 Imperial Census transcription | CensusLine |
-| Census1871 | 1871 Census of Canada transcription | CensusLine |
-| Census1881 | 1881 Census of Canada transcription | CensusLine |
-| Census1891  | 1891 Census of Canada transcription | CensusLine |
-| Census1901 | 1901 Census of Canada transcription | CensusLine |
-| Census1906 | 1906 Census of Canada Prairie Provinces transcription | CensusLine |
-| Census1911 | 1911 Census of Canada transcription | CensusLine |
-| Census1916 | 1916 Census of Canada Prairie Provinces transcription | CensusLine |
-| Census1921 | 1921 Census of Canada transcription | CensusLine |
-| Censuses | Information on censuses | Census |
-| Concessions | Information on Concessions | Concession |
-| Counties | Information on Counties for vital statistics | County |
-| Countries | Information on Countries | Country |
-| Languages | Information on Languages | Language |
-| CountyMarriageReports            | County Marriage Reports | CountyMarriageReport |
+| CemeteryData  | Cemetery transcription data |  |
+| Census1831    | 1831 Census of Lower Canada (Quebec) | CensusLine |
+| Census1851    | 1851 Imperial Census transcription | CensusLine |
+| Census1861    | 1861 Imperial Census transcription | CensusLine |
+| Census1871    | 1871 Census of Canada transcription | CensusLine |
+| Census1881    | 1881 Census of Canada transcription | CensusLine |
+| Census1891    | 1891 Census of Canada transcription | CensusLine |
+| Census1901    | 1901 Census of Canada transcription | CensusLine |
+| Census1906    | 1906 Census of Canada Prairie Provinces transcription | CensusLine |
+| Census1911    | 1911 Census of Canada transcription | CensusLine |
+| Census1916    | 1916 Census of Canada Prairie Provinces transcription | CensusLine |
+| Census1921    | 1921 Census of Canada transcription | CensusLine |
+| Censuses      | Information on censuses | Census |
+| Concessions   | Information on Concessions | Concession |
+| Counties      | Information on Counties for vital statistics | County |
+| Countries     | Information on Countries | Country |
+| Languages     | Information on Languages | Language |
+| CountyMarriageReports | County Marriage Reports | CountyMarriageReport |
 | CountyMarriages  | County Marriage transcriptions| CountyMarriage |
-| Deaths | Death registration transcriptions | Death |
-| Districts | Information on Census Districts | District |
-| SubDistricts | Census Sub-District information | SubDistrict |
-| Pages | Census page information | Page |
+| Deaths        | Death registration transcriptions | Death |
+| Districts     | Information on Census Districts | District |
+| SubDistricts  | Census Sub-District information | SubDistrict |
+| Pages         | Census page information | Page |
 | FieldComments | Field Comments | FieldComment |
-| Domains | Information on sub-national administrative domains for vital statistics | Domain |
-| Births | Transcription of Birth registrations | Birth |
-| Marriages | Marriage transcriptions | Marriage |
-| MarriageIndi | Information on participants in a marriage including the groom, bride, minister, and witnesses | Marriage |
-| MethodistBaptisms      | Wesleyan Methodist Baptism transcriptions | MethodistBaptism |
-| Ocfa | Ontario Cemetery Finding Aid copy | Ocfa |
+| Domains       | Information on sub-national administrative domains for vital statistics | Domain |
+| Births        | Transcription of Birth registrations | Birth |
+| Marriages     | Marriage transcriptions | Marriage |
+| MarriageIndi  | Information on participants in a marriage including the groom, bride, minister, and witnesses | Marriage |
+| MethodistBaptisms | Wesleyan Methodist Baptism transcriptions | MethodistBaptism |
+| Ocfa          | Ontario Cemetery Finding Aid copy | Ocfa |
 | OcfaTownships | Townships found in OCFA | 
-| Townships | Township information for vital statistics | Township |
+| Townships     | Township information for vital statistics | Township |
 
 Access to these tables by PHP web page generation scripts is normally through class definitions residing in a portion of the file system on the web server that is not accessible to client browsers.  The base class for all of these table implementations is [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).  
 
 To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the class RecordSet is defined, from which in a few cases it is necessary to define classes that extend the base functionality.  See [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet).
+
+## Table of Contents
+* [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
+* [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
+* [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
+* [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
+* [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)
+* [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
+* [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+* [class Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog)
+* [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census)
+* [class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine)
+* [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet)
+* [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
+* [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
+* [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
+* [class CitationSet](https://github.com/jcobban/Genealogy/wiki/class-CitationSet)
+* [class Concession](https://github.com/jcobban/Genealogy/wiki/class-Concession)
+* [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
+* [class CountryName](https://github.com/jcobban/Genealogy/wiki/class-CountryName)
+* [class County](https://github.com/jcobban/Genealogy/wiki/class-County)
+* [class CountyMarriage](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriage)
+* [class CountyMarriageReport](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageReport)
+* [class CountyMarriageReportSet](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageReportSet)
+* [class CountyMarriageSet](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageSet)
+* [class CountySet](https://github.com/jcobban/Genealogy/wiki/class-CountySet)
+* [class Death](https://github.com/jcobban/Genealogy/wiki/class-Death)
+* [class District](https://github.com/jcobban/Genealogy/wiki/class-District)
+* [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)
+* [class DomainSet](https://github.com/jcobban/Genealogy/wiki/class-DomainSet)
+* [class DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry)
+* [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
+* [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
+* [class EventType](https://github.com/jcobban/Genealogy/wiki/class-EventType)
+* [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
+* [class FieldComment](https://github.com/jcobban/Genealogy/wiki/class-FieldComment)
+* [class GraveStone](https://github.com/jcobban/Genealogy/wiki/class-GraveStone)
+* [class Language](https://github.com/jcobban/Genealogy/wiki/class-Language)
+* [class LegacyHeader](https://github.com/jcobban/Genealogy/wiki/class-LegacyHeader)
+* [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
+* [class Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage)
+* [class MarriageParticipant](https://github.com/jcobban/Genealogy/wiki/class-MarriageParticipant)
+* [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
+* [class MethodistBaptism](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptism)
+* [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
+* [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname)
+* [class Ocfa](https://github.com/jcobban/Genealogy/wiki/class-Ocfa)
+* [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page)
+* [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
+* [class Participant](https://github.com/jcobban/Genealogy/wiki/class-Participant)
+* [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+* [class PersonSet](https://github.com/jcobban/Genealogy/wiki/class-PersonSet)
+* [class Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture)
+* [class RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner)
+* [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source)
+* [class SubDistrict](https://github.com/jcobban/Genealogy/wiki/class-SubDistrict)
+* [class SubDistrictSet](https://github.com/jcobban/Genealogy/wiki/class-SubDistrictSet)
+* [class Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname)
+* [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)
+* [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)
+* [class Township](https://github.com/jcobban/Genealogy/wiki/class-Township)
+* [class TownshipSet](https://github.com/jcobban/Genealogy/wiki/class-TownshipSet)
+* [class User](https://github.com/jcobban/Genealogy/wiki/class-User)
+* [class UserSet](https://github.com/jcobban/Genealogy/wiki/class-UserSet)
+
+Next: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
