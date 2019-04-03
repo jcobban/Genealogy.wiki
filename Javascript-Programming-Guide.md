@@ -1,4 +1,7 @@
 # Javascript Programming Guide
+
+Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
+
 The dynamic functionality of the page is implemented in the file “pageName.js” in the same directory folder as the PHP script.
 
 Common functionality for all pages is defined in the function commonInit in /jscripts/util.js
