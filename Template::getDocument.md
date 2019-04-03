@@ -2,7 +2,7 @@
 
 Up: [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
 
-This method is used to obtain the instance of TemplateTag that is the top of the Document Object Model.  From there you can use methods of the TemplateTag class to traverse the DOM and perform actions on the individual tags.  For example:
+This method is used to obtain the instance of TemplateTag that is the top of the Document Object Model.  From there you can use methods of the TemplateTag class to traverse the DOM and perform actions on the individual tags.  It is roughly equivalent to the Javascript document object. For example:
 ```php
 $warn		.= $template‑>getDocument()‑>show();
 ```
