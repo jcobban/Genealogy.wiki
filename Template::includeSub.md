@@ -32,3 +32,5 @@ where the template file identified by $popupsFileName contains:
     </form>
 ```
 This defines a dialog which is displayed at run-time by JavaScript.  If this file were included before text substitutions were made all of the run-time insertions would disappear.
+
+Next: [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/Template::set)
