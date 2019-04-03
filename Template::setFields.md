@@ -8,7 +8,7 @@ This method has one parameter:
 
 | parameter | description |
 | --------- | ----------- |
-| $array | an associative array defining multiple marker/value pairs or an instance of class Record. |
+| $array    | an associative array defining multiple marker/value pairs or an instance of class Record. |
 
 For example:
 ```php
@@ -16,6 +16,6 @@ $person	= new Person($parms);
 $person['special']	= 'special';
 $template->setFields($person);
 ```
-initializes substitutions for every field in the object as well as the temporary field name "special".  This method is not currently used by any of the production code. It exists primarily because the function was already defined in the original implementation of Template that was used as the basis, although in fact there was a bug in the method setFields in that original implementation.  For most of the situations where you would be tempted to use this method it is recommended to use $template‑>updateTag('id',$record) or $templateTag‑>update($record) because with those functions the substitution name match ignores the case. 
+initializes substitutions for every field in the object as well as the temporary field name "special".  This method is not currently used by any of the production code. It exists primarily because the function was already defined in the original implementation of Template that was used as the basis, although in fact there was a bug in the method setFields in that original implementation.  For most of the situations where you would be tempted to use this method it is recommended to use `$template['id']->update($record)` or `$templateTag‑>update($record)` because with TemplateTag::update the substitution name match ignores the case. 
 
 Next: [$template->updateTag($elementid, $modifier)](https://github.com/jcobban/Genealogy/wiki/Template::updateTag)
