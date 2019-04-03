@@ -5,17 +5,18 @@ This document describes the implementation of the product.
 One feature is that the normal view of a family within the tree is as a human-oriented report. That is the display is made to look as much like a page from a published family tree, with an anecdotal style presentation of the facts about the individuals, footnotes, and a bibliography. This presentation is highly dynamic, however, compared to other systems because almost every piece of information is either defined as a hyperlink, or displays information in a pop-up if the mouse hovers over the information.  The site can therefore be used as an alternative to publishing a traditional hard-copy family history, with the advantage that the site enforces privacy rules based upon who is looking at the history. For example no information is displayed about individuals who are less than 105 years old unless the current user is identified as a close relative.
 
 A separate data-entry view is used to edit the family tree.
+
 ## Overview
 The implementation divides the functionality into layers:
-* The database server provides the standard Structured Query Language (SQL) command interface to a relational database.  The current implementation uses the MySQL server© or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
+* The database server provides the standard [Structured Query Language (SQL)](https://en.wikipedia.org/wiki/SQL) command interface to a relational database.  The current implementation uses the MySQL© server or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
 * Access to the SQL database is mediated by the PHP Data Objects (PDO) software layer to hide as many of the implementation dependent features of the SQL server as possible from the application.
-* PHP Hypertext Pre-processor (PHP) is used to define an object-oriented interface to the database.  This layer ensures that the logical consistency of the database records is maintained.  In addition it ensures that the syntax of SQL commands is valid for the server being used and in most cases uses only syntax defined by the SQL standard.
+* [PHP Hypertext Pre-processor (PHP)](https://www.php.net/) is used to define an object-oriented interface to the database.  This layer ensures that the logical consistency of the database records is maintained.  In addition it ensures that the syntax of SQL commands is valid for the server being used and in most cases uses only syntax defined by the SQL standard.
 * Database query and update requests are exchanged between the browser and the web server using eXtended Markup Language (XML) documents or JavaScript Object Notation (JSON documents using Asynchronous Javascript and XML (AJAX) techniques.
-* The client browser presents the user interface based on HyperText Markup Language (HTML) version 5 documents constructed by the PHP layer using HTML templates.
-* Dynamic web page functionality is implemented using Javascript (ECMAscript/JScript).  
-* The presentation is controlled using a Cascading Style Sheets (CSS) level 2 style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
+* The client browser presents the user interface based on [HyperText Markup Language (HTML) version 5](https://html.spec.whatwg.org/multipage/) documents constructed by the PHP layer using HTML templates.
+* Dynamic web page functionality is implemented using [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ECMAscript/JScript).  
+* The presentation is controlled using a [Cascading Style Sheets level 2 (CSS2)](https://www.w3.org/TR/CSS2/) style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
 
-Table of Contents:
+# Table of Contents:
 
 * [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
 
