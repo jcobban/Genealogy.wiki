@@ -1,6 +1,7 @@
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
 This is a class that extends Record to implement common functionality used by all database record classes that can have dependent instances of the class LegacyPicture.  Those classes are as follows, with the indicated default picture type:
+
 | Table | External  | Default Picture Type     |
 | ----- | --------  | ------------------------ |
 | tblAR | Addresses | Picture::IDTYPEAddress   |
