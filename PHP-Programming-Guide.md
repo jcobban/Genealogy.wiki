@@ -1,4 +1,7 @@
 # PHP Programming Guide
+
+Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
+
 This section of the documentation describes how to write a PHP script to display an application specific page.
 In order that all of the pages on the site have a similar appearance the logical structure of the common header portion is implemented by a common template.  One of the objectives of using a template is to support communicating with users in their language of choice.  The preferred language of communication is identified to the application by the parameter lang, whether passed in the URL for requests which do not alter the state of the database, or as the value of a field passed by method=POST for requests which do alter the database.  The value of this attribute is the ISO 639-1 2-character language code. Therefore the script must have obtained the value of this parameter before invoking the template engine.  Since most scripts have other parameters all of the parameter values are typically collected by code which looks like:
 ```php
