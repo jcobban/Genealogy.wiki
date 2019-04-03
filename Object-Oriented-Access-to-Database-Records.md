@@ -39,47 +39,47 @@ To these are added several tables for managing access by multiple users to a sha
 
 |   Table --|  Description | Class |
 | --------- | ------------ | ----- |
-| Users     | Users authorized to update the family tree database | User on page 107 |
-| RecOwners | Track users who have the authority to update specific records in the database. | RecOwner |
-| Blogs     | Record blog entries applying to any table record | Blog |
-| SqlLog    | Log SQL updates to trace and permit backing out. | record->log |
+| Users     | Users authorized to update the family tree database | [User](https://github.com/jcobban/Genealogy/wiki/class-User) |
+| RecOwners | Track users who have the authority to update specific records in the database. | [RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner) |
+| Blogs     | Record blog entries applying to any table record | [Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog) |
+| SqlLog    | Log SQL updates to trace and permit backing out. | Record::log |
 
 Another group of tables are added to manage transcriptions of original sources:
 
-| Table | Description | Class |
-| ----- | ----------- | ----- |
-| CemeteryData  | Cemetery transcription data |  |
-| Census1831    | 1831 Census of Lower Canada (Quebec) | CensusLine |
-| Census1851    | 1851 Imperial Census transcription | CensusLine |
-| Census1861    | 1861 Imperial Census transcription | CensusLine |
-| Census1871    | 1871 Census of Canada transcription | CensusLine |
-| Census1881    | 1881 Census of Canada transcription | CensusLine |
-| Census1891    | 1891 Census of Canada transcription | CensusLine |
-| Census1901    | 1901 Census of Canada transcription | CensusLine |
-| Census1906    | 1906 Census of Canada Prairie Provinces transcription | CensusLine |
-| Census1911    | 1911 Census of Canada transcription | CensusLine |
-| Census1916    | 1916 Census of Canada Prairie Provinces transcription | CensusLine |
-| Census1921    | 1921 Census of Canada transcription | CensusLine |
-| Censuses      | Information on censuses | Census |
-| Concessions   | Information on Concessions | Concession |
-| Counties      | Information on Counties for vital statistics | County |
-| Countries     | Information on Countries | Country |
-| Languages     | Information on Languages | Language |
-| CountyMarriageReports | County Marriage Reports | CountyMarriageReport |
-| CountyMarriages  | County Marriage transcriptions| CountyMarriage |
-| Deaths        | Death registration transcriptions | Death |
-| Districts     | Information on Census Districts | District |
-| SubDistricts  | Census Sub-District information | SubDistrict |
-| Pages         | Census page information | Page |
-| FieldComments | Field Comments | FieldComment |
-| Domains       | Information on sub-national administrative domains for vital statistics | Domain |
+|     Table     | Description                          | Class |
+| ------------- | ------------------------------------ | ----- |
 | Births        | Transcription of Birth registrations | Birth |
-| Marriages     | Marriage transcriptions | Marriage |
-| MarriageIndi  | Information on participants in a marriage including the groom, bride, minister, and witnesses | Marriage |
-| MethodistBaptisms | Wesleyan Methodist Baptism transcriptions | MethodistBaptism |
-| Ocfa          | Ontario Cemetery Finding Aid copy | Ocfa |
-| OcfaTownships | Townships found in OCFA | 
-| Townships     | Township information for vital statistics | Township |
+| CemeteryData  | Cemetery transcription data          |       |
+| Census1831    | 1831 Census of Lower Canada (Quebec) | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1851    | 1851 Imperial Census transcription   | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1861    | 1861 Imperial Census transcription   | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1871    | 1871 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1881    | 1881 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1891    | 1891 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1901    | 1901 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1906    | 1906 Census of Canada Prairie Provinces transcription | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1911    | 1911 Census of Canada transcription  |  [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1916    | 1916 Census of Canada Prairie Provinces transcription | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Census1921    | 1921 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
+| Censuses      | Information on censuses              | [Census](https://github.com/jcobban/Genealogy/wiki/class-Census) |
+| Concessions   | Information on Concessions           | [Concession](https://github.com/jcobban/Genealogy/wiki/class-Concession) |
+| Counties      | Information on Counties for vital statistics | [County](https://github.com/jcobban/Genealogy/wiki/class-County) |
+| Countries     | Information on Countries             | [Country](https://github.com/jcobban/Genealogy/wiki/class-Country) |
+| CountyMarriageReports | County Marriage Reports      | [CountyMarriageReport](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageReport) |
+| CountyMarriages  | County Marriage transcriptions    | [CountyMarriage](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriage) |
+| Deaths        | Death registration transcriptions    | [Death](https://github.com/jcobban/Genealogy/wiki/class-Death) |
+| Districts     | Information on Census Districts      | [District](https://github.com/jcobban/Genealogy/wiki/class-District) |
+| Domains       | Information on sub-national administrative domains for vital statistics | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) |
+| FieldComments | Field Comments                       | [FieldComment](https://github.com/jcobban/Genealogy/wiki/class-FieldComment) |
+| Languages     | Information on Languages             | [Language](https://github.com/jcobban/Genealogy/wiki/class-Language) |
+| Marriages     | Marriage transcriptions              | [Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage) |
+| MarriageIndi  | Information on participants in a marriage including the groom, bride, minister, and witnesses | [Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage) |
+| MethodistBaptisms | Wesleyan Methodist Baptism transcriptions | [MethodistBaptism](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptism) |
+| Ocfa          | Ontario Cemetery Finding Aid copy    | [Ocfa](https://github.com/jcobban/Genealogy/wiki/class-Ocfa) |
+| OcfaTownships | Townships found in OCFA |  |
+| Pages         | Census page information              | [Page](https://github.com/jcobban/Genealogy/wiki/class-Page) |
+| SubDistricts  | Census Sub-District information      | [SubDistrict](https://github.com/jcobban/Genealogy/wiki/class-SubDistrict) |
+| Townships     | Township information for vital statistics | [Township](https://github.com/jcobban/Genealogy/wiki/class-Township) |
 
 Access to these tables by PHP web page generation scripts is normally through class definitions residing in a portion of the file system on the web server that is not accessible to client browsers.  The base class for all of these table implementations is [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).  
 
