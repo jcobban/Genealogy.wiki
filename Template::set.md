@@ -1,4 +1,7 @@
 # $template->set($marker, $value, $doSubs)
+
+Up: [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
+
 This specifies the text that is to be substituted for the specified marker.   The case of the label in the insertion point must match the case of the parameter to method set.  For example $template->set('DATE', 'Sunday, 22 Oct 2017') replaces each occurrence of '$DATE' with 'Sunday, 22 Oct 2017' in the generated page but does not match '$date' or '$Date'.  It is recommended that the insertion points identified by method $template‑>set be all in upper case, while those identified by method $template‑>updateTag or $tag‑>update have identifiers with lower or mixed case.  There can be multiple occurrences of a particular marker within the template.   No warning is generated if a value provided by method set does not match any marker in the template, however a warning is generated if a marker is encountered in the template which does not correspond to a call to set and $template‑>debug is set to true.
 
 This method has three parameters:
@@ -21,3 +24,5 @@ $template->updateTag('tagToDelete', null);
 $template->set('NAME', $text, true);
 ```
 will delete an element with id=”tagToDelete” from the text before assigning it to the substitution “NAME”.
+
+Next: [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
