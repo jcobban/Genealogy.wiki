@@ -14,3 +14,17 @@ This class provides access to the following attributes of the tag:
 | attributes | associative array of attributes on the tag.  Loop through them using foreach($tag‑>attributes as $name => $value), check for existence by either isset($tag‑>attributes[$name]) or array_key_exists($name, $tag‑>attributes) and access value by $tag‑>attributes[$name]. |
 
 These are all public because they are accessed by the class Template.
+
+## Table of Contents
+* [new TemplateTag($template, $start, $inTemplate)](https://github.com/jcobban/Genealogy/wiki/new-TemplateTag)
+* [$tag->printTag()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::printTag)
+* [$tag->outerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::outerHTML)
+* [$tag->innerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::innerHTML)
+* [$tag->addChild($atag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::addChild)
+* [$tag->replChild($oldtag, $newtag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::replChild)
+* [$tag->update($instructions)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update)
+* [$tag->childNodes()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::childNodes)
+* [$tag->parentNode()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::parentNode)
+* [$tag->getElementsByTagName($tagname)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::getElementsByTagName)
+
+Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
