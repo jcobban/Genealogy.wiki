@@ -1,0 +1,11 @@
+# $template->getDocument()
+
+Up: [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
+
+This method is used to obtain the instance of TemplateTag that is the top of the Document Object Model.  From there you can use methods of the TemplateTag class to traverse the DOM and perform actions on the individual tags.  For example:
+```php
+$warn		.= $template‑>getDocument()‑>show();
+```
+Adds a description of the contents of the Document Object Model (DOM) to the diagnostic messages;
+
+Next: [$template->compile()](https://github.com/jcobban/Genealogy/wiki/Template::compile)
