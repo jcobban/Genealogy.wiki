@@ -19,6 +19,6 @@ or its more compact equivalent:
 ```php
 $template[$elementid]‑>update($modifier);
 ```
-See the documentation for [$template‑>getElementById($elementid)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById) and [$tag->update($instructions)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update) to understand what this method does.
+These alternatives are clearer about what the program is doing and are therefore recommended.  See the documentation for [$template‑>getElementById($elementid)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById) and [$tag->update($instructions)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update) to understand what this method does.
 
 Next: [$template->getDocument()](https://github.com/jcobban/Genealogy/wiki/Template::getDocument)
