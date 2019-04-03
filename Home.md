@@ -29,4 +29,4 @@ Table of Contents:
 
 * [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
 
-Next [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
+Next: [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
