@@ -46,7 +46,7 @@ Classes derived from Template can define further values based upon the environme
 | CONTACTSUBJECT |this is the subject used for messages sent to administration when the user clicks on the "Contact Author" button. |
 | BREADCRUMBS | this is a trail of breadcrumbs, consisting of a set of hyperlinks, which shows the place in the site hierarchy where the current page is located.  This is the contents of a &lt;div id='breadcrumbs'&gt;. |
 
-In addition the application script can apply a set of instructions controlling how a specific tag in an HTML or XML document is to be presented.  Among other services a tag can be removed, or repeated multiple times with any insertion points within the tag expanded with values specific to each copy.  See [TemplateTag::update]().
+In addition the application script can apply a set of instructions controlling how a specific tag in an HTML or XML document is to be presented.  Among other services a tag can be removed, or repeated multiple times with any insertion points within the tag expanded with values specific to each copy.  See [TemplateTag::update](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update).
 
 A master template file may be used to define the common appearance of all pages on the site.  For example it typically specifies the appearance of the header and footer sections of all pages, and identifies the common Cascading Style Sheet which defines the appearance of almost all elements within the site.
 
