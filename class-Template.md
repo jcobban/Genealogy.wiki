@@ -71,7 +71,7 @@ It is recommended to include these at the bottom of the file because scripts are
 ## Alternate Syntax
 The template engine supports an alternate syntax for defining insertion points, enclosing them between double braces.  In this syntax “{{name}}” has the same behavior as “$name” in the PHP style.  The two formats cannot be mixed in the same template file.
 
-Table of Contents:
+## Table of Contents:
 * [new Template($filename)](https://github.com/jcobban/Genealogy/wiki/new-Template)
 * [$template->customization()](https://github.com/jcobban/Genealogy/wiki/Template::customization)
 * [$template->open($filename)](https://github.com/jcobban/Genealogy/wiki/Template::open)
