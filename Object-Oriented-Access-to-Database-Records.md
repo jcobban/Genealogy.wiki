@@ -48,99 +48,38 @@ Another group of tables are added to manage transcriptions of original sources:
 
 | Table | Description | Class |
 | ----- | ----------- | ----- |
-CemeteryData
-Cemetery transcription data
-
-Census1831
-1831 Census of Lower Canada (Quebec)
-CensusLine
-Census1851
-1851 Imperial Census transcription
-CensusLine
-Census1861
-1861 Imperial Census transcription
-CensusLine
-Census1871
-1871 Census of Canada transcription
-CensusLine
-Census1881
-1881 Census of Canada transcription
-CensusLine
-Census1891 
-1891 Census of Canada transcription
-CensusLine
-Census1901
-1901 Census of Canada transcription
-CensusLine
-Census1906
-1906 Census of Canada Prairie Provinces transcription
-CensusLine
-Census1911
-1911 Census of Canada transcription
-CensusLine
-Census1916
-1916 Census of Canada Prairie Provinces transcription
-CensusLine
-Census1921
-1921 Census of Canada transcription
-CensusLine
-Censuses
-Information on censuses
-Census
-Concessions
-Information on Concessions
-Concession
-Counties
-Information on Counties for vital statistics
-County
-Countries
-Information on Countries
-Country
-CountyMarriageReports           
-County Marriage Reports
-CountyMarriageReport
-CountyMarriages  
-County Marriage transcriptions
-CountyMarriage
-Deaths
-Death registration transcriptions
-Death
-Districts
-Information on Census Districts
-District
-SubDistricts
-Census Sub-District information
-SubDistrict
-Pages
-Census page information
-Page
-FieldComments
-Field Comments
-FieldComment
-Domains
-Information on sub-national administrative domains for vital statistics
-Domain
-Births
-Transcription of Birth registrations
-Birth
-Marriages
-Marriage transcriptions
-Marriage
-MarriageIndi
-Information on participants in a marriage including the groom, bride, minister, and witnesses
-Marriage
-MethodistBaptisms     
-Wesleyan Methodist Baptism transcriptions
-MethodistBaptism
-Ocfa
-Ontario Cemetery Finding Aid copy
-Ocfa
-OcfaTownships
-Townships found in OCFA
-
-Townships               
-Township information for vital statistics
-Township
+| CemeteryData | Cemetery transcription data |  |
+| Census1831 | 1831 Census of Lower Canada (Quebec) | CensusLine |
+| Census1851 | 1851 Imperial Census transcription | CensusLine |
+| Census1861 | 1861 Imperial Census transcription | CensusLine |
+| Census1871 | 1871 Census of Canada transcription | CensusLine |
+| Census1881 | 1881 Census of Canada transcription | CensusLine |
+| Census1891  | 1891 Census of Canada transcription | CensusLine |
+| Census1901 | 1901 Census of Canada transcription | CensusLine |
+| Census1906 | 1906 Census of Canada Prairie Provinces transcription | CensusLine |
+| Census1911 | 1911 Census of Canada transcription | CensusLine |
+| Census1916 | 1916 Census of Canada Prairie Provinces transcription | CensusLine |
+| Census1921 | 1921 Census of Canada transcription | CensusLine |
+| Censuses | Information on censuses | Census |
+| Concessions | Information on Concessions | Concession |
+| Counties | Information on Counties for vital statistics | County |
+| Countries | Information on Countries | Country |
+| Languages | Information on Languages | Language |
+| CountyMarriageReports            | County Marriage Reports | CountyMarriageReport |
+| CountyMarriages  | County Marriage transcriptions| CountyMarriage |
+| Deaths | Death registration transcriptions | Death |
+| Districts | Information on Census Districts | District |
+| SubDistricts | Census Sub-District information | SubDistrict |
+| Pages | Census page information | Page |
+| FieldComments | Field Comments | FieldComment |
+| Domains | Information on sub-national administrative domains for vital statistics | Domain |
+| Births | Transcription of Birth registrations | Birth |
+| Marriages | Marriage transcriptions | Marriage |
+| MarriageIndi | Information on participants in a marriage including the groom, bride, minister, and witnesses | Marriage |
+| MethodistBaptisms      | Wesleyan Methodist Baptism transcriptions | MethodistBaptism |
+| Ocfa | Ontario Cemetery Finding Aid copy | Ocfa |
+| OcfaTownships | Townships found in OCFA | 
+| Townships | Township information for vital statistics | Township |
 
 Access to these tables by PHP web page generation scripts is normally through class definitions residing in a portion of the file system on the web server that is not accessible to client browsers.  The base class for all of these table implementations is class Record described on page 37.  
 To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the class RecordSet is defined, from which in a few cases it is necessary to define classes that extend the base functionality.  See class RecordSet on page 51.
