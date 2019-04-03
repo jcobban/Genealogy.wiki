@@ -81,5 +81,6 @@ Another group of tables are added to manage transcriptions of original sources:
 | OcfaTownships | Townships found in OCFA | 
 | Townships | Township information for vital statistics | Township |
 
-Access to these tables by PHP web page generation scripts is normally through class definitions residing in a portion of the file system on the web server that is not accessible to client browsers.  The base class for all of these table implementations is class Record described on page 37.  
-To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the class RecordSet is defined, from which in a few cases it is necessary to define classes that extend the base functionality.  See class RecordSet on page 51.
+Access to these tables by PHP web page generation scripts is normally through class definitions residing in a portion of the file system on the web server that is not accessible to client browsers.  The base class for all of these table implementations is [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).  
+
+To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the class RecordSet is defined, from which in a few cases it is necessary to define classes that extend the base functionality.  See [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet).
