@@ -5,6 +5,7 @@ Up: [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
 This method accepts an associative array or an instance of class Record to set replacement values for multiple markers.  This method is equivalent to calling $template‑>set($marker, $value, false) for each element of the array or each field in the instance of Record.
 
 This method has one parameter:
+
 | parameter | description |
 | --------- | ----------- |
 | $array | an associative array defining multiple marker/value pairs or an instance of class Record. |
