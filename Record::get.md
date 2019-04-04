@@ -7,6 +7,16 @@ This method returns the current value of the field identified by the field name 
 The warning message for an undefined reference is displayed to the client as, for example:
 ![Undefined field warning](https://www.jamescobban.net/Images/RecordGetUndefinedField.png)
 
-If `$record->setGetModeHTML(true)` has been called the returned value is modified to be acceptable text for an HTML page.  If the value of a field is a string which contains characters such as ‘<', ‘>', ‘”', and ‘&' which are meaningful to HTML those characters are replaced by HTML character entities by calling the PHP function [htmlspecialchars()](https://www.php.net/manual/en/function.htmlspecialchars.php).  Further if the value of the field is NULL or an empty string $record->get($field) returns the character entity “&amp;nbsp;” which is an HTML  “non-breaking space”.
+If `$record->setGetModeHTML(true)` has been called the returned value is modified to be acceptable text for an HTML page.  If the value of a field is a string which contains characters such as ‘<', ‘>', ‘”', and ‘&' which are meaningful to HTML those characters are replaced by HTML character entities by calling the PHP function [htmlspecialchars()](https://www.php.net/manual/en/function.htmlspecialchars.php).  Further if the value of the field is NULL or an empty string `$record->get($field)` returns the character entity “&amp;nbsp;” which is an HTML  “non-breaking space”.
+
+For example:
+```php
+	$template->set('ADDRESS1',	$address->get('address1'));
+	$template->set('ADDRESS2',	$address->get('address2'));
+	$template->set('CITY',		$address->get('city'));
+	$template->set('STATE',		$address->get('state'));
+	$template->set('ZIPCODE',	$address->get('zipcode'));
+	$template->set('COUNTRY',	$address->get('country'));
+```
 
 Next: [$record->set()](https://github.com/jcobban/Genealogy/wiki/Record::set)
