@@ -8,5 +8,5 @@ This method emits an XML document in which the name of the root tag is supplied 
 | $print    | If this is omitted or is `true` the XML document is also sent to standard output. |
 | $options  | This contains a bit mask which is used by derived classes and is present here only because of the requirement that the signature of overloaded functions in derived classes must match the signature of the base implementation. |
 
-Next: [$record->toJson($print, $options](https://github.com/jcobban/Genealogy/wiki/Record::toJson)
+Next: [$record->toJson($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toJson)
 
