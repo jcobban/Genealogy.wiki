@@ -19,7 +19,7 @@ The implementation divides the functionality into layers:
 * Dynamic web page functionality is implemented using [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ECMAscript/JScript).  
 * The presentation is controlled using a [Cascading Style Sheets level 2 (CSS2)](https://www.w3.org/TR/CSS2/) style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
 
-# Table of Contents:
+## Table of Contents:
 
 * [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
 
