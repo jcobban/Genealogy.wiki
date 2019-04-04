@@ -27,6 +27,6 @@ This consists of text and substitution points for information from the date.  Su
 | BCE       | display "BCE" if year less than 1 AD |
 | CE        | display "CE" if year greater than or equal to 1 AD |
 	
-For example `[dd] [Month] [yyyy]`.	
+For example `[dd] [Month] [yyyy]` or `[Mon] [ddord], [yyyy]`.	
  
 Next: [$date->getDay()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getDay)
