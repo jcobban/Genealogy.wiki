@@ -1,6 +1,6 @@
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class represents the date or range of dates of an event or observation of a fact derived ultimately from the implementation used by the [Legacy Family Tree](https://legacyfamilytree.com/)© application that runs on Microsoft Windows®.
+This class represents a date or range of dates of an event or observation of a fact in an internal form.  The representation is derived ultimately from the implementation used by the [Legacy Family Tree](https://legacyfamilytree.com/)© application that runs on Microsoft Windows®.
 
 ## Table of Contents
 
