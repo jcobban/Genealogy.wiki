@@ -28,5 +28,7 @@ This consists of text and substitution points for information from the date.  Su
 | CE        | display "CE" if year greater than or equal to 1 AD |
 	
 For example `[dd] [Month] [yyyy]` or `[Mon] [ddord], [yyyy]`.	
+
+For compatibility with the way substitutions are defined in page templates in class Template support for PERL style substitutions is under development.  For example `$dd $Month $yyy` or `$Mon $ddord, $yyyy`.
  
 Next: [$date->getDay()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getDay)
