@@ -37,4 +37,4 @@ if ($tranTabTag)
 }
 ```
 
-Next: [class Record](https://github.com/jcobban/Genealogy/wiki/class Record)
+Next: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
