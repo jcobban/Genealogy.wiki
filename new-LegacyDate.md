@@ -11,6 +11,10 @@ The constructor for an instance of LegacyDate has one parameter:
 Examples:
 ```php
 $date       = new LegacyDate(' 6 June 1944'); // external starts with space
+$date       = new LegacyDate(' March 15th 44 BC');
+$date       = new LegacyDate(' Ides March DCCXI AUC');
+$date       = new LegacyDate(' February 22nd, 1732 OS');
+$date       = new LegacyDate(' 18 Brumaire VII'); // French Republican Calendar
 $date	    = new LegacyDate($record->get($dateFldName)); // create from internal representation
 ```
 
