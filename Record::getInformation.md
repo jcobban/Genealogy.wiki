@@ -5,6 +5,7 @@ Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 This static method returns information about the database table explicitly identified by the parameter. 
 
 | parameter | description |
+| --------- | ----------- |
 | $tableName | A string identifying the table.  This can either be the actual SQL table name or a synonym defined in Record::$externalTableNames. |
 
 This method returns null if the supplied table name is not defined in Record::$primeKey, otherwise an associative array of named characteristics. This is the standard method to verify that a supplied table name is valid.
