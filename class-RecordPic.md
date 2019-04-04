@@ -2,17 +2,17 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 This is a class that extends Record to implement common functionality used by all database record classes that can have dependent instances of the [class Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).  Those classes are as follows, with the indicated default picture type:
 
-| Table | External  | Default Picture Type     | value |
-| ----- | --------  | ------------------------ | ----- |
-| tblAR | Addresses | Picture::IDTYPEAddress   | 70    |
-| tblER | Events    | Picture::IDTYPEEvent     | 30    |
-| tblIR | Persons   | Picture::IDTYPEPerson    |  0    |
-| tblLR | Locations | Picture::IDTYPELocation  | 71    |
-| tblMR | Families  | Picture::IDTYPEMar       | 20    |
-| tblSR | Sources   | Picture::IDTYPESrcMaster | 40    |
-| tblSX | Citations | Picture::IDTYPESrcDetail | 41    |
-| tblTR | Temples   | Picture::IDTYPETemple    | 72    |
-| tblTD | ToDo      | Picture::IDTYPEToDo      | 50    |
+| Table | External  | Class    | Default Picture Type     | value |
+| ----- | --------  | -------- | ------------------------ | ----- |
+| tblAR | Addresses | [Address](https://github.com/jcobban/Genealogy/wiki/class-Address)  |  Picture::IDTYPEAddress   | 70    |
+| tblER | Events    | [Event](https://github.com/jcobban/Genealogy/wiki/class-Event)    | Picture::IDTYPEEvent     | 30    |
+| tblIR | Persons   | [Person](https://github.com/jcobban/Genealogy/wiki/class-Person)   | Picture::IDTYPEPerson    |  0    |
+| tblLR | Locations | [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) | Picture::IDTYPELocation  | 71    |
+| tblMR | Families  | [Family](https://github.com/jcobban/Genealogy/wiki/class-Family)   | Picture::IDTYPEMar       | 20    |
+| tblSR | Sources   | [Source](https://github.com/jcobban/Genealogy/wiki/class-Source)   | Picture::IDTYPESrcMaster | 40    |
+| tblSX | Citations | [Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) | Picture::IDTYPESrcDetail | 41    |
+| tblTR | Temples   | [Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)   | Picture::IDTYPETemple    | 72    |
+| tblTD | ToDo      | [ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)     | Picture::IDTYPEToDo      | 50    |
 
 ## Table of Contents
 * new RecordPic($dbrow, $newTable)
