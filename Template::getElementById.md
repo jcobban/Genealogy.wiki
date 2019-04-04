@@ -14,4 +14,4 @@ This method is modeled on the Javascript method document.getElementById.
  
 A more compact syntax for this is $template[$id].
 
-Next: [$template->switchCase($prefix, $value)](https://github.com/jcobban/Genealogy/wiki/Template::switchCase)
+Next: [$template[]](https://github.com/jcobban/Genealogy/wiki/Template::subscripting)
