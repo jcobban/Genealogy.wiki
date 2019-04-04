@@ -20,7 +20,7 @@ This method returns the string containing the description of the Record regardle
 ```
 The example of output of this method is:
 ```html
-<p class='label'>Country Record constructed:</p>
+### Country Record constructed:
 <table border='1'>
   <tr>
     <th class='label'>
