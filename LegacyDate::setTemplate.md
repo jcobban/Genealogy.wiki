@@ -12,18 +12,18 @@ This consists of text and substitution points for information from the date.  Su
 
 | code      | description |
 | --------- | ----------- |
-| dd        | day of month as a number	|
+| dd        | day of month as a number.  This uses the Julian Calendar prior to 4 Oct 1582. |
 | ddord     | day of month as an ordinal number, for example "16th", "21st" |
-| OSdd      | day of month as a number, Julian calendar	 after 1582	|
-| Mon	    | 3 character abbreviation for month name	|
-| OSMon	    | 3 char abbr for month, Julian calendar after 1582 |
-| Month	    | full month name |
+| OSdd      | day of month as a number, Julian calendar	 after 4 Oct 1582. |
+| Mon	    | 3 character abbreviation for month name.  This uses the Julian Calendar prior to 4 Oct 1582. |
+| OSMon	    | 3 char abbr for month, Julian calendar after 4 Oct 1582 |
+| Month	    | full month name.   This uses the Julian Calendar prior to 4 Oct 1582.  |
 | OSMonth   | full month name, Julian calendar after 1582 |
-| yyyy      | year numeric using Indo-Arabic numerals |
+| yyyy      | year numeric using Indo-Arabic numerals with the year starting 1 Jan.  This uses the Julian Calendar prior to 4 Oct 1582.  |
 | xxxx      | year expressed in roman numerals |
 | OSyyyy    | year numeric using Indo-Arabic numerals, English Old Style: Julian Calendar with year starting on 25th March |
 | BC        | display "BC" if year less than 1 AD |
-| AD        | display "AD" if greater than or equal to 1 AD |
+| AD        | display "AD" if year greater than or equal to 1 AD |
 | BCE       | display "BCE" if year less than 1 AD |
 | CE        | display "CE" if year greater than or equal to 1 AD |
 	
