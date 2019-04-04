@@ -6,9 +6,9 @@ This class represents a date or range of dates of an event or observation of a f
 
 * [new LegacyDate($value)](https://github.com/jcobban/Genealogy/wiki/new-LegacyDate)
 * [getDate()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getDate)
-* [isPresent()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::isPresent)
 * [getSortDate()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getSortDate)
 * [getJulianDate()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getJulianDate)
+* [isPresent()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::isPresent)
 * [getMessage()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getMessage)
 * [setDebug($boolean)](https://github.com/jcobban/Genealogy/wiki/LegacyDate::setDebug)
 * [getTemplate()](https://github.com/jcobban/Genealogy/wiki/LegacyDate::getTemplate)
