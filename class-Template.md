@@ -8,6 +8,8 @@ The Template class provides the ability to load a model of a document into the s
 ## Template Design
 The template file is a valid file following the syntax of a particular format, usually a HypertText Markup Language (HTML), eXtensible Markup Language (XML) or JavaScript Object Notation (JSON) document containing named insertion points.   It is particularly important that tags are properly closed in templates, as otherwise template expansion may behave unpredictably. 
 
+Unlike most popular PHP template tools, including PHP itself, this template engine does not incorporate any procedural logic code.  There is complete separation of application logic and page appearance.
+
 Insertion points for text are identified using a notation based upon [Perl](https://www.perl.org/) and [PHP (PHP Hypertext Preprocessor)](https://www.php.net/) string literal interpolation and have case sensitive names.  For example '$MAIN' in a template is replaced by the value of the substitution with name 'MAIN'.  If an insertion point is immediately followed by digits or letters  or a left square bracket or an object member reference “->” which are **not** part of the name of the substitution the insertion point can be delimited by using either '${name}' or '{$name}'.  For example in the following:
 ```html
 <a href="Census{$censusYear}Details.php?District=$district&SubDistrict=$subDistrict&Division=$division&page=$page">Display Page</a>
