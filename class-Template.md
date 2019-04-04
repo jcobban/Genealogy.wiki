@@ -52,7 +52,7 @@ Classes derived from Template can define further values based upon the environme
 
 In addition the application script can apply a set of instructions controlling how a specific tag in an HTML or XML document is to be presented.  Among other services a tag can be removed, or repeated multiple times with any insertion points within the tag expanded with values specific to each copy.  See [TemplateTag::update](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update).
 
-A second more-powerful substitution mechanism is modeled on JavaScript Document Object Model (DOM) support as used in a browser or in Node.js.  This mechanism permits defining modifying HTML tags which are identified either by the use of the id attribute, or by navigating through the DOM.  It not only permits modifying insertion points which are contained within a specific tag, but also creating multiple copies of a tag, or deleting a tag.
+This more-powerful substitution mechanism is modeled on JavaScript Document Object Model (DOM) support as used in a browser or in Node.js.  This mechanism permits defining modifying HTML tags which are identified either by the use of the id attribute, or by navigating through the DOM.  It not only permits modifying insertion points which are contained within a specific tag, but also creating multiple copies of a tag, or deleting a tag.
 
 A master template file may be used to define the common appearance of all pages on the site.  For example it typically specifies the appearance of the header and footer sections of all pages, and identifies the common Cascading Style Sheet which defines the appearance of almost all elements within the site.
 
