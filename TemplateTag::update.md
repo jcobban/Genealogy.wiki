@@ -4,7 +4,7 @@ Up: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-Template
 
 Add an update specification to the instance of TemplateTag.  This instance can be obtained by:
 
-* `[$template->getElementById($id)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById)` or more compactly `$template[$id]`.
+* `$template->getElementById($id)` or more compactly `$template[$id]`.
 * you can iterate through $tag->childNodes(). 
 
 | parameter | description |
