@@ -48,4 +48,34 @@ CAD    </td>
   </tr>
 </table>
 ```
+Which appears as:
+
+<p class='label'>Country Record constructed:</p>
+<table border='1'>
+  <tr>
+    <th class='label'>
+<i>`code`</i>    </th>
+    <td class='dataleft'>
+CA    </td>
+  </tr>
+  <tr>
+    <th class='label'>
+`name`    </th>
+    <td class='dataleft'>
+Canada    </td>
+  </tr>
+  <tr>
+    <th class='label'>
+`dialingcode`    </th>
+    <td class='dataleft'>
+1    </td>
+  </tr>
+  <tr>
+    <th class='label'>
+`currency`    </th>
+    <td class='dataleft'>
+CAD    </td>
+  </tr>
+</table>
+
 Next: [$record->postData($xml)](https://github.com/jcobban/Genealogy/wiki/Record::postData)
