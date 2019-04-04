@@ -15,7 +15,7 @@ This is a class that extends Record to implement common functionality used by al
 | tblTD | ToDo      | [ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)     | Picture::IDTYPEToDo      | 50    |
 
 ## Table of Contents
-* new RecordPic($dbrow, $newTable)
-* $record->displayPictures($type)
+* [new RecordPic($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-RecordPic)
+* [$record->displayPictures($type)](https://github.com/jcobban/Genealogy/wiki/RecordPic::displayPictures)
 
 Next: [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
