@@ -9,7 +9,7 @@ The warning message for an undefined reference is displayed to the client as, fo
 
 If `$record->setGetModeHTML(true)` has been called the returned value is modified to be acceptable text for an HTML page.  If the value of a field is a string which contains characters such as ‘<', ‘>', ‘”', and ‘&' which are meaningful to HTML those characters are replaced by HTML character entities by calling the PHP function [htmlspecialchars()](https://www.php.net/manual/en/function.htmlspecialchars.php).  Further if the value of the field is NULL or an empty string `$record->get($field)` returns the character entity “&amp;nbsp;” which is an HTML  “non-breaking space”.
 
-For example:
+In the following example $address is an instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address) which is derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record):
 ```php
 	$template->set('ADDRESS1',	$address->get('address1'));
 	$template->set('ADDRESS2',	$address->get('address2'));
