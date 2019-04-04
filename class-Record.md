@@ -31,7 +31,7 @@ This is a base class that implements common functionality used by all database r
 * [Record::slog($cmd, $parms, $key, $before, $after)](https://github.com/jcobban/Genealogy/wiki/Record::slog)
 * [Record::getRealFieldName($fldname)](https://github.com/jcobban/Genealogy/wiki/Record::getRealFieldName)
 * [foreach($record as $fieldname => $value)](https://github.com/jcobban/Genealogy/wiki/Record::foreach)
-* [$record[$fieldName]](https://github.com/jcobban/Genealogy/wiki/Record::subscripts)
+* [$record[$fieldName]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting)
 * [$record->offsetExists($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetExists)
 * [$record->offsetGet($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetGet)
 * [$record->offsetSet($field,$value)](https://github.com/jcobban/Genealogy/wiki/Record::offsetSet)
