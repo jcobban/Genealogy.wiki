@@ -19,13 +19,17 @@ In order that all of the pages on the site have a similar appearance the logical
         }		    // act on specific parameters
     }			    // loop through all parameters
 ```
-Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  So, for example, the ISO language code is merely collected here and not validated.  Note that there is not currently support for context specific language codes. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
+Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  So, for example, the ISO language code is merely collected here and not validated.  Note that there is not currently support for country-specific language codes. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
 
 All scripts invoke this common template by creating an instance of the FtTemplate class:
 ```php
  $template	        = new FtTemplate("PageName$lang.html");
 ```
-Where "PageName" is the name of the application specific template.  The class FtTemplate is an extension of class Template to implement specific functionality related to the Family Tree application. See class FtTemplate or the source code file Template.inc for details.  The client's requested language is passed in the template name. The language specific template does not need to already exist. If it has not been defined then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
+or
+```php
+ $template	        = new FtTemplate("PageName$option$lang.html");
+```
+Where "PageName" is the name of the application specific template.  A common reason for inserting a $option into the requested file name is to choose a different layout for users who are authorized to update the information on the page.  So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, while "PageNameUpdateen.html" presents the information as a form with input fields, checkboxes, selection lists, and so on. The [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application.   The client's requested language is passed in the template name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
 
 The header section displayed for the site can be customized in the base template. The distributed version has three columns:
 1. The left column displays a menu button, which looks like a stack of three thick lines.
@@ -35,9 +39,9 @@ The header section displayed for the site can be customized in the base template
 
 ![Common Page Header Appearance](https://www.jamescobban.net/Images/PageHeaderNew.png)
 
-The main section is displayed using style div.body.  The page script fills this with page-specific content by identifying the application layout for the requested language by:
+The main section is displayed using style `div.body`.  The page script fills this with page-specific content by identifying the application layout for the requested language.
 
-This code attempts to locate the language specific version of the application layout template. If there is no language specific version this code selects the default English language version and apologizes for the lack of specific support using the message from the Language record for the requested language.   On November 22, 2018 there were 12 languages with language specific apology text.  The code works even if the requested language code is not defined by the ISO standard.  See the documentation of class Language or the source code in Language.inc.  The content of the Languages table is managed by page /Canada/LanguagesEdit.php where the text of the language specific apology can be altered by authorized subscribers.
+This code attempts to locate the language specific version of the application layout template. If there is no language specific version this code selects the default English language version and apologizes for the lack of specific support using a message from the [Language]((https://github.com/jcobban/Genealogy/wiki/class-Language)) record for the requested language.   On November 22, 2018 there were 12 languages with language specific apology text.  The code works even if the requested language code is not defined by the ISO standard.  The content of the Languages table is managed by page [LanguagesEdit.php](https://www.jamescobban.net/Canada/LanguagesEdit.php) where the text of the language specific apology can be altered by authorized subscribers.
 
 ![Apology for not supporting Polish](https://www.jamescobban.net/Images/PolishApology.png)
 
@@ -51,7 +55,7 @@ which causes the standard page template to expand the following element inside t
 <link rel='stylesheet' type='text/css' href='$filename.css'
             id="otherStylesheets">
 ```
-Note that the value of $filename does not include the filetype extension .css.  Also if $filename is an array then multiple style sheet links are generated.  If the application specific script does not define an action to take for element  "otherStylesheets" then the element is removed from the generated document.
+Note that the value of $filename does not include the filetype extension .css.  Also if $filename parameter is an array of strings then multiple style sheet links are generated.  If the application specific script does not define an action to take for element  "otherStylesheets" then the element is removed from the generated document.
 
 # Table of Contents:
 * [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
