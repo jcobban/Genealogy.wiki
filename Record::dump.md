@@ -2,7 +2,7 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This method represents the current contents of the Record object as an HTML table, with the supplied $label as identifying text as a string.   This table contains one row for each field defined in the table, with the field names enclosed in back-quotes, for example `\`name\``.  If the field name is part of the unique identification of the record it is italicized, for example `_\`name\`_`.  If there are any extra fields defined by method set or assignment to a field using subscripts these are identified by names enclosed in apostrophes, for example `'class'`. If the global $debug flag is true this method adds the string to the global variable $warn. 
+This method represents the current contents of the Record object as an HTML table, with the supplied $label as identifying text as a string.   This table contains one row for each field defined in the table, with the field names enclosed in back-quotes, for example \`name\`.  If the field name is part of the unique identification of the record it is italicized, for example _\`name\`_.  If there are any extra fields defined by method set or assignment to a field using subscripts these are identified by names enclosed in apostrophes, for example `'class'`. If the global $debug flag is true this method adds the string to the global variable $warn. 
 
 | parameter | description |
 | --------- | ----------- |
