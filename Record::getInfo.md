@@ -2,8 +2,7 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This method returns information about the database table associated with this instance of Record.  
-It returns an associative array of named characteristics:
+This method returns information about the database table associated with this instance of Record as an associative array of named characteristics:
 
 | name       | contents |
 | ----       | -------- |
