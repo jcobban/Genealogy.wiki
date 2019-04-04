@@ -1,0 +1,12 @@
+# $record->toJson($print, $options)
+
+Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
+
+This method emits a [JavaScript Object Notation (JSON)](https://www.json.org/) representation of the object  The function  returns the generated JSON document as a string.  JSON is the most convenient form for the representation of an object in data sent from the server to the browser because it can be trivially converted into a JavaScript object.
+
+| parameter | description |
+| $print    | If this is omitted or `true` the JSON document is also sent to output. |
+| $options  | This contains a bit mask which is used by derived classes and is declared here only because of the requirement that the signature of overloaded functions in derived classes must match the signature of the base implementation. |
+
+Next: [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log)
+
