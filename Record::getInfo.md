@@ -1,4 +1,4 @@
-#$record->getInfo()
+# $record->getInfo()
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
