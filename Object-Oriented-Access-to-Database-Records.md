@@ -86,6 +86,7 @@ Access to these tables by PHP web page generation scripts is normally through cl
 To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the class RecordSet is defined, from which in a few cases it is necessary to define classes that extend the base functionality.  See [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet).
 
 ## Table of Contents
+* [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
 * [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 * [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
 * [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
@@ -149,4 +150,4 @@ To represent sets of Records for the purpose of generating reports, updating mul
 * [class User](https://github.com/jcobban/Genealogy/wiki/class-User)
 * [class UserSet](https://github.com/jcobban/Genealogy/wiki/class-UserSet)
 
-Next: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
+Next: [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
