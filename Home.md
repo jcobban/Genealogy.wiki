@@ -12,7 +12,7 @@ This site measures the completeness of research by tracking what percentage of e
 ## Overview
 The implementation divides the functionality into layers:
 * The database server provides the standard [Structured Query Language (SQL)](https://en.wikipedia.org/wiki/SQL) command interface to a relational database.  The current implementation uses the MySQL© server or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
-* Access to the SQL database is mediated by the PHP Data Objects (PDO) software layer to hide as many of the implementation dependent features of the SQL server as possible from the application.
+* Access to the SQL database is mediated by the [PHP Data Objects (PDO)](https://www.php.net/manual/en/book.pdo.php) software layer to hide as many of the implementation dependent features of the SQL server as possible from the application.
 * [PHP Hypertext Pre-processor (PHP)](https://www.php.net/) is used to define an object-oriented interface to the database.  This layer ensures that the logical consistency of the database records is maintained.  In addition it ensures that the syntax of SQL commands is valid for the server being used and in most cases uses only syntax defined by the SQL standard.
 * Database query and update requests are exchanged between the browser and the web server using eXtended Markup Language (XML) documents or JavaScript Object Notation (JSON documents using Asynchronous Javascript and XML (AJAX) techniques.
 * The client browser presents the user interface based on [HyperText Markup Language (HTML) version 5](https://html.spec.whatwg.org/multipage/) documents constructed by the PHP layer using HTML templates.
