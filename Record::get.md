@@ -1,0 +1,12 @@
+#$record->get($field)
+
+Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
+
+This method returns the current value of the field identified by the field name parameter.  The field name is case insensitive and may be a synonym defined by the derived class to facilitate readability.  Late static binding is used so this method takes advantage of field name definitions in the derived class.  The field name may also be a temporary field defined by assigning a value to it by method set. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.  This method is called to implement [$record[$field]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting).
+  
+The warning message for an undefined reference is displayed to the client as, for example:
+![Undefined field warning](https://www.jamescobban.net/Images/RecordGetUndefinedField.png)
+
+If $record->setGetModeHTML(true) has been called the returned value is modified to be acceptable text for an HTML page.  If the value of a field is a string which contains characters such as ‘<', ‘>', ‘”', and ‘&' which are meaningful to HTML those characters are replaced by HTML character entities by calling the PHP function htmlspecialchars().  Further if the value of the field is NULL or an empty string $record->get($field) returns the character entity “&nbsp;” which is an HTML  “non-breaking space”.
+
+Next: [$record->set()](https://github.com/jcobban/Genealogy/wiki/Record::set)
