@@ -19,5 +19,28 @@ It returns an associative array of named characteristics:
 | 'query' | The SQL SELECT statement that is issued to obtain the subset of the records in the table that this instance can iterate over.  This string includes the ORDER BY, OFFSET, and LIMIT clauses as well as the WHERE clause. |
 | 'count' | The number of records in the record set identified by the WHERE clause.  Note that this is the number of records that would be returned if there were no LIMIT clause in the request. |
 
+An Example:
+```php
+    $users		= new RecordSet('Users', $mainParms);
+    $readonly	        = $users->count() > 10;
+    $info		= $users->getInformation();
+    $count		= $info['count'];
+```
+In this case the contents of the response from getInformation is:
+
+| key        | contents |
+| ---------- | ---------|
+| prime      | id       |
+| srvmg      | 1        |
+| fldcount   | 7        |
+| classname  |  User    |
+| table      | Users    |
+| name       | Users    |
+| order      | UserName |
+| initrow    | Array ( [username] => [password] => [shapassword] => [email] => [auth] => pending [id] => 0 [options] => 1 )  |
+| maxsetsize | 1000     |
+| query]     | SELECT * FROM Users ORDER BY UserName LIMIT 20  |
+| count]     | 177      |
+
 Next: [$recordset->count()](https://github.com/jcobban/Genealogy/wiki/RecordSet::count)
 
