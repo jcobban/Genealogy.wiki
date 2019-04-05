@@ -28,39 +28,39 @@ This record presents the following fields:
 ## Constants
 This class defines the following constants which modify the returned value from `$child->getName()`:
 
-| constant  | description | value |
-| --------- | ----------- | ----- |
-| Child::NAME_INCLUDE_DATES | include dates | 1;
-| Child::NAME_SURNAME_FIRST | surname first | 2;
-| Child::NAME_INCLUDE_MDATE | include married date | 4;
+| constant                  | description          | value |
+| ------------------------- | -------------------- | ----- |
+| Child::NAME_INCLUDE_DATES | include dates        | 1     |
+| Child::NAME_SURNAME_FIRST | surname first        | 2     |
+| Child::NAME_INCLUDE_MDATE | include married date | 4     |
 
 This class defines the following constants which are the valid values of the 'status' field:
 
-| constant                   | description | value |
-| -------------------------- | ----------- | ----- |
-| Child::STATUS_NULL	     | NULL	   | 1     |
-| Child::STATUS_NONE	     | NONE	   | 2     |
-| Child::STATUS_STILLBORN    | STILLBORN   | 3     |
-| Child::STATUS_TWIN	     | TWIN	   | 4     |
-| Child::STATUS_ILLEGITIMATE | ILLEGITIMATE | 5    |
+| constant                   | description  | value |
+| -------------------------- | ------------ | ----- |
+| Child::STATUS_NULL	     | null	    | 1     |
+| Child::STATUS_NONE	     | none	    | 2     |
+| Child::STATUS_STILLBORN    | stillborn    | 3     |
+| Child::STATUS_TWIN	     | twin	    | 4     |
+| Child::STATUS_ILLEGITIMATE | illegitimate | 5     |
 
 This class defines the following constants which are the valid values of the 'cprel...' fields:
 
 | constant                   | description  | value |
 | -------------------------- | ------------ | ----- |
-| Child::RELATE_NULL         | null         | 1 |
-| Child::RELATE_ADOPTED      | adopted      | 2 |
-| Child::RELATE_BIOLOGICAL   | biological   | 3 |
-| Child::RELATE_CHALLENGED   | challenged   | 4 |
-| Child::RELATE_DISPROVED    | disproved    | 5 |
-| Child::RELATE_FOSTER       | foster       | 6 |
-| Child::RELATE_GUARDIAN     | guardian     | 7 |
-| Child::RELATE_SEALING      | sealing      | 8 |
-| Child::RELATE_STEP         | step         | 9 |
-| Child::RELATE_UNKNOWN      | unknown      | 10 |
-| Child::RELATE_PRIVATE      | private      | 11 |
-| Child::RELATE_FAMILYMEMBER | familymember | 12 |
-| Child::RELATE_ILLEGITIMATE | illegitimate | 13 |
+| Child::RELATE_NULL         | null         | 1     |
+| Child::RELATE_ADOPTED      | adopted      | 2     |
+| Child::RELATE_BIOLOGICAL   | biological   | 3     |
+| Child::RELATE_CHALLENGED   | challenged   | 4     |
+| Child::RELATE_DISPROVED    | disproved    | 5     |
+| Child::RELATE_FOSTER       | foster       | 6     |
+| Child::RELATE_GUARDIAN     | guardian     | 7     |
+| Child::RELATE_SEALING      | sealing      | 8     |
+| Child::RELATE_STEP         | step         | 9     |
+| Child::RELATE_UNKNOWN      | unknown      | 10    |
+| Child::RELATE_PRIVATE      | private      | 11    |
+| Child::RELATE_FAMILYMEMBER | familymember | 12    |
+| Child::RELATE_ILLEGITIMATE | illegitimate | 13    |
 
 
 ### Table of Contents
