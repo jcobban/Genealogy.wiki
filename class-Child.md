@@ -6,23 +6,23 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name          | description | synonyms |
-| ------------- | ----------- | -------- |
-| 'idcr'        | key of record | |
-| 'idmr'        | IDMR of parents | |
-| 'idir'        | IDIR of child | |
-| 'order'       | order in family | 'childorder' |
-| 'prefchild'   | preferred child | |
-| 'idcs'        | default status | |
-| 'idcpdad'     | relation to father | |
-| 'idcpmom'     | relation to mother | |
+| name           | description   | synonyms |
+| -------------- | ------------- | -------- |
+| 'idcr'         | key of record | |
+| 'idmr'         | IDMR of parents | |
+| 'idir'         | IDIR of child | |
+| 'order'        | order in family | 'childorder' |
+| 'prefchild'    | preferred child | |
+| 'idcs'         | default status | |
+| 'idcpdad'      | relation to father | |
+| 'idcpmom'      | relation to mother | |
 | 'cpdadprivate' | rel to dad private? | |
 | 'cpmomprivate' | rel to mom private? | |
-| 'parsealsd'   | deprecated | |
-| 'parseald'    | deprecated | |
-| 'idtrparseal' | deprecated | |
-| 'ldsp'        | deprecated | |
-| 'templetag'   | LDS | |
+| 'parsealsd'    | deprecated    | |
+| 'parseald'     | deprecated    | |
+| 'idtrparseal'  | deprecated    | |
+| 'ldsp'         | deprecated    | |
+| 'templetag'    | LDS           | |
 | 'parsealnote' | deprecated | |
 
 ## Constants
@@ -43,6 +43,24 @@ This class defines the following constants which are the valid values of the 'st
 | Child::STATUS_STILLBORN    | STILLBORN   | 3     |
 | Child::STATUS_TWIN	     | TWIN	   | 4     |
 | Child::STATUS_ILLEGITIMATE | ILLEGITIMATE | 5    |
+
+This class defines the following constants which are the valid values of the 'cprel...' fields:
+
+| constant                   | description  | value |
+| -------------------------- | ------------ | ----- |
+| Child::RELATE_NULL         | null         | 1 |
+| Child::RELATE_ADOPTED      | adopted      | 2 |
+| Child::RELATE_BIOLOGICAL   | biological   | 3 |
+| Child::RELATE_CHALLENGED   | challenged   | 4 |
+| Child::RELATE_DISPROVED    | disproved    | 5 |
+| Child::RELATE_FOSTER       | foster       | 6 |
+| Child::RELATE_GUARDIAN     | guardian     | 7 |
+| Child::RELATE_SEALING      | sealing      | 8 |
+| Child::RELATE_STEP         | step         | 9 |
+| Child::RELATE_UNKNOWN      | unknown      | 10 |
+| Child::RELATE_PRIVATE      | private      | 11 |
+| Child::RELATE_FAMILYMEMBER | familymember | 12 |
+| Child::RELATE_ILLEGITIMATE | illegitimate | 13 |
 
 
 ### Table of Contents
