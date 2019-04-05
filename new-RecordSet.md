@@ -14,7 +14,7 @@ If an unrecoverable problem occurs in this constructor, the constructor throws a
 
 Examples:
 ```php
-$smiths	= new RecordSet('Names', array('surname' => 'Smith'));
+$smiths	        = new RecordSet('Names', array('surname' => 'Smith'));
 $domains	= new RecordSet('Domains');	// all Domains
 $entries	= new RecordSet('tblDM ' .
 		    'JOIN tblIR AS 'Left' ON IdirLeft='Left'.Idir '.
@@ -27,8 +27,8 @@ $entries	= new RecordSet('Census1851,Census1861,Census1871,' . 					 'Census1881
 		'District, SubDistrict, Division, Page, Line,' .
 		'Surname, GivenNames, Age, BYear, D_Name, SD_Name,' .
 		'BPlace, Occupation, IDIR, Sex ');
-    $list		= new RecordSet('Sources',
- 					array('idst'	=> 14));
+$list		= new RecordSet('Sources',
+ 				array('idst'	=> 14));
 $information	= $list->getInformation();
 print_r($information);
 print "Query='" . $information['query'] . "'";
