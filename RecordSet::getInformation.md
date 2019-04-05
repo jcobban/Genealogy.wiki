@@ -21,6 +21,8 @@ It returns an associative array of named characteristics:
 
 An Example:
 ```php
+    $mainparms          = array('limit'     => 20,
+                                'offset'    => 0);
     $users		= new RecordSet('Users', $mainParms);
     $readonly	        = $users->count() > 10;
     $info		= $users->getInformation();
