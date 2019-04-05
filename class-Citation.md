@@ -34,7 +34,8 @@ This record presents the following fields:
 
 
 ## Constants
-This class defines the following constants which indicate the purpose to which the record is put:
+This class defines the following constants which indicate the type of fact or event that the Citation
+documents:
 
 | constant  | description | value |
 | --------- | ----------- | ----- |
