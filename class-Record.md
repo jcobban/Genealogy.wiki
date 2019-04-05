@@ -3,7 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 This is a base class that implements common functionality used by all database record classes. In particular:
 
 * The value of a column within a record is read and modified by using subscripts, as if it is an array, with the class implementation maintaining the logical integrity of the database.
-* The database is updated by $record->save() which takes care of details such as whether the UPDATE or INSERT command is required.
+* The database is updated by `$record->save()` which takes care of details such as whether the UPDATE or INSERT command is required.
 
 ## Extended By
 * [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)
