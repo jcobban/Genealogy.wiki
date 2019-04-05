@@ -8,7 +8,7 @@ This record presents the following fields:
 
 | name           | description                 | synonyms |
 | -------------- | --------------------------- | -------- |
-| 'domain'	 |                             |  |
+| 'domain'	 | Domain ID, see [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) |  |
 | 'county'	 | county ID, see [class County](https://github.com/jcobban/Genealogy/wiki/class-County) |  |
 | 'township'	 | township name               |  |
 | 'conid'	 | concession identifier       |  |
