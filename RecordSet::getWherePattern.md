@@ -21,4 +21,6 @@ Note the "as if performed using the MySQL REGEXP operator".  Since support for c
 ** `getWherePattern('surname', "LIKE 'O\'Re%'")`
 * `getWherePattern('fldname', "!value")` generates the SQL expression "`\`fldname\`!='$value'`" to select all instances where fldname does not match the value.
 
+Also note that the SQL uses the original implementation of regular expressions, not the PERL-compatible regular expressions implemented by most programming languages.
+
 Next: [$recordset->getSurnameChk($value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk)
