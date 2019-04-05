@@ -6,23 +6,23 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name      | description | synonyms |
-| --------- | ----------- | -------- |
-| 'idcr' | key of record | |
-| 'idmr' | IDMR of parents | |
-| 'idir' | IDIR of child | |
-| 'order' | order in family | 'childorder' |
-| 'prefchild'| preferred child | |
-| 'idcs' | default status | |
-| 'idcpdad' | relation to father | |
-| 'idcpmom' | relation to mother | |
+| name          | description | synonyms |
+| ------------- | ----------- | -------- |
+| 'idcr'        | key of record | |
+| 'idmr'        | IDMR of parents | |
+| 'idir'        | IDIR of child | |
+| 'order'       | order in family | 'childorder' |
+| 'prefchild'   | preferred child | |
+| 'idcs'        | default status | |
+| 'idcpdad'     | relation to father | |
+| 'idcpmom'     | relation to mother | |
 | 'cpdadprivate' | rel to dad private? | |
 | 'cpmomprivate' | rel to mom private? | |
-| 'parsealsd' | deprecated | |
-| 'parseald' | deprecated | |
+| 'parsealsd'   | deprecated | |
+| 'parseald'    | deprecated | |
 | 'idtrparseal' | deprecated | |
-| 'ldsp' | deprecated | |
-| 'templetag' | LDS | |
+| 'ldsp'        | deprecated | |
+| 'templetag'   | LDS | |
 | 'parsealnote' | deprecated | |
 
 ## Constants
@@ -30,9 +30,20 @@ This class defines the following constants which modify the returned value from 
 
 | constant  | description | value |
 | --------- | ----------- | ----- |
-| Child::NAME_INCLUDE_DATES | include dates in getName | 1;
-| Child::NAME_SURNAME_FIRST | surname first in getName | 2;
-| Child::NAME_INCLUDE_MDATE | include married date in getName | 4;
+| Child::NAME_INCLUDE_DATES | include dates | 1;
+| Child::NAME_SURNAME_FIRST | surname first | 2;
+| Child::NAME_INCLUDE_MDATE | include married date | 4;
+
+This class defines the following constants which are the valid values of the 'status' field:
+
+| constant                   | description | value |
+| -------------------------- | ----------- | ----- |
+| Child::STATUS_NULL	     | NULL	   | 1     |
+| Child::STATUS_NONE	     | NONE	   | 2     |
+| Child::STATUS_STILLBORN    | STILLBORN   | 3     |
+| Child::STATUS_TWIN	     | TWIN	   | 4     |
+| Child::STATUS_ILLEGITIMATE | ILLEGITIMATE | 5    |
+
 
 ### Table of Contents
 * [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
