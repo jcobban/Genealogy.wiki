@@ -44,5 +44,7 @@ In this case the contents of the response from getInformation is:
 | query]     | SELECT * FROM Users ORDER BY UserName LIMIT 20  |
 | count]     | 177      |
 
+Note that `$info['count']` is 177, the total number of entries in the table, and `$user->count()` is 20, the number of entries actually in the set as restricted by the limit value.
+
 Next: [$recordset->count()](https://github.com/jcobban/Genealogy/wiki/RecordSet::count)
 
