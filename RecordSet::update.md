@@ -10,8 +10,8 @@ This method updates all of the records in the set and returns the number of reco
 | $order | If the update must be performed in a particular order, this parameter specifies the contents of the ORDER BY clause. |
 
 The value assigned to a fieldname in $setparms can be:
-* "+=<integer>" add the integer to the field.  The SET expression contains "`field`=`field`+?".
-* "-=<integer>" subtract the integer from the field. The SET expression contains "`field`=`field`-?".
+* "+=&lt;integer&gt;" add the integer to the field.  The SET expression contains "`field`=`field`+?".
+* "-=&lt;integer&gt;" subtract the integer from the field. The SET expression contains "`field`=`field`-?".
 * array("from_str", "to_str") update the occurrences of the field by replacing "from_str" with "to_str".  The SET expression contains "`field`=REPLACE(`field`,?,?)".
 * Any simple value including strings not starting with "+=" or "-=", integers, numbers, or null. The SET expression contains "`field`=?".
 
