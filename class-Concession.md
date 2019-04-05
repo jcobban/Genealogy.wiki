@@ -9,7 +9,7 @@ This record presents the following fields:
 | name           | description                 | synonyms |
 | -------------- | --------------------------- | -------- |
 | 'domain'	 |                             |  |
-| 'county'	 | county ID, see class County |  |
+| 'county'	 | county ID, see [class County](https://github.com/jcobban/Genealogy/wiki/class-County) |  |
 | 'township'	 | township name               |  |
 | 'conid'	 | concession identifier       |  |
 | 'order'	 | order within township       |  |
