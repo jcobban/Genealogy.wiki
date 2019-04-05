@@ -1,5 +1,7 @@
 # $recordSet->update($setparms, $xml, $simulate, $order)
 
+Up: [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
+
 This method updates all of the records in the set and returns the number of records updated.  If any unusual data is encountered it is reported by adding a message to $warn.  A specific case is if the SET clause is empty because no valid parameters were passed in the first parameter. The parameters for this method are:
 
 | parameter | description |
@@ -21,4 +23,6 @@ $smiths	    = new RecordSet('Names',
 			    array('surname' => 'Smith'));
 $smiths->update(array('surname' => 'Smythe'));
 ```
+
+Next: [$recordset->getWhere()](https://github.com/jcobban/Genealogy/wiki/RecordSet::getWhere)
 
