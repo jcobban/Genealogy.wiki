@@ -33,5 +33,4 @@ This class defines the following constants which indicate the purpose to which t
 | Address::REPOSITORY: | the record represents the address of an institution that holds original source documents. |
 | Address::MAXKIND: | this constant is the highest value of kind currently defined. |
 
-Next: [$address->get()](https://github.com/jcobban/Genealogy/wiki/new-Address)
-
+Next: [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
