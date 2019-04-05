@@ -2,6 +2,8 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 This is a base class that implements common functionality for accessing a set of instances of a class derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).  An instance of class RecordSet can generally be used anywhere that an array can be used. In particular a RecordSet can be iterated over using foreach, and a recordSet can be passed to [$tag‑>update](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update).
 
+## Extended By
+
 ## Table of Contents
 
 * [new RecordSet($tableName, $parameters, $fields)](https://github.com/jcobban/Genealogy/wiki/new-RecordSet)
