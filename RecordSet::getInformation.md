@@ -37,7 +37,13 @@ In this case the contents of the response from getInformation is:
 | table      | Users    |
 | name       | Users    |
 | order      | UserName |
-| initrow    | Array ( [username] => [password] => [shapassword] => [email] => [auth] => pending [id] => 0 [options] => 1 )  |
+| initrow    | Array ( [username] => ''
+                       [password] => '' 
+                       [shapassword] => '' 
+                       [email] => '' 
+                       [auth] => 'pending' 
+                       [id] => 0 [
+                       [options] => 1 )  |
 | maxsetsize | 1000     |
 | query]     | SELECT * FROM Users ORDER BY UserName LIMIT 20  |
 | count]     | 177      |
