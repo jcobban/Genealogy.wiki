@@ -5,5 +5,8 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 
 ### Table of Contents
 * [new BirthSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-BirthSet)
+* [$birthSet->getSummary()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getSummary)
+* [$birthSet->getStatistics()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getStatistics)
+* [$birthSet->getCountyStatistics()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getCountyStatistics)
 
 Next: [new BirthSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-BirthSet)
