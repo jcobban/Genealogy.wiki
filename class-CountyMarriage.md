@@ -6,6 +6,7 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 
 ## Fields
 This record presents the following fields:
+
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
 | 'm_regdomain'         | regdomain     | 'regdomain', 'domain', 'm_domain'  |
