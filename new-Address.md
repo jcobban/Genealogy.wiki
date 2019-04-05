@@ -16,3 +16,5 @@ $parms may be:
 to restrict the search for the record with matching name and kind and the lowest idar value, or to create a new record with the specified name and kind of address.
 
 The constructor throws an exception if it is unable to complete due to bad parameters.
+
+Next: [$address->get()](https://github.com/jcobban/Genealogy/wiki/Address::get)
