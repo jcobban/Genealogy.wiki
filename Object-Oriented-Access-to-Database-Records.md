@@ -90,7 +90,6 @@ To represent sets of Records for the purpose of generating reports, updating mul
 * [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 * [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
 * [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
-* [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
 * [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)
 * [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
 * [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
