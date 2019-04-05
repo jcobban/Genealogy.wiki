@@ -18,6 +18,7 @@ It returns an associative array of named characteristics:
 | 'initrow' | Default initial row.  This provides information on names, default values, and types of the fields in the table.  This is usually obtained from the $classname::$initRow member of the associated class.  If the class does not define that static member then the very first record is read from the table to obtain the definition. |
 | 'query' | The SQL SELECT statement that is issued to obtain the subset of the records in the table that this instance can iterate over.  This string includes the ORDER BY, OFFSET, and LIMIT clauses as well as the WHERE clause. |
 | 'count' | The number of records in the record set identified by the WHERE clause.  Note that this is the number of records that would be returned if there were no LIMIT clause in the request. |
+| 'maxsetsize' | The maximum number of records which can be read into memory from the server. |
 
 An Example:
 ```php
@@ -41,8 +42,8 @@ In this case the contents of the response from getInformation is:
 | order      | UserName |
 | initrow    | Array ( [username] => '' [password] => ''  [shapassword] => '' [email] => ''  [auth] => 'pending' [id] => 0 [options] => 1 )  |
 | maxsetsize | 1000     |
-| query]     | SELECT * FROM Users ORDER BY UserName LIMIT 20  |
-| count]     | 177      |
+| query      | SELECT * FROM Users ORDER BY UserName LIMIT 20  |
+| count      | 177      |
 
 Note that `$info['count']` is 177, the total number of entries in the table, and `$user->count()` is 20, the number of entries actually in the set as restricted by the limit value.
 
