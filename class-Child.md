@@ -68,6 +68,7 @@ This class defines the following constants which are the valid values of the 'cp
 * [$Child->getName()](https://github.com/jcobban/Genealogy/wiki/Child-getName)
 * [$Child->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Child-get)
 * [$Child->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Child-set)
+* [$Child->save($xml)](https://github.com/jcobban/Genealogy/wiki/Child-save)
 * [$Child->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Child-delete)
 
 Next: [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
