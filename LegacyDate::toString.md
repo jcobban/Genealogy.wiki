@@ -27,14 +27,14 @@ The template should contain:
 ```
 For examples see the Personxx.html templates.  This is loaded by:
 ```php
-$tranTabTag	= $template->getElementById('tranTab');
+$tranTabTag	            = $template['tranTab'];
 if ($tranTabTag)
 {
     $tranTab		    = array();
     foreach($tranTabTag->childNodes() as $span)
     {
         $key		    = $span->attributes['data-key'];
-        $tranTab[$key]	= trim($span->innerHTML());
+        $tranTab[$key]	    = trim($span->innerHTML());
     }
 }
 ```
