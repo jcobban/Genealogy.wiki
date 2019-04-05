@@ -34,5 +34,5 @@ $blog	= new Blog(array('table'	=> 'Blogs',
 
 The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class Next](https://github.com/jcobban/Genealogy/wiki/class-Next)
+Next: [class BlogSet](https://github.com/jcobban/Genealogy/wiki/class-BlogSet)
 
