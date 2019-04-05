@@ -15,4 +15,4 @@ This protected member is an associative array of named characteristics of the ta
 | 'classname' | Name of the class that implemeneets the interface to this table. |
 | 'initrow' | Default initial row.  This provides information on names, default values, and types of the fields in the table. See [Record::$initRow](https://github.com/jcobban/Genealogy/wiki/Record::$initRow) for details.|
 
-Next: [$recordset->getInformation()](https://github.com/jcobban/Genealogy/wiki/RecordSet::getInformation)
+Next: [$recordset->parms](https://github.com/jcobban/Genealogy/wiki/RecordSet::parms)
