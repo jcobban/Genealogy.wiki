@@ -22,4 +22,4 @@ public offsetUnset ( mixed $offset ) : void
 
 Although this permits treating an instance of Record as if it was an array for many purposes it does not include support for the PHP functions that start with array_ such as `array_key_exists`.
 
-Next: [$record->getInfo()](https://github.com/jcobban/Genealogy/wiki/Record::getInfo)
+Next: [$record->row](https://github.com/jcobban/Genealogy/wiki/Record::row)
