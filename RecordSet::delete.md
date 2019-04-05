@@ -7,7 +7,7 @@ This method deletes all of the records in the set and returns the number of reco
 | parameter | description |
 | $xml      | If boolean true or a string generate XML output to standard output.  If a string then it is used to name the root tag, otherwise the root tag is <cmd>. |
 
-Examples:
+The following would delete all name records with surname 'Smith':
 ```php
 $smiths	     = new RecordSet('Names', array('surname' => 'Smith'));
 $smiths->delete();
