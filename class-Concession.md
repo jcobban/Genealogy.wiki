@@ -12,7 +12,7 @@ This record presents the following fields:
 | 'county'	 | county ID, see [class County](https://github.com/jcobban/Genealogy/wiki/class-County) |  |
 | 'township'	 | township name               |  |
 | 'conid'	 | concession identifier       |  |
-| 'order'	 | order within township       |  |
+| 'order'	 | order within township       | 'conorder' |
 | 'firstlot'	 | first lot number            |  |
 | 'lastlot'	 | last lot number             |  |
 | 'latitude'	 | center latitude of lot 1    |  |
