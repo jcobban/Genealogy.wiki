@@ -9,8 +9,8 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'code3166_1'   | code3166_1    | 'cc'     |
-| 'code639_1'    | code639_1     | 'lang'   |
+| 'code3166_1'   | ISO3166-1 country code   | 'cc'     |
+| 'code639_1'    | ISO 639-1 language code  | 'lang'   |
 | 'name'         | name          |          |
 | 'article'      | article       | 'the'    |
 | 'possessive'   | possessive    | 'of'     |
