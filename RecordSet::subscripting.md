@@ -13,9 +13,7 @@ unset($countries['IO']);	// remove from RecordSet
 $BIOT->delete();	        // actually delete the record
 $BIOT		  = new Country(array('code'	=> 'IO',
 				      'name'	=> 'Diego Garcia');
-$BIOT->save();		        // act
-Up: [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
-ually add record to database
+$BIOT->save();		        // actually add record to database
 $countries['IO']  = $BIOT;	// add to RecordSet
 ```
 Note that the RecordSet is out of alphabetical order by name after these changes.
