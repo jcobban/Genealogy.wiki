@@ -15,7 +15,7 @@ This is a base class that implements common functionality used by all database r
 * [$record->isExisting()](https://github.com/jcobban/Genealogy/wiki/Record::isExisting)
 * [$record->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Record::setTemplate)
 * [$record->setGetModeHTML($newvalue)](https://github.com/jcobban/Genealogy/wiki/Record::setGetModeHTML)
-* [record->get($field)](https://github.com/jcobban/Genealogy/wiki/Record::get)
+* [$record->get($field)](https://github.com/jcobban/Genealogy/wiki/Record::get)
 * [$record->set($field, $value)](https://github.com/jcobban/Genealogy/wiki/Record::set)
 * [$record->isOwner()](https://github.com/jcobban/Genealogy/wiki/Record::isOwner)
 * [$record->addOwner($username)](https://github.com/jcobban/Genealogy/wiki/Record::addOwner)
