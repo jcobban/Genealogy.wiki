@@ -3,6 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Address/Repository List table (tblAR or Addresses).  Each entry in this table contains a hierarchically structured address with information about an entity, for example a repository of archival documents.
 
+## Fields
 This record presents the following fields:
 * 'idar' with synonym 'id'
 * 'kind' with default Address::REPOSITORY
@@ -24,6 +25,7 @@ This record presents the following fields:
 * 'longitude'
 * 'private'
 
+## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
 
 | constant  | description |
