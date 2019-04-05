@@ -15,7 +15,7 @@ This record presents the following fields:
 | 'startyear'    | start year    |  |
 | 'endyear'      | end year      |  |	
 
-Note that 'countrycode' is the first 2 characters of 'domain' and 'province' runs from the 3rd character to the end of 'domain'.
+Note that 'cc' and 'countrycode' are the first 2 characters of 'domain' and 'province' runs from the 3rd character to the end of 'domain'.
 
 ### Table of Contents
 * [new County($parms)](https://github.com/jcobban/Genealogy/wiki/new-County)
