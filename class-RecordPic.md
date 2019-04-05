@@ -14,6 +14,17 @@ This is a class that extends Record to implement common functionality used by al
 | tblTR | Temples   | [Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)   | Picture::IDTYPETemple    | 72    |
 | tblTD | ToDo      | [ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)     | Picture::IDTYPEToDo      | 50    |
 
+## Extended By
+* [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address) 
+* [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)  
+* [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)   
+* [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
+* [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)  
+* [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source)  
+* [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
+* [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)  
+* [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo) 
+
 ## Table of Contents
 * [new RecordPic($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-RecordPic)
 * [$record->displayPictures($type)](https://github.com/jcobban/Genealogy/wiki/RecordPic::displayPictures)
