@@ -3,6 +3,21 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 This is a base class that implements common functionality for accessing a set of instances of a class derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).  An instance of class RecordSet can generally be used anywhere that an array can be used. In particular a RecordSet can be iterated over using foreach, and a recordSet can be passed to [$tag‑>update](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update).
 
 ## Extended By
+* [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+* [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet)
+* [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
+* [class CitationSet](https://github.com/jcobban/Genealogy/wiki/class-CitationSet)
+* [class CountyMarriageReportSet](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageReportSet)
+* [class CountyMarriageSet](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageSet)
+* [class CountySet](https://github.com/jcobban/Genealogy/wiki/class-CountySet)
+* [class DomainSet](https://github.com/jcobban/Genealogy/wiki/class-DomainSet)
+* [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
+* [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
+* [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
+* [class PersonSet](https://github.com/jcobban/Genealogy/wiki/class-PersonSet)
+* [class SubDistrictSet](https://github.com/jcobban/Genealogy/wiki/class-SubDistrictSet)
+* [class TownshipSet](https://github.com/jcobban/Genealogy/wiki/class-TownshipSet)
+* [class UserSet](https://github.com/jcobban/Genealogy/wiki/class-UserSet)
 
 ## Table of Contents
 
