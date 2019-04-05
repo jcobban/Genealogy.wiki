@@ -33,7 +33,7 @@ This is a base class that implements common functionality used by all database r
 * [foreach($record as $fieldname => $value)](https://github.com/jcobban/Genealogy/wiki/Record::foreach)
 * [$record[$fieldName]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting)
 * [$record->row](https://github.com/jcobban/Genealogy/wiki/Record::row)
-* [$record->changed](https://github.com/jcobban/Genealogy/wiki/Record::changed)
+* [$record->changed](https://github.com/jcobban/Genealogy/wiki/Record::changedrow)
 * [$record->former](https://github.com/jcobban/Genealogy/wiki/Record::former)
 * [$record->extras](https://github.com/jcobban/Genealogy/wiki/Record::extras)
 * [$record->needInsert](https://github.com/jcobban/Genealogy/wiki/Record::needInsert)
