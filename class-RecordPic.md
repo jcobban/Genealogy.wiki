@@ -16,12 +16,12 @@ This is a class that extends Record to implement common functionality used by al
 
 ## Extended By
 * [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address) 
-* [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)  
-* [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)   
-* [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
-* [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)  
-* [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source)  
 * [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
+* [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)  
+* [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)  
+* [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
+* [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)   
+* [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source)  
 * [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)  
 * [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo) 
 
