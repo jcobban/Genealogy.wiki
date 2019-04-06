@@ -1,4 +1,6 @@
-$birth->set($fieldname, $value)
+# $birth->set($fieldname, $value)
+
+Up: [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
 
 This method changes the value of a specified field and returns the former value of the field.  This is overloaded as follows:
 
