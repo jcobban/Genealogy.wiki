@@ -14,14 +14,14 @@ $parms may be:
 
 If you wish to find an existing Country record by its name use:
 ```php
-$countries = new RecordSet(array('name' => $name));
-if ($countries->count() > 0)
-    $country	= $countries->rewind();
-else
-    $country	= null;
+$countries = new RecordSet(array('name' => 'America'));
+$country	= $countries->rewind();   // get first country in result
+if ($country)                             // rewind may return false
+    print $country->getName();
 ```
+In this example the RecordSet $countries contains all countries that contain the text 'America' in their names.
 
-The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.  If the ISO code does not correspond to any defined record the constructor completes but `$country‑>isExisting()` returns false.
+The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.  If the ISO code does not correspond to any existing record the constructor completes but `$country‑>isExisting()` returns false and `$country->getName()` returns `"Country: '$code'"`.
 
 Next: [$country->getName()](https://github.com/jcobban/Genealogy/wiki/Country->getName())
 
