@@ -7,25 +7,29 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 
 ## Fields
 This record presents the following fields:
-* 'idar' with synonym 'id'
-* 'kind' with default Address::REPOSITORY
-* 'style'
-* 'addrname' with synonym 'name'
-* 'addrsort' with synonym 'sort'
-* 'address1'
-* 'address2'
-* 'city'
-* 'state'
-* 'zipcode'
-* 'country'
-* 'phone1'
-* 'phone2'
-* 'email'
-* 'homepage'
-* 'addrnotes'
-* 'latitude'
-* 'longitude'
-* 'private'
+
+| field name | description | synonyms |
+| ---------- | ----------- | -------- |
+| 'idar' | idar | 'id' |
+| 'kind' | kind | default Address::REPOSITORY |
+| 'style' | style |  |
+| 'addrname' | name | 'name' |
+| 'addrsort' | sort | 'sort' |
+| 'address1' | address line 1 |  |
+| 'address2' | address line 2 |  |
+| 'city' | city |  |
+| 'state' | state |  |
+| 'zipcode' | postal code |  |
+| 'country' | country |  |
+| 'phone1' | phone 1 |  |
+| 'phone2' | phone 2 |  |
+| 'email' | email |  |
+| 'homepage' | homepage |  |
+| 'addrnotes' | notes |  |
+| 'latitude' | latitude |  |
+| 'longitude' | longitude |  |
+| 'private' | private | |
+
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
