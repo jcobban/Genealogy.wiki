@@ -9,7 +9,7 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'code'         | code          | 'cc' |
+| 'code'         | [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) code          | 'cc' |
 | 'name'         | name          | |
 | 'dialingcode'  | international dialing code | |
 | 'currency'     | currency code | |
