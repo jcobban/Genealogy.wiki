@@ -50,6 +50,7 @@ This is a base class that implements common functionality used by all database r
 * [class Township](https://github.com/jcobban/Genealogy/wiki/class-Township)
 * [class User](https://github.com/jcobban/Genealogy/wiki/class-User)
 
+In the documentation of derived classes methods are only documented if the class-specific implementation exists and has significant behavior that differs from the base implementation.
 
 ## Table of Contents
 * [new Record($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-Record)
