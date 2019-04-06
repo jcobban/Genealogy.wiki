@@ -2,7 +2,7 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriageReport  table (CountyMarriageReports).  Each entry in this table contains the description of a CountyMarriageReport.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriageReport  table (CountyMarriageReports).  Each entry in this table contains the description of a County Marriage Report as submitted annually by an officiant to the Ontario Registrar prior to 1867.
 
 ## Fields
 This record presents the following fields:
