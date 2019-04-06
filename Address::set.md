@@ -13,4 +13,4 @@ This changes the value of the identified field and returns the former value. It 
 | 'preposition' | The new value is ignored. |
 
 
-Next: [$country->toString()](https://github.com/jcobban/Genealogy/wiki/Death::toString)
+Next: [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
