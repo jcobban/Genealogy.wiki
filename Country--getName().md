@@ -5,7 +5,7 @@ Up: [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
 The getName method takes one parameter: 
 
 | parameter | description |
-| --------- | ----------- |:%
+| --------- | ----------- |
 | $lang     | The 2-character ISO language code. The default is 'en' |
 
 For example:
