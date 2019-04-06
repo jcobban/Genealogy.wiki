@@ -53,28 +53,20 @@ Which appears as:
 ### Country Record constructed:
 <table border='1'>
   <tr>
-    <th style="font-style: bold; color: #806000;">
-<i>`code`</i></th>
-    <td  style="color: #806000;">
-CA    </td>
+    <th style="font-style: bold; color: #806000;"><i>`code`</i></th>
+    <td  style="color: #806000;">CA    </td>
   </tr>
   <tr>
-    <th style="font-style: bold; color: #806000;">
-`name`    </th>
-    <td  style="color: #806000;">
-Canada    </td>
+    <th style="font-style: bold; color: #806000;">`name`    </th>
+    <td  style="color: #806000;">Canada    </td>
   </tr>
   <tr>
-    <th style="font-style: bold; color: #806000;">
-`dialingcode`    </th>
-    <td  style="color: #806000;">
-1    </td>
+    <th style="font-style: bold; color: #806000;">`dialingcode`    </th>
+    <td  style="color: #806000;">1    </td>
   </tr>
   <tr>
-    <th style="font-style: bold; color: #806000;">
-`currency`    </th>
-    <td  style="color: #806000;">
-CAD    </td>
+    <th style="font-style: bold; color: #806000;">`currency`    </th>
+    <td  style="color: #806000;">CAD    </td>
   </tr>
 </table>
 
