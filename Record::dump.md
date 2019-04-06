@@ -51,10 +51,10 @@ CAD    </td>
 Which appears as:
 
 ### Country Record constructed:
-<table border='1' style="color: #806000;">
+<table border='1'>
   <tr>
     <th style="font-style: bold; color: #806000;">
-<i>`code`</i>    </th>
+<i>`code`</i></th>
     <td  style="color: #806000;">
 CA    </td>
   </tr>
