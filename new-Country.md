@@ -19,7 +19,7 @@ $country	= $countries->rewind();   // get first country in result
 if ($country)                             // rewind may return false
     print $country->getName();
 ```
-In this example the RecordSet $countries contains all countries that contain the text 'America' in their names.
+In this example the RecordSet $countries contains all countries that contain the text 'America' in their names. On 6 Apr 2019 $country was set to "American Samoa" because that comes alphabetically before "United States of America".
 
 The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.  If the ISO code does not correspond to any existing record the constructor completes but `$country‑>isExisting()` returns false and `$country->getName()` returns `"Country: '$code'"`.
 
