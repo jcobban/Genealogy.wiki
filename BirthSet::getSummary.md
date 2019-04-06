@@ -16,4 +16,4 @@ Example:
 $births	= new BirthSet(array('domain' => 'CAON'));
 $result	= $births->getSummary();
 ```	 
-Next: [$set->getName()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getName)
+Next: [$set->getStatistics()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getStatistics)
