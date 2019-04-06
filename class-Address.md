@@ -43,8 +43,8 @@ This class defines the following constants which indicate the purpose to which t
 
 ### Table of Contents
 * [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
-* [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address-get)
-* [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address-set)
+* [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
+* [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address::set)
 * [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address-toString)
 * [$address->_toString()](https://github.com/jcobban/Genealogy/wiki/Address-_toString)
 * [$address->mergeAddresses($from)](https://github.com/jcobban/Genealogy/wiki/Address-mergeAddresses)
