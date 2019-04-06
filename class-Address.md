@@ -39,14 +39,14 @@ This class defines the following constants which indicate the purpose to which t
 | Address::MAILING: | the record represents a mailing address. |
 | Address::EVENT: | the record represents the structured address of an event, used as an alternative to the unstructured Location record. |
 | Address::REPOSITORY: | the record represents the address of an institution that holds original source documents. |
-| Address::MAXKIND: | this constant is the highest value of kind currently defined. |
+| Address::MAXKIND: | this constant is the highest value of 'ind' currently defined. |
 
 ### Table of Contents
 * [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
 * [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
 * [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address::set)
-* [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address-toString)
-* [$address->_toString()](https://github.com/jcobban/Genealogy/wiki/Address-_toString)
-* [$address->mergeAddresses($from)](https://github.com/jcobban/Genealogy/wiki/Address-mergeAddresses)
+* [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
+* [$address->_toString()](https://github.com/jcobban/Genealogy/wiki/Address||__toString)
+* [$address->mergeAddresses($from)](https://github.com/jcobban/Genealogy/wiki/Address::mergeAddresses)
 
 Next: [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
