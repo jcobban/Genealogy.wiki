@@ -13,5 +13,13 @@ $parms may be:
 
 The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
+Examples:
+```php
+$birthParms	= array(‘regyear'	=> 1871,
+		        ‘regnum'	=> array($first, “:$last”);
+$births		= new BirthSet($getParms);
+```
+returns the set of instances of class Birth which match the specified year and have a registration number between $first and $last inclusive.
+
 Next: [$birthSet->getSummary()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getSummary)
 
