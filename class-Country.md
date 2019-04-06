@@ -17,11 +17,8 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
-* [$Country->getName()](https://github.com/jcobban/Genealogy/wiki/Country-getName)
-* [$Country->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Country-get)
-* [$Country->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Country-set)
-* [$Country->save($xml)](https://github.com/jcobban/Genealogy/wiki/Country-delete)
-* [$Country->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Country-save)
+* [$Country->getName($countrycode)](https://github.com/jcobban/Genealogy/wiki/Country-getName)
+
 
 Next: [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
 
