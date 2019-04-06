@@ -10,9 +10,9 @@ This record presents the following fields:
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
 | 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) identifier | 'regdomain', 'domain', 'm_domain'  |
-| 'm_volume'            | volume        | 'volume'   |
-| 'm_reportno'          | reportno      | 'reportno'   |
-| 'm_itemno'            | itemno        | 'itemno'   |
+| 'm_volume'            | Ontario Archives microfilm reel number | 'volume'   |
+| 'm_reportno'          | report no      | 'reportno'   |
+| 'm_itemno'            | item no within the report | 'itemno'   |
 | 'm_role'              | role          | 'role'   |
 | 'm_givennames'        | given names    | 'givennames'   |
 | 'm_surname'           | surname       | 'surname'   |
