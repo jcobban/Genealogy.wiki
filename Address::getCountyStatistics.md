@@ -1,0 +1,27 @@
+# $birthSet->getCountyStatistics()
+
+Up: [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+
+This method obtains statistics grouped at the Township level.
+
+It returns an array each row of which is an associative array containing the following values for each town, city, or township in the county:
+
+| field name   | contents |
+| ------------ | -------- |
+| b_regcounty  | county code |
+| b_regtownship | township name |
+| count        | number of transcribed records for the township |
+| linkcount    | number of transcriptions linked to the family tree for the township |
+| Low          | Lowest registration number in the township |
+| high         | highest registration number in the township |
+
+Examples:
+```php
+$births		= new BirthSet(array('domain'	=> 'CAON',
+				     'year'	=> 1887,
+				     'county'	=> 'Msx'));
+$result		= $births->getCountyStatistics();	
+```
+
+Next: [class Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog)
+
