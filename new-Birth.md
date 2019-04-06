@@ -28,6 +28,6 @@ $Birth	= new Birth($domain, // or $domainObj
 
 The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+Next: [$birth->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Birth::set)
 
 
