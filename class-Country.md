@@ -11,8 +11,8 @@ This record presents the following fields:
 | -------------- | ------------- | -------- |
 | 'code'         | [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) code          | 'cc' |
 | 'name'         | name          | |
-| 'dialingcode'  | international dialing code | |
-| 'currency'     | currency code | |
+| 'dialingcode'  | E.164 international dialing code | |
+| 'currency'     | ISO 4217 currency code | |
 
 
 ### Table of Contents
