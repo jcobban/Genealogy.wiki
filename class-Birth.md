@@ -6,43 +6,47 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-* 'b_regdomain' or 'regdomain'
-* 'b_regyear' or 'regyear' or 'year'
-* 'b_regnum' or 'regnum' or 'num'
-* 'b_regcounty' or 'regcounty' or 'county'
-* 'b_regtownship' or 'regtownship' or 'township'
-* 'b_msvol' or 'msvol'
-* 'b_surname' or 'surname'
-* 'b_surnamesoundex' or 'surnamesoundex'
-* 'b_givennames' or 'givennames'
-* 'b_sex' or 'sex'
-* 'b_birthplace' or 'birthplace'
-* 'b_birthdate' or 'birthdate'
-* 'b_calcbirth' or 'calcbirth'
-* 'b_parentsmarried' or 'parentsmarried'
-* 'b_fathername' or 'fathername'
-* 'b_fatheroccupation' or 'fatheroccupation'
-* 'b_fatheroccplace' or 'fatheroccplace'
-* 'b_mothername' or 'mothername'
-* 'b_motheroccupation' or 'motheroccupation'
-* 'b_motheroccplace' or 'motheroccplace'
-* 'b_formerhusband' or 'formerhusband'
-* 'b_marriageplace' or 'marriageplace'
-* 'b_marriagedate' or 'marriagedate'
-* 'b_accoucheur' or 'accoucheur'
-* 'b_informant' or 'informant'
-* 'b_informantres' or 'informantres'
-* 'b_informantrel' or 'informantrel'
-* 'b_regdate' or 'regdate'
-* 'b_registrar' or 'registrar'
-* 'b_remarks' or 'remarks'
-* 'b_image' or 'image'
-* 'b_originalvolume' or 'originalvolume' or 'volume'
-* 'b_originalpage' or 'originalpage' or 'page'
-* 'b_originalitem' or 'originalitem' or 'item'
-* 'b_idir' or 'idir'
-* 'b_changedby' or 'changedby'
-* 'b_changedate' or 'changedate'
+| name           | description   | synonyms |
+| -------------- | ------------- | -------- |
+| 'b_regdomain'         | domain                | 'regdomain', 'domain' |
+| 'b_regyear'           | registration year     | 'regyear', 'year' |
+| 'b_regnum'            | registration num      | 'regnum', 'num' |
+| 'b_regcounty'         | registration county   | 'regcounty', 'county' |
+| 'b_regtownship'       | registration township | 'regtownship', 'township' |
+| 'b_msvol'             | Ontario Archives microfilm reel   | 'msvol' |
+| 'b_surname'           | surname               | 'surname' |
+| 'b_surnamesoundex'    | surname soundex       | 'surnamesoundex' |
+| 'b_givennames'        | given names           | 'givennames' |
+| 'b_sex'               | sex                   | 'sex' |
+| 'b_birthplace'        | birth place           | 'birthplace' |
+| 'b_birthdate'         | birth date            | 'birthdate' |
+| 'b_calcbirth'         | calc birth            | 'calcbirth' |
+| 'b_parentsmarried'    | parents married       | 'parentsmarried' |
+| 'b_fathername'        | father's name         | 'fathername' |
+| 'b_fatheroccupation'  | father's occupation   | 'fatheroccupation' |
+| 'b_fatheroccplace'    | father's occplace     | 'fatheroccplace' |
+| 'b_mothername'        | mother's name         | 'mothername' |
+| 'b_motheroccupation'  | mother's occupation   | 'motheroccupation' |
+| 'b_motheroccplace'    | mother's occplace     | 'motheroccplace' |
+| 'b_formerhusband'     | former husband        | 'formerhusband' |
+| 'b_marriageplace'     | marriage place        | 'marriageplace' |
+| 'b_marriagedate'      | marriage date         | 'marriagedate' |
+| 'b_accoucheur'        | accoucheur            | 'accoucheur' |
+| 'b_informant'         | informant             | 'informant' |
+| 'b_informantres'      | informant res         | 'informantres' |
+| 'b_informantrel'      | informant rel         | 'informantrel' |
+| 'b_regdate'           | registration date     | 'regdate' |
+| 'b_registrar'         | registrar             | 'registrar' |
+| 'b_remarks'           | remarks               | 'remarks' |
+| 'b_image'             | image                 | 'image' |
+| 'b_originalvolume'    | original volume       | 'originalvolume', 'volume' |
+| 'b_originalpage'      | original page         | 'originalpage', 'page' |
+| 'b_originalitem'      | original item         | 'originalitem', 'item' |
+| 'b_idir'              | idir                  | 'idir' |
+| 'b_changedby'         | changed by            | 'changedby' |
+| 'b_changedate'        | changed date          | 'changedate' |
+
+
 
 ### Table of Contents
 * [new Birth($parms)](https://github.com/jcobban/Genealogy/wiki/new-Birth)
