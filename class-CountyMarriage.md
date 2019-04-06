@@ -14,18 +14,18 @@ This record presents the following fields:
 | 'm_reportno'          | reportno      | 'reportno'   |
 | 'm_itemno'            | itemno        | 'itemno'   |
 | 'm_role'              | role          | 'role'   |
-| 'm_givennames'        | givennames    | 'givennames'   |
+| 'm_givennames'        | given names    | 'givennames'   |
 | 'm_surname'           | surname       | 'surname'   |
-| 'm_surnamesoundex'    | surnamesoundex | 'surnamesoundex'   |
+| 'm_surnamesoundex'    | surname soundex | 'surnamesoundex'   |
 | 'm_age'               | age           | 'age'   |
 | 'm_residence'         | residence     | 'residence'   |
-| 'm_birthplace'        | birthplace    | 'birthplace'   |
-| 'm_fathername'        | fathername    | 'fathername'   |
-| 'm_mothername'        | mothername    | 'mothername'   |
+| 'm_birthplace'        | birth place    | 'birthplace'   |
+| 'm_fathername'        | father's name    | 'fathername'   |
+| 'm_mothername'        | mother's name    | 'mothername'   |
 | 'm_date'              | date          | 'date'   |
-| 'm_licensetype'       | licensetype   | 'licensetype'   |
-| 'm_witnessname'       | witnessname   | 'witnessname'   |
-| 'm_idir'              | idir          | 'idir'   |
+| 'm_licensetype'       | license type   | 'licensetype'   |
+| 'm_witnessname'       | witness name   | 'witnessname'   |
+| 'm_idir'              | link to family tree | 'idir'   |
 | 'm_remarks'           | remarks       | 'remarks'   |
 
 
