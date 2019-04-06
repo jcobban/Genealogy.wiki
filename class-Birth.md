@@ -50,7 +50,7 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Birth($parms)](https://github.com/jcobban/Genealogy/wiki/new-Birth)
-* [$Birth->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Birth-set)
+* [$birth->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Birth::set)
 
 Next: [new Birth($parms)](https://github.com/jcobban/Genealogy/wiki/new-Birth)
 
