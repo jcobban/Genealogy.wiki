@@ -8,4 +8,4 @@ This returns a string containing the name of the instance. In the base definitio
 | --------- | ----------- |
 | $options  | This is defined so that derived classes can override this function and use the parameter to customize the output.  It has no action in the base implementation. |
 
-Next: [$record->isExisting()](https://github.com/jcobban/Genealogy/wiki/Record::isExisting)
+Next: [$record->__toString()](https://github.com/jcobban/Genealogy/wiki/Record::__toString)
