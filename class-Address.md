@@ -1,6 +1,8 @@
 # class Address
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Address.inc)
+
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Address/Repository List table (tblAR or Addresses).  Each entry in this table contains a hierarchically structured address with information about an entity, for example a repository of archival documents.
 
 ## Fields
