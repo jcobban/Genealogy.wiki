@@ -20,4 +20,4 @@ $births		= new BirthSet(array('domain'	=> 'CAON',
 $result		= $births->getStatistics();
 ```
 
-Next: [$set->getCountyStatistics()](https://github.com/jcobban/Genealogy/wiki/Address::getCountyStatistics)
+Next: [$set->getCountyStatistics()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getCountyStatistics)
