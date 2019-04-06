@@ -7,5 +7,12 @@ This returns a string containing the name of the instance. In the base definitio
 | parameter | description |
 | --------- | ----------- |
 | $options  | This is defined so that derived classes can override this function and use the parameter to customize the output.  It has no action in the base implementation. |
-
+```php
+$country       = new Record(array('code' => 'CA')), 'Countries');
+print $country->getName(); // prints "Canada"
+$birth         = new Birth(array('regdomain'  => 'CAON',
+                                 'regyear'    => 1896,
+                                 'regnum'     => 12345));
+print $birth->getName(); // prints "Birth: d_regdomain=CAON,d_regyear=1897,d_regnum=12345"
+```
 Next: [$record->__toString()](https://github.com/jcobban/Genealogy/wiki/Record::__toString)
