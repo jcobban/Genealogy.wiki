@@ -2,14 +2,14 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a CountyMarriage.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a Marriage as reported by an officiant to the County Registrar prior to 1867.
 
 ## Fields
 This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'm_regdomain'         | regdomain     | 'regdomain', 'domain', 'm_domain'  |
+| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)) identifier | 'regdomain', 'domain', 'm_domain'  |
 | 'm_volume'            | volume        | 'volume'   |
 | 'm_reportno'          | reportno      | 'reportno'   |
 | 'm_itemno'            | itemno        | 'itemno'   |
