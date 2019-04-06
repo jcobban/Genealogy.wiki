@@ -12,4 +12,4 @@ The parameters for this method are:
 | --------- | ----------- |
 | $value    | The string value used for the comparison. | 
 
-Next: [$recordset->table](https://github.com/jcobban/Genealogy/wiki/RecordSet::table)
+Next: [$recordset->rewind()](https://github.com/jcobban/Genealogy/wiki/RecordSet::rewind)
