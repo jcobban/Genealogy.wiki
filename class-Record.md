@@ -1,5 +1,7 @@
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Record.inc)
+
 This is a base class that implements common functionality used by all database record classes. In particular:
 
 * The value of a column within a record is read and modified by using subscripts, as if it is an array, with the class implementation maintaining the logical integrity of the database.
