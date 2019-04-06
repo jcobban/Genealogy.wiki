@@ -51,29 +51,29 @@ CAD    </td>
 Which appears as:
 
 ### Country Record constructed:
-<table border='1'>
+<table border='1' style="color: #806000;">
   <tr>
-    <th class='label'>
+    <th style="font-style: bold; color: #806000;">
 <i>`code`</i>    </th>
-    <td class='dataleft'>
+    <td  style="color: #806000;">
 CA    </td>
   </tr>
   <tr>
-    <th class='label'>
+    <th style="font-style: bold; color: #806000;">
 `name`    </th>
-    <td class='dataleft'>
+    <td  style="color: #806000;">
 Canada    </td>
   </tr>
   <tr>
-    <th class='label'>
+    <th style="font-style: bold; color: #806000;">
 `dialingcode`    </th>
-    <td class='dataleft'>
+    <td  style="color: #806000;">
 1    </td>
   </tr>
   <tr>
-    <th class='label'>
+    <th style="font-style: bold; color: #806000;">
 `currency`    </th>
-    <td class='dataleft'>
+    <td  style="color: #806000;">
 CAD    </td>
   </tr>
 </table>
