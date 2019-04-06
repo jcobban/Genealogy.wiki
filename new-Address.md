@@ -17,4 +17,4 @@ to restrict the search for the record with matching name and kind and the lowest
 
 The constructor throws an exception if it is unable to complete due to bad parameters.
 
-Next: [$address->getName()](https://github.com/jcobban/Genealogy/wiki/Address::getName)
+Next: [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
