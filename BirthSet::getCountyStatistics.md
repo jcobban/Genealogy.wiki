@@ -2,7 +2,7 @@
 
 Up: [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
 
-This method obtains statistics grouped at the Township level.  For clarity it should be renamed getTownshipStatistics. It should be called on an instance of BirthSet that has been selected for a single County, but that is not essential as in most administrative domains enforce distinct township names.
+This method obtains statistics grouped at the Township level.  For clarity it should be renamed getTownshipStatistics. It should be called on an instance of BirthSet that has been selected for a single County, but that is not essential as most administrative domains enforce distinct township names.
 
 It returns an array each row of which is an associative array containing the following values for each town, city, or township in the county:
 
