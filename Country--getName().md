@@ -6,7 +6,7 @@ The getName method takes one parameter:
 
 | parameter | description |
 | --------- | ----------- |
-| $lang     | The 2-character ISO language code. The default is 'en' |
+| $lang     | The 2-character ISO language code. The default is 'en'.  If there is no language specific name for the Country the English name is returned. |
 
 For example:
 ```php
