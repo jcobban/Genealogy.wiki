@@ -1,5 +1,7 @@
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/RecordPic.inc)
+
 This is a class that extends Record to implement common functionality used by all database record classes that can have dependent instances of the [class Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).  Those classes are as follows, with the indicated default picture type:
 
 | Table | External  | Class    | Default Picture Type     | value |
