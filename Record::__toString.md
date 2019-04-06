@@ -8,4 +8,4 @@ print $record;
 ``` 
 This method returns the value of [$record->getName()](https://github.com/jcobban/Genealogy/wiki/Record::getName).
 
-Next: [$record->__toString()](https://github.com/jcobban/Genealogy/wiki/Record::__toString)
+Next: [$record->isExisting()](https://github.com/jcobban/Genealogy/wiki/Record::isExisting)
