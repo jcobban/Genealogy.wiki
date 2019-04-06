@@ -14,7 +14,7 @@ $parms may be:
 
 If you wish to find an existing Country record by its name use:
 ```php
-$countries = new RecordSet(array('name' => 'America'));
+$countries      = new RecordSet(array('name' => 'America'));
 $country	= $countries->rewind();   // get first country in result
 if ($country)                             // rewind may return false
     print $country->getName();
