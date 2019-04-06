@@ -9,7 +9,7 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)) identifier | 'regdomain', 'domain' |
+| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) identifier | 'regdomain', 'domain' |
 | 'm_volume'         | Ontario Archives microfilm volume | 'volume' |
 | 'm_reportno'       | report no       | 'reportno' |
 | 'm_page'           | page           | 'page' |
