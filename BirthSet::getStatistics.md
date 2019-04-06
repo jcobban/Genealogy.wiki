@@ -8,7 +8,7 @@ It returns an array with one row for each county in the set, which is an associa
 | field name   | contents |
 | ------------ | -------- |
 | b_regcounty  | county code.  See [class County](https://github.com/jcobban/Genealogy/wiki/class-County). | 
-| surnamecount | number of transcribed records |
+| count        | number of transcribed records |
 | linkcount    | number of birth transcriptions that are linked to the family tree |
 | low          | lowest registration number within the county |
 | high         | highest registration number within the county |
