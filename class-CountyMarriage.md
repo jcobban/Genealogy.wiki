@@ -9,7 +9,7 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)) identifier | 'regdomain', 'domain', 'm_domain'  |
+| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) identifier | 'regdomain', 'domain', 'm_domain'  |
 | 'm_volume'            | volume        | 'volume'   |
 | 'm_reportno'          | reportno      | 'reportno'   |
 | 'm_itemno'            | itemno        | 'itemno'   |
