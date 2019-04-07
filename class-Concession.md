@@ -23,10 +23,10 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Concession($parms)](https://github.com/jcobban/Genealogy/wiki/new-Concession)
-* [$Concession->getName()](https://github.com/jcobban/Genealogy/wiki/Concession-getName)
-* [$Concession->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Concession-get)
-* [$Concession->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Concession-set)
-* [$Concession->save($xml)](https://github.com/jcobban/Genealogy/wiki/Concession-delete)
-* [$Concession->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Concession-save)
+* [$Concession->getName()](https://github.com/jcobban/Genealogy/wiki/Concession::getName)
+* [$Concession->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Concession::get)
+* [$Concession->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Concession::set)
+* [$Concession->save($xml)](https://github.com/jcobban/Genealogy/wiki/Concession::delete)
+* [$Concession->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Concession::save)
 
 Next: [new Concession($parms)](https://github.com/jcobban/Genealogy/wiki/new-Concession)
