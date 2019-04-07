@@ -1,4 +1,4 @@
-# function keyDownPaging(event)()
+# function keyDownPaging(event)
 
 Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
 
