@@ -22,5 +22,6 @@ For example:
 	    $record->set('BaptismNote', $note);
 	$record->set('LDSB', $templeReady);
 ```
+This method is generally overloaded in each of the derived classes but if the only additional functionality is validation of field values then the method is not documented.
 
 Next: [$record->isOwner()](https://github.com/jcobban/Genealogy/wiki/Record::isOwner)
