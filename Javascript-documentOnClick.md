@@ -1,0 +1,1 @@
+# function documentOnClick(event)
