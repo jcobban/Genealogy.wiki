@@ -44,4 +44,4 @@ requires that the following division be defined:
 ```
  
 
-Next: [Help-Page-Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
+Next: [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
