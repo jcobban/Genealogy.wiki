@@ -16,7 +16,6 @@ Common functionality which must be performed for all pages once they are loaded 
 
 ## Table of Contents
 * [function commonInit(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-commonInit)
-* [function getArgs()](https://github.com/jcobban/Genealogy/wiki/Javascript-getArgs)
 * [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 * [function keyDown(e)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDown)
 * [function displayMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayMenu)
