@@ -17,7 +17,7 @@ Common functionality which must be performed for all pages once they are loaded 
 ## Table of Contents
 * [function commonInit(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-commonInit)
 * [function getArgs()](https://github.com/jcobban/Genealogy/wiki/Javascript-getArgs)
-* [Common Dialog Support)(https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
+* [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 * [function getHelpPopupOption()](https://github.com/jcobban/Genealogy/wiki/Javascript-getHelpPopupOption)
 * [function addHelpAbbrs(helpDiv, abbrTable)](https://github.com/jcobban/Genealogy/wiki/Javascript-addHelpAbbrs)
 * [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
