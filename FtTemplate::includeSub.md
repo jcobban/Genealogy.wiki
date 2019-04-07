@@ -49,4 +49,4 @@ This defines a dialog which is displayed at run-time by JavaScript.  If this fil
     </form>
 ```
 
-Next: [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/FtTemplate::customization)
+Next: [$template->customization()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::customization)
