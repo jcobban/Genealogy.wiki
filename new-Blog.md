@@ -10,7 +10,7 @@ The constructor for an instance of Blog takes one parameter:
 
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
-* `array('bl_index' => integer)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  
+* `array('bl_index' => integer)` specifies the unique numeric key of the existing record in the table that is to be used to initialize the new instance.  
 *  To create a new Blog entry supply the fields to initialize the record, excluding 'bl_index' and 'bl_datetime', which are set by the constructor. For example to send a message to a specific user:
 ```php
 $user   = new User(array('email'        => 'something@gmail.com'));
