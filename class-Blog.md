@@ -10,7 +10,7 @@ This record presents the following fields:
 | field name    | description | synonyms |
 | ------------- | ----------- | -------- |
 | 'bl_index'    | index       | 'index' or 'id' or 'blid' |
-| 'bl_datetime' | datetime    | 'datetime' |
+| 'bl_datetime' | date & time posted    | 'datetime' |
 | 'bl_username' | username    | 'username' |
 | 'bl_table'    | table name  | 'table' |
 | 'bl_keyname'  | key field name | 'keyname' |
