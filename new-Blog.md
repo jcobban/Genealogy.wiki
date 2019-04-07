@@ -25,7 +25,7 @@ $blog	= new Blog(array('table'	=> 'Persons',
 			 'keyvalue'	=> $idir,
 			 'text'		=> $message));
 ```
-A Blog record can even be associated with another Blog record which is used to associate responses or followup messages:
+8 A Blog record can even be associated with another Blog record which is used to associate responses or followup messages:
 ```php
 $blog	= new Blog(array('table'	=> 'Blogs',
 			 'keyvalue'	=> $blid,
