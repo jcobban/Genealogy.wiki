@@ -11,10 +11,10 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'domain' | domain identifier | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
-| 'language' | language | 'lang' |
-| 'name' | name |  |
-| 'resourcesurl' | resourcesurl | |
+| 'domain' | domain identifier string | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
+| 'language' | language code, either 'll' or 'll-CC' | 'lang' |
+| 'name' | name of the Domain in the specified language|  |
+| 'resourcesurl' | resources URL | |
 
 Fields 'countrycode' and 'cc' reference the first two characters of 'domain'.
 
