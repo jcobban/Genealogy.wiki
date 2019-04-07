@@ -6,14 +6,17 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 
 ## Fields
 This record presents the following fields:
-* 'idar' with synonym 'id'
-* 'bl_index' or 'index' or 'id' or 'blid'
-* 'bl_datetime' or 'datetime'
-* 'bl_username' or 'username'
-* 'bl_table' or 'table'
-* 'bl_keyvalue' or 'keyvalue'
-* 'bl_text' or 'text'
-* 'blogname' or 'title' or 'subject'
+
+| field name    | description | synonyms |
+| ------------- | ----------- | -------- |
+| 'bl_index'    | index       | 'index' or 'id' or 'blid' |
+| 'bl_datetime' | datetime    | 'datetime' |
+| 'bl_username' | username    | 'username' |
+| 'bl_table'    | table name  | 'table' |
+| 'bl_keyname'  | key field name | 'keyname' |
+| 'bl_keyvalue' | key value   | 'keyvalue' |
+| 'bl_text'     | text        | 'text' |
+| 'blogname'    | blog name   | 'title' or 'subject' |
 
 
 ### Table of Contents
