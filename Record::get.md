@@ -18,5 +18,14 @@ In the following example $address is an instance of [class Address](https://gith
 	$template->set('ZIPCODE',	$address->get('zipcode'));
 	$template->set('COUNTRY',	$address->get('country'));
 ```
+However in my opinion the following is more intuitively understandable:
+```php
+	$template->set('ADDRESS1',	$address['address1']);
+	$template->set('ADDRESS2',	$address['address2']);
+	$template->set('CITY',		$address['city']);
+	$template->set('STATE',		$address['state']);
+	$template->set('ZIPCODE',	$address['zipcode']);
+	$template->set('COUNTRY',	$address['country']);
+```
 
 Next: [$record->set()](https://github.com/jcobban/Genealogy/wiki/Record::set)
