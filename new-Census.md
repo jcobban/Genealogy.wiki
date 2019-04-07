@@ -13,6 +13,11 @@ $parms may be:
 * `array('censusid' => string)` specifies the unique identifier of the record in the table that is to be used to initialize the new instance.  
 * `array('name' => string)` specifies the unique name of the record in the table that is to be used to initialize the new instance.  
 
+For example:
+```php
+$census        = new Census(array('censusid' => 'CA1881'));
+$census        = new Census(array('name' => '1881 Census of Canada'));
+```
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
