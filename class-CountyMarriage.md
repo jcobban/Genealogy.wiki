@@ -31,10 +31,10 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new CountyMarriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-CountyMarriage)
-* [$countyMarriage->getName()](https://github.com/jcobban/Genealogy/wiki/CountyMarriage-getName)
-* [$countyMarriage->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage-get)
-* [$countyMarriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage-set)
-* [$countyMarriage->save($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage-delete)
-* [$countyMarriage->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage-save)
+* [$countyMarriage->getName()](https://github.com/jcobban/Genealogy/wiki/CountyMarriage::getName)
+* [$countyMarriage->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage::get)
+* [$countyMarriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage::set)
+* [$countyMarriage->save($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage::delete)
+* [$countyMarriage->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriage::save)
 
 Next: [new CountyMarriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-CountyMarriage)
