@@ -1,4 +1,3 @@
-# HTML Template Guide
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
