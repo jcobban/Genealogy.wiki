@@ -1,4 +1,4 @@
-# function keyDown()
+# function keyDown(ev)
 
 Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
 
