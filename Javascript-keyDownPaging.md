@@ -6,4 +6,4 @@ Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jsc
 
 The function 
 
-Next: [function keyDownPaging(e)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownPaging)
+Next:  [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
