@@ -7,6 +7,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 This class is derived from class Template to implement the specific functionality required by the sample Family Tree web-site application.
 
 * [New FtTemplate($include, $dialog)](https://github.com/jcobban/Genealogy/wiki/new-FtTemplate)
+* [$template->includeSub($filename, $submarker, $after)](https://github.com/jcobban/Genealogy/wiki/FtTemplate::includeSub)
 * [$template->customization()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::customization)
 * [$template->displayBegin()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::displayBegin)
 * [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::displayEnd)
