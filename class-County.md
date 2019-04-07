@@ -19,10 +19,10 @@ Note that 'cc' and 'countrycode' are the first 2 characters of 'domain' and 'pro
 
 ### Table of Contents
 * [new County($parms)](https://github.com/jcobban/Genealogy/wiki/new-County)
-* [$county->getName()](https://github.com/jcobban/Genealogy/wiki/County-getName)
-* [$county->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/County-get)
-* [$county->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/County-set)
-* [$county->save($xml)](https://github.com/jcobban/Genealogy/wiki/County-delete)
-* [$county->delete($xml)](https://github.com/jcobban/Genealogy/wiki/County-save)
+* [$county->getName()](https://github.com/jcobban/Genealogy/wiki/County::getName)
+* [$county->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/County::get)
+* [$county->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/County::set)
+* [$county->save($xml)](https://github.com/jcobban/Genealogy/wiki/County::delete)
+* [$county->delete($xml)](https://github.com/jcobban/Genealogy/wiki/County::save)
 
 Next: [new County($parms)](https://github.com/jcobban/Genealogy/wiki/new-County)
