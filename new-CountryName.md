@@ -16,8 +16,11 @@ $name       = new CountryName(array('cc'    => 'US',
                                     'lang'  => 'it'));
 print $name->getName();
 ```
-The above requests creating an instance of CountryName with the Italian name of the United States of America.  On 6 Apr 2019 there was no entry in the CountryNames table for the Italian name of the United States of America so the above would print "United States of America".
-
-The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
+The above requests creating an instance of CountryName with the Italian name of the United States of America.  On 6 Apr 2019 there was no entry in the CountryNames table for the Italian name of the United States of America so the above would print "United States of America".  If all you want is the name you may also do:
+```php
+$usa            = new Country(array('cc'    => 'US'));
+print $usa->getName('it');
+```
+The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
 Next: [$countryName->getName()](https://github.com/jcobban/Genealogy/wiki/CountryName::getName)
