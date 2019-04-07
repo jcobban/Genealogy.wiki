@@ -1,3 +1,5 @@
+Up: [JavaScript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
+
 * [function getHelpPopupOption()](https://github.com/jcobban/Genealogy/wiki/Javascript-getHelpPopupOption)
 * [function addHelpAbbrs(helpDiv, abbrTable)](https://github.com/jcobban/Genealogy/wiki/Javascript-addHelpAbbrs)
 * [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
