@@ -10,6 +10,8 @@ The normal view of a family within the tree is as a human-oriented report. That 
 
 This site measures the completeness of research by tracking what percentage of each original source has been referenced by citations from the family tree.  This also means that when you examine the transcription of a source document you can see which individuals in the family tree are documented by each page, or even each item on a page of a document.
 
+![Progress of Research](https://www.jamescobban.net/Images/TranscriptionStatistics.png)
+
 ## Overview
 The implementation divides the functionality into layers:
 * The database server provides the standard [Structured Query Language (SQL)](https://en.wikipedia.org/wiki/SQL) command interface to a relational database.  The current implementation uses the MySQL© server or the MariaDB© SQL server, but as far as possible supports any implementation by avoiding non-standard features of the SQL language.
