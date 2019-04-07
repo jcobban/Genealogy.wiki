@@ -13,8 +13,9 @@ $parms may be:
 * `array('id' => integer)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  
 *  To create a new Blog entry supply the fields to initialize the record, excluding 'bl_index' and 'bl_datetime', which are set by the constructor. For example to send a message to a specific user:
 ```php
+$user   = new User(array('email'        => 'something@gmail.com'));
 $blog	= new Blog(array('table'	=> 'Users',
-			 'keyvalue'	=> $uidnum,
+			 'keyvalue'	=> $user['id'],
 			 'text'		=> $message));
 ```
 * To associate a new Blog entry with a particular individual in the family tree it is necessary to identify which of the two unique keys of the Person record to use:
