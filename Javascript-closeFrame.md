@@ -6,4 +6,4 @@ Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jsc
 
 The function 
 
-Next:  [function closeFrame()](https://github.com/jcobban/Genealogy/wiki/Javascript-closeFrame)
+Next: [HTML Template Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
