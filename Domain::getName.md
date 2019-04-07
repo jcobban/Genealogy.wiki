@@ -10,6 +10,3 @@ This method returns the name of the Domain from the current record.  It has one 
 
 Next: [$domain->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Domain::get)
 
-=============================================
-
-Next: [$domain->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Domain::get)
