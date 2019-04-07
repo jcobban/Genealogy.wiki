@@ -12,7 +12,7 @@ For example:
 ```php
 $country        = new Country(array('code' => 'US'));
 print $country->getName();     // prints "United States of America"
-print $country->getName('fr'); // prints "États Unies de l'Ameriquee"
+print $country->getName('fr'); // prints "États Unies de l'Amerique"
 print $country->getName('es'); // prints "Estados Unidos del America"
 print $country->getName('de'); // prints "Vereinigte Staaten von Amerika "
 $country        = new Country(array('code' => 'XX'));
