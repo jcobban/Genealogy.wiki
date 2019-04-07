@@ -24,11 +24,11 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
-* [$Census->getName()](https://github.com/jcobban/Genealogy/wiki/Census-getName)
-* [$Census->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Census-get)
-* [$Census->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Census-set)
-* [$Census->save($xml)](https://github.com/jcobban/Genealogy/wiki/Census-save)
-* [$Census->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Census-delete)
+* [$census->getName()](https://github.com/jcobban/Genealogy/wiki/Census::getName)
+* [$census->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Census::get)
+* [$census->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Census::set)
+* [$census->save($xml)](https://github.com/jcobban/Genealogy/wiki/Census::save)
+* [$census->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Census::delete)
 
 Next: [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
 
