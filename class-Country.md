@@ -17,7 +17,7 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
-* [$Country->getName($countrycode)](https://github.com/jcobban/Genealogy/wiki/Country-getName)
+* [$Country->getName($countrycode)](https://github.com/jcobban/Genealogy/wiki/Country::getName)
 
 
 Next: [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
