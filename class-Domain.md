@@ -24,7 +24,5 @@ Fields 'state', 'prov', and 'province' reference the portion of 'domain' startin
 * [new Domain($parms)](https://github.com/jcobban/Genealogy/wiki/new-Domain)
 * [$domain->getName($options)](https://github.com/jcobban/Genealogy/wiki/Domain::getName)
 * [$domain->getCountry()](https://github.com/jcobban/Genealogy/wiki/Domain::getCountry)
-* [$domain->save($xml)](https://github.com/jcobban/Genealogy/wiki/Domain::delete)
-* [$domain->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Domain::save)
 
 Next: [new Domain($parms)](https://github.com/jcobban/Genealogy/wiki/new-Domain)
