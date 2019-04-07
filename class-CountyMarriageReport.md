@@ -25,10 +25,10 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new CountyMarriageReport($parms)](https://github.com/jcobban/Genealogy/wiki/new-CountyMarriageReport)
-* [$report->getName()](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport-:wgetName)
-* [$report->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport-get)
-* [$report->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport-set)
-* [$report->save($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport-delete)
-* [$report->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport-save)
+* [$report->getName()](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport::getName)
+* [$report->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport::get)
+* [$report->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport::set)
+* [$report->save($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport::delete)
+* [$report->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CountyMarriageReport::save)
 
 Next: [new CountyMarriageReport($parms)](https://github.com/jcobban/Genealogy/wiki/new-CountyMarriageReport)
