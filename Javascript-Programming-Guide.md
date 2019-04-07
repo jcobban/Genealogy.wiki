@@ -5,8 +5,8 @@ The dynamic functionality of the page is implemented in the file â€œpageName.jsâ
 
 There is a library of utility functions used to present a common appearance in /jscripts/util.js.  This includes
 
-* common functionality for displaying popup or modal dialogs, including element specific help, and alerts.
-* To avoid making the family tree editing experience too confusing the screen is tiled into two sub-windows so the user can always see not only the current editing window, but also the window from which the current window was opened.
+* common functionality for displaying popup or modal dialogs, including element specific help, and alerts.  A Help dialog appears if you click on an input field, press the F1 key while the focus is on a form element, or hover the mouse over a form element for 2 seconds.  
+* To avoid making the family tree editing experience too confusing the edit window is tiled into two sub-windows so the user can always see not only the current editing window, but also the window from which the current window was opened.
 * Common keystroke and mouse behavior.
 
 For each form element the application-specific script called once the page is loaded initializes the  dynamic functionality of each element.
