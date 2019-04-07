@@ -22,6 +22,8 @@ This record presents the following fields:
 | 'idsr'  | This is the unique numeric key of the Source record which is used for citations to this census.  See [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source). | |
 | 'table'  | This is the name of the database table containing transcriptions of this census. | |
 
+These records are maintained by the [Census Administration Page](https://www.jamescobban.net/database/EditCensuses.php?lang=en).
+
 ### Table of Contents
 * [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
 * [$census->getName()](https://github.com/jcobban/Genealogy/wiki/Census::getName)
