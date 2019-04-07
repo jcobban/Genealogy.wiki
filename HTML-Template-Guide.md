@@ -32,7 +32,7 @@ Each script uses one or more context specific templates which define the content
 * The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
 * For each &lt;input name=”inputname”&gt; there should be a &lt;div class="balloon" id="Helpinputname"&gt; which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including button, textarea, and select.  For example:
 ```html
-    <button type="button" name="Delete$line" id="Delete$line">
+    <button type="button" name="Delete" id="Delete">
         Delete
     </button>
 ```
