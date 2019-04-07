@@ -10,7 +10,7 @@ The constructor for an instance of CountryName takes one parameter:
 
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
-* `array('cc' => countryCode, 'lang' => languageCode)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.
+* `array('cc' => countryCode, 'lang' => languageCode)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.  In this form `countryCode` may be either the a character string or an instance of [Country](https://github.com/jcobban/Genealogy/wiki/class-Country), and `languageCode` may be either a two character string or an instance of [Language](https://github.com/jcobban/Genealogy/wiki/class-Language).
 ```php
 $name       = new CountryName(array('cc'    => 'US',
                                     'lang'  => 'it'));
