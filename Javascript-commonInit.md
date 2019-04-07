@@ -1,7 +1,8 @@
 # function commonInit()
 
 Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
-Source: [/jscripts/util.js]
+
+Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
 The function commonInit is called for all application-specific pages once the document has been loaded.
 
@@ -11,3 +12,5 @@ The function commonInit is called for all application-specific pages once the do
 1. compute the total width of all of the potential elements in the page header. If there is not enough room, hide the social media elements.
 1. If a registered user is signed on set up the menu item to display the current user's account information and, if the user has requested it, suppress popup help.  Otherwise set up the menu item to provide the option to sign on or register as a new user.
 1. Activate popup help for all form elements. 
+
+Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
