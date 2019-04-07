@@ -1,4 +1,4 @@
-# $domain->getCountryhttps://github.com/jcobban/Genealogy/wiki/class-Domain)
+# $domain->getCountry()
 
 Up: [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)
 
