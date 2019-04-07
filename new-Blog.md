@@ -32,7 +32,7 @@ $blog	= new Blog(array('table'	=> 'Blogs',
 			 'text'		=> $message));
 ```
 
-The constructor throws an exception or adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
+The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
 Next: [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census)
 
