@@ -6,4 +6,4 @@ Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jsc
 
 The function 
 
-Next: [function todo(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-todo)
+Next: [function displayDialog(dialog,  templateId,   parms, element, action, defer)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayDialog)
