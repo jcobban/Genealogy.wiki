@@ -10,6 +10,6 @@ There are many dialogs on the site which support browsing through large tables o
 
 ![Browsing Through Tables](https://www.jamescobban.net/Images/BrowsingThroughTables.png)
 
-On these pages the pageDown key performs the same action as clicking on the left arrow (&lt;--) and the pageDown key performs the same action as clicking on the right arrow (--&gt;).
+On these pages the pageDown key performs the same action as clicking on the left arrow (&lt;--) and the pageUp key performs the same action as clicking on the right arrow (--&gt;).
 
 Next:  [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
