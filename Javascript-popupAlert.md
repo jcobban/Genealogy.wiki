@@ -4,12 +4,14 @@ Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-This function replaces the standard Javascript alert function but uses the common dialog support popup mechanism to permit customizing the appearance and position of the alert message. The appearance of the alert is provided by &lt;form id='Msg$template'&gt; which is defined in all of the base page and dialog templates. The function has two parameters:
+This function replaces the standard Javascript alert function but uses the common dialog support popup mechanism to permit customizing the appearance and position of the alert message.  The function has two parameters:
 
 | parameter | description |
 | --------- | ----------- |
 | msg	    | string text to display in the popup |
 | element   | an element on the page to use for positioning |
+
+The appearance of the alert is provided by &lt;form id='Msg$template'&gt; which is defined in all of the base page and dialog templates.
 
 ```html
     <div class="balloon" id="msgDiv">
