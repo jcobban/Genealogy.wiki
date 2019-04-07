@@ -63,10 +63,10 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Death($parms)](https://github.com/jcobban/Genealogy/wiki/new-Death)
-* [$death->getName()](https://github.com/jcobban/Genealogy/wiki/Death-:wgetName)
-* [$death->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Death-get)
-* [$death->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Death-set)
-* [$death->save($xml)](https://github.com/jcobban/Genealogy/wiki/Death-delete)
-* [$death->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Death-save)
+* [$death->getName()](https://github.com/jcobban/Genealogy/wiki/Death::getName)
+* [$death->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Death::get)
+* [$death->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Death::set)
+* [$death->save($xml)](https://github.com/jcobban/Genealogy/wiki/Death::delete)
+* [$death->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Death::save)
 
 Next: [new Death($parms)](https://github.com/jcobban/Genealogy/wiki/new-Death)
