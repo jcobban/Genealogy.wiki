@@ -22,6 +22,18 @@ For example:
 	    $record->set('BaptismNote', $note);
 	$record->set('LDSB', $templeReady);
 ```
+However in my opinion the following is more intuitively understandable:
+```php
+	$record['BaptismD']             = $date;
+	$record['IDTRBaptism']          = $idlr;
+	$record['BaptismKind']          = $kind;
+	if (is_null($note))
+	    $record['BaptismNote']      = '';
+	else
+	    $record['BaptismNote']      = $note;
+	$record['LDSB']                 = $templeReady;
+```
+
 This method is generally overloaded in each of the derived classes but if the only additional functionality is validation of field values then the method is not documented.
 
 Next: [$record->isOwner()](https://github.com/jcobban/Genealogy/wiki/Record::isOwner)
