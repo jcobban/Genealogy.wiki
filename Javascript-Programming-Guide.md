@@ -6,6 +6,42 @@ The dynamic functionality of the page is implemented in the file â€œpageName.jsâ
 
 Common functionality for all pages is defined in the function commonInit in /jscripts/util.js.  This function is called for all scripts once the document is loaded.
 
+## Table of Contents
+* function getArgs()
+* function getHelpPopupOption()
+* function addHelpAbbrs(helpDiv, abbrTable)
+* function showHelp()
+* function hideHelp()
+* function keyDown(e)
+* function displayHelp(element)
+* function eltMouseOver()
+* function popupHelp()
+* function eltMouseOut()
+* function actMouseOverHelp(element)
+* function displayMenu(ev)
+* function displayDialog(dialog,  templateId,   parms, element, action, defer)
+* function addEventHandler(element, type, handler)
+* function stopProp(ev)
+* function hideDialog(ev)
+* function dialogIsDisplayed()
+* function dialogMouseDown(event)
+* function dialogMouseMove(event)
+* function dialogMouseUp()
+* function documentOnClick(event)
+* function keyDownPaging(e)
+* function commonInit(event)
+* function traceAlert(message)
+* function popupLoading(element)
+* function popupLoadingText(element, text)
+* function hideLoading()
+* function popupAlert(msg, element)
+* function createFromTemplate(template, parms, unused)
+* function openFrame(name, url, side)
+* function closeFrame()
+
+
+
+
 For each form element the script called once the page is loaded initializes the common dynamic functionality.
 
 * Common keystroke handling for input fields is supported by defining a handler for the keydown event.  The default implementation is the function keyDown in the file /jscripts/util.js;
