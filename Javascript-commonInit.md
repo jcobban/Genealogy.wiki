@@ -13,4 +13,4 @@ The function commonInit is called for all application-specific pages once the do
 1. If a registered user is signed on set up the menu item to display the current user's account information and, if the user has requested it, suppress popup help.  Otherwise set up the menu item to provide the option to sign on or register as a new user.
 1. Activate popup help for all form elements. 
 
-Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
+Next: [function getArgs()](https://github.com/jcobban/Genealogy/wiki/Javascript-getArgs)
