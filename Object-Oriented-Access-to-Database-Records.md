@@ -117,7 +117,6 @@ To represent sets of Records for the purpose of generating reports, updating mul
 * [class DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry)
 * [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
 * [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
-* [class EventType](https://github.com/jcobban/Genealogy/wiki/class-EventType)
 * [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
 * [class FieldComment](https://github.com/jcobban/Genealogy/wiki/class-FieldComment)
 * [class GraveStone](https://github.com/jcobban/Genealogy/wiki/class-GraveStone)
