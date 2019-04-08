@@ -121,9 +121,8 @@ This class defines the following constants which indicate the purpose to which t
 
 ### Table of Contents
 * [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
-* [$event->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Event::get)
 * [$event->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Event::set)
-* [$event->save($xml)](https://github.com/jcobban/Genealogy/wiki/Event::delete)
-* [$event->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Event::save)
+* [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::delete)
+* [$event->addCitations($xml)](https://github.com/jcobban/Genealogy/wiki/Event::save)
 
-Next: [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
+Next: [new Event($newCitations)](https://github.com/jcobban/Genealogy/wiki/new-Event)
