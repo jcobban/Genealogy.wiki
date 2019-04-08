@@ -16,8 +16,8 @@ This record presents the following fields:
 | 'idtype'          | idtype            |     |
 | 'idet'            | idet              |     |
 | 'order'           | order             |     |
-| 'eventd'          | eventd            |     |
-| 'eventsd'         | eventsd           |  'date'   |
+| 'eventd'          | eventd            |  'date'    |
+| 'eventsd'         | eventsd           |    |
 | 'idlrevent'       | idlrevent         |  'location'   |
 | 'desc'            | desc              |  'notes'   |
 | 'gedtag'          | gedtag            |     |
