@@ -11,4 +11,4 @@ This method returns the Citation type constant required to create instances of [
         $citations	= new CitationSet($citParms);
  ```
 
-Next: [$event->getCitType()](https://github.com/jcobban/Genealogy/wiki/Event::getCitType)
+Next: [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::getCitations)
