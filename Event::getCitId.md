@@ -2,6 +2,6 @@
 
 Up: [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
 
-This method returns the [Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) ID value that should be used to create Citations to this Event.
+This method returns the unique numeric identifier of the record containing the event information for creating [Citations](https://github.com/jcobban/Genealogy/wiki/class-Citation) to this Event.
 
-Next: [$event->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Event::set)
+Next: [$event->getIdType()](https://github.com/jcobban/Genealogy/wiki/Event::getIdType)
