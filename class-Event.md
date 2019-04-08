@@ -121,8 +121,14 @@ This class defines the following constants which indicate the purpose to which t
 
 ### Table of Contents
 * [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
+* [$event->getName()](https://github.com/jcobban/Genealogy/wiki/Event::getName)
 * [$event->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Event::set)
-* [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::delete)
-* [$event->addCitations($xml)](https://github.com/jcobban/Genealogy/wiki/Event::save)
+* [$event->getAssociatedRecord()](https://github.com/jcobban/Genealogy/wiki/Event::getAssociatedRecord)
+* [$event->getPerson()](https://github.com/jcobban/Genealogy/wiki/Event::getPerson)
+* [$event->setAssociatedRecord($record)](https://github.com/jcobban/Genealogy/wiki/Event::setAssociatedRecord)
+* [$event->getCitId()](https://github.com/jcobban/Genealogy/wiki/Event::getCitId)
+* [$event->getCitType()](https://github.com/jcobban/Genealogy/wiki/Event::getCitType)
+* [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::getCitations)
+* [$event->addCitations($xml)](https://github.com/jcobban/Genealogy/wiki/Event::addCitations)
 
 Next: [new Event($newCitations)](https://github.com/jcobban/Genealogy/wiki/new-Event)
