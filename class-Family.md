@@ -9,73 +9,44 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name              | description       | synonyms |
+| name              | description       | Notes    |
 | ----------------- | ----------------- | -------- |
 | 'id'              | id                |   |
 | 'idmr'            | idmr              |   |
 | 'idirhusb'        | idir of husb      |   |
 | 'husborder'       | husb order        |   |
 | 'husbprefmar'     | husb pref mar     |   |
-| 'husbsurname'     | husb surname      |   |
-| 'husbgivenname'   | husb givenname    |   |
-| 'husbmarrsurname' | husb marrsurname  |   |
-| 'husbbirthsd'     | husb birthsd      |   |
+| 'husbsurname'     | husb surname      | moved to class Name  |
+| 'husbgivenname'   | husb givenname    | moved to class Name  |
+| 'husbmarrsurname' | husb marrsurname  | moved to class Name  |
+| 'husbbirthsd'     | husb birthsd      | moved to class Name  |
 | 'idirwife'        | idir of wife      |   |
 | 'wifeorder'       | wife order        |   |
 | 'wifeprefmar'     | wife pref mar     |   |
-| 'wifesurname'     | wife surname      |   |
-| 'wifegivenname'   | wife givenname    |   |
-| 'wifemarrsurname' | wife marrsurname  |   |
-| 'wifebirthsd'     | wife birthsd      |   |
+| 'wifesurname'     | wife surname      | moved to class Name  |
+| 'wifegivenname'   | wife givenname    | moved to class Name  |
+| 'wifemarrsurname' | wife marrsurname  | moved to class Name  |
+| 'wifebirthsd'     | wife birthsd      | moved to class Name  |
 | 'marriednamerule' | married name rule |   |
 | 'idms'            | idms              |   |
-| 'marsd'           | mar sd            |   |
-| 'mard'            | mar d             |   |
-| 'marendsd'        | marend sd         |   |
-| 'marendd'         | marend d          |   |
-| 'idlrmar'         | idlr mar          |   |
-| 'sealsd'          | seal sd           |   |
-| 'seald'           | seal d            |   |
-| 'idtrseal'        | idtr seal         |   |
-| 'sealnote'        | seal note         |   |
-| 'ldss'            | ldss              |   |
-| 'templetag'       | temple tag        |   |
-| 'tag1'            | tag1              |   |
-| 'tag2'            | tag2              |   |
-| 'tag3'            | tag3              |   |
-| 'tag4'            | tag4              |   |
-| 'tag5'            | tag5              |   |
-| 'tag6'            | tag6              |   |
-| 'tag7'            | tag7              |   |
-| 'tag8'            | tag8              |   |
-| 'tag9'            | tag9              |   |
-| 'taggroup'        | tag group         |   |
-| 'srchtag'         | srch tag          |   |
-| 'qstag'           | qstag             |   |
-| 'remindertag'     | reminder tag      |   |
+| 'marsd'           | mar sd            | see [$family->getMarEvent()]()  |
+| 'mard'            | mar d             | moved to married Event |
+| 'marendsd'        | marend sd         | moved to marriage ended Event  |
+| 'marendd'         | marend d          | moved to marriage ended Event  |
+| 'idlrmar'         | idlr mar          | moved to married Event  |
+| 'sealsd'          | seal sd           | moved to LDS Sealed to Spouse Event  |
+| 'seald'           | seal d            | moved to LDS Sealed to Spouse Event  |
+| 'idtrseal'        | idtr seal         | moved to LDS Sealed to Spouse Event |
+| 'sealnote'        | seal note         | moved to LDS Sealed to Spouse Event  |
+| 'ldss'            | ldss              | moved to LDS Sealed to Spouse Event  |
 | 'notmarried'      | not married       |   |
 | 'nochildren'      | no children       |   |
-| 'alreadyused'     | already used      |   |
-| 'ltmp1'           | ltmp1             |   |
-| 'ltmp2'           | ltmp2             |   |
-| 'notes'           | notes             |   |
-| 'ppcheck'         | ppcheck           |   |
+| 'notes'           | notes             | moved to married Event |
 | 'added'           | added             |   |
 | 'addedtime'       | added time        |   |
 | 'updated'         | updated           |   |
 | 'updatedtime'     | updated time      |   |
-| 'idar'            | idar              |   |
-| 'hphrase'         | hphrase           |   |
-| 'wphrase'         | wphrase           |   |
-| 'rphrase'         | rphrase           |   |
-| 'rphrase2'        | rphrase2          |   |
-| 'userref'         | userref           |   |
-| 'mphrase'         | mphrase           |   |
-| 'sphrase'         | sphrase           |   |
-| 'husbwifeover1'   | husb wife over1   |   |
-| 'wifehusbover1'   | wife husb over1   |   |
-| 'husbwifeover2'   | husb wife over2   |   |
-| 'wifehusbover2'   | wife husbover2    |   |
+| 'idar'            | idar              | moved to married Event |
 | 'private'         | private           |   |
 
 
