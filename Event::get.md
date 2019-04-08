@@ -12,9 +12,11 @@ This gets the current value of the identified field.  It overloads the base impl
 
 | field name      | description |
 | --------------- | ----------- |
-| 'desc'          | if the value of the field is null returns '' |
-| 'description'   | if the value of the field is null returns '' |
+| 'desc'          | If the value of the field is null returns ''. This field contains secondary information about the event, which is why it is usually accessed by the synonym 'note'.|
+| 'description'   | if the value of the field is null returns ''. This field contains information that is an integral part of the Event.  For example for an occupation event it contains the job title. |
 | 'kind'          | if there is no column 'kind', which is true for records copied from Legacy Family Tree, return 0 which indicates a Location rather than a Temple. |
+| 'eventd'          | this returns the internal encoding of the date of the event.  To work with this use `$date = new LegacyDate($event['date'))` |
+| 'date'          | this returns the internal encoding of the date of the event.  To work with this use `$date = new LegacyDate($event['date'))` |
 
 If the requested column does not exist in the record the function returns null.
 
