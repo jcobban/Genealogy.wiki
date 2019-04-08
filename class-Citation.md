@@ -72,11 +72,9 @@ documents:
 
 ### Table of Contents
 * [new Citation($parms)](https://github.com/jcobban/Genealogy/wiki/new-Citation)
-* [$Citation->getName()](https://github.com/jcobban/Genealogy/wiki/Citation::getName)
 * [$Citation->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Citation::get)
 * [$Citation->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Citation::set)
-* [$Citation->save($xml)](https://github.com/jcobban/Genealogy/wiki/Citation::delete)
-* [$Citation->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Citation::save)
+
 
 Next: [new Citation($parms)](https://github.com/jcobban/Genealogy/wiki/new-Citation)
 
