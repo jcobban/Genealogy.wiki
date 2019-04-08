@@ -122,6 +122,7 @@ This class defines the following constants which indicate the purpose to which t
 ### Table of Contents
 * [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
 * [$event->getName()](https://github.com/jcobban/Genealogy/wiki/Event::getName)
+* [$event->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Event::get)
 * [$event->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Event::set)
 * [$event->getAssociatedRecord()](https://github.com/jcobban/Genealogy/wiki/Event::getAssociatedRecord)
 * [$event->getPerson()](https://github.com/jcobban/Genealogy/wiki/Event::getPerson)
