@@ -6,7 +6,7 @@ The method get takes one parameter:
 
 | parameter | description |
 | --------- | ----------- |
-| $fieldname | identifies the database record to be associated with this instance.  This is an associative array. |
+| $fieldname | string that identifies the field whose value is to be returned. |
 
 This gets the current value of the identified field.  It overloads the base implementation as follows:
 
