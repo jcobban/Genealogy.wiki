@@ -11,14 +11,14 @@ This record presents the following fields:
 
 | name              | description       | synonyms |
 | ----------------- | ----------------- | -------- |
-| 'ider'            | ider primary key  |     |
+| 'ider'            | ider primary key  |  'id'   |
 | 'idir'            | idir              |     |
 | 'idtype'          | idtype            |     |
 | 'idet'            | idet              |     |
 | 'order'           | order             |     |
 | 'eventd'          | eventd            |     |
-| 'eventsd'         | eventsd           |     |
-| 'idlrevent'       | idlrevent         |     |
+| 'eventsd'         | eventsd           |  'date'   |
+| 'idlrevent'       | idlrevent         |  'location'   |
 | 'desc'            | desc              |     |
 | 'gedtag'          | gedtag            |     |
 | 'eventexclude'    | event exclude     |     |
