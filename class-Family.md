@@ -29,24 +29,24 @@ This record presents the following fields:
 | 'wifebirthsd'     | wife birthsd      | moved to class Name  |
 | 'marriednamerule' | married name rule |   |
 | 'idms'            | idms              |   |
-| 'marsd'           | mar sd            | see [$family->getMarEvent()]()  |
-| 'mard'            | mar d             | moved to married Event |
-| 'marendsd'        | marend sd         | moved to marriage ended Event  |
-| 'marendd'         | marend d          | moved to marriage ended Event  |
-| 'idlrmar'         | idlr mar          | moved to married Event  |
-| 'sealsd'          | seal sd           | moved to LDS Sealed to Spouse Event  |
-| 'seald'           | seal d            | moved to LDS Sealed to Spouse Event  |
-| 'idtrseal'        | idtr seal         | moved to LDS Sealed to Spouse Event |
-| 'sealnote'        | seal note         | moved to LDS Sealed to Spouse Event  |
-| 'ldss'            | ldss              | moved to LDS Sealed to Spouse Event  |
+| 'marsd'           | mar sd            | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
+| 'mard'            | mar d             | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
+| 'marendsd'        | marend sd         | see [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)  |
+| 'marendd'         | marend d          | see [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)  |
+| 'idlrmar'         | idlr mar          | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
+| 'sealsd'          | seal sd           | see [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
+| 'seald'           | seal d            | see [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
+| 'idtrseal'        | idtr seal         | see [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent) |
+| 'sealnote'        | seal note         | see [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
+| 'ldss'            | ldss              | see [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
 | 'notmarried'      | not married       |   |
 | 'nochildren'      | no children       |   |
-| 'notes'           | notes             | moved to married Event |
+| 'notes'           | notes             | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
 | 'added'           | added             |   |
 | 'addedtime'       | added time        |   |
 | 'updated'         | updated           |   |
 | 'updatedtime'     | updated time      |   |
-| 'idar'            | idar              | moved to married Event |
+| 'idar'            | idar              | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
 | 'private'         | private           |   |
 
 
@@ -77,6 +77,11 @@ This class defines the following constants which indicate the purpose to which t
 * [$family->getName()](https://github.com/jcobban/Genealogy/wiki/Family::getName)
 * [$family->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Family::get)
 * [$family->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Family::set)
+* [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)
+* [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)
+* [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)
+* [$family->getEvents()](https://github.com/jcobban/Genealogy/wiki/Family::getEvents)
+* [$family->addEvent()](https://github.com/jcobban/Genealogy/wiki/Family::addEvent)
 * [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::delete)
 * [$family->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)
 
