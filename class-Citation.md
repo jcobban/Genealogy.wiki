@@ -1,4 +1,4 @@
-# class Citation
+
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Citation table (Citations).  Each entry in this table contains a citation to a [Source](https://github.com/jcobban/Genealogy/wiki/class-Source).
