@@ -1,0 +1,129 @@
+# class Event
+
+Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Event.inc)
+
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Event  table (Events).  Each entry in this table contains the description of a Event.
+
+## Fields
+This record presents the following fields:
+
+| name              | description       | synonyms |
+| ----------------- | ----------------- | -------- |
+| 'ider'            | ider primary key  |     |
+| 'idir'            | idir              |     |
+| 'idtype'          | idtype            |     |
+| 'idet'            | idet              |     |
+| 'order'           | order             |     |
+| 'eventd'          | eventd            |     |
+| 'eventsd'         | eventsd           |     |
+| 'idlrevent'       | idlrevent         |     |
+| 'desc'            | desc              |     |
+| 'gedtag'          | gedtag            |     |
+| 'eventexclude'    | event exclude     |     |
+| 'idar'            | idar              |     |
+| 'description'     | description       |     |
+| 'sentenceoverride'| sentence override |     |
+| 'qstag'           | qstag             |     |
+| 'rgexclude'       | rgexclude         |     |
+| 'kind'            | kind              |     |
+| 'ldstempleready'  | lds temple ready  |     |
+| 'preferred'       | preferred         |     |
+
+
+## Constants
+This class defines the following constants which indicate the purpose to which the record is put:
+
+| constant                      | description                   | value |
+| ----------------------------- | ----------------------------- | ----- |
+| Event::IDTYPE_INDIV           | indiv	 	                |  0     |
+| Event::IDTYPE_MAR             | mar		                | 20     |
+| Event::IDTYPE_CHILD           | child		                | 21     |
+| Event::ET_NULL                | null		 	    	|  1     |
+| Event::ET_ADOPTION            | adoption			|  2     |
+| Event::ET_BIRTH               | birth			    	|  3     |
+| Event::ET_BURIAL              | burial			|  4     |
+| Event::ET_CHRISTENING         | christening			|  5     |
+| Event::ET_DEATH               | death			    	|  6     |
+| Event::ET_ANNULMENT           | annulment			|  7     |
+| Event::ET_LDS_BAPTISM         | LDS baptism			|  8     |
+| Event::ET_BARMITZVAH          | barmitzvah			|  9     |
+| Event::ET_BASMITZVAH          | basmitzvah			| 10     |
+| Event::ET_BLESSING            | blessing			| 11     |
+| Event::ET_CENSUS              | census			| 12     |
+| Event::ET_CIRCUMCISION        | circumcision			| 13     |
+| Event::ET_CITIZENSHIP         | citizenship			| 14     |
+| Event::ET_CONFIRMATION        | confirmation			| 15     |
+| Event::ET_LDS_CONFIRMATION    | LDS confirmation		| 16     |
+| Event::ET_COURT               | court				| 17     |
+| Event::ET_CREMATION           | cremation			| 18     |
+| Event::ET_DEGREE              | degree			| 19     |
+| Event::ET_DIVORCE             | divorce			| 20     |
+| Event::ET_DIVORCE_FILING      | divorce_filing		| 21     |
+| Event::ET_EDUCATION           | education			| 22     |
+| Event::ET_EMIGRATION          | emigration			| 23     |
+| Event::ET_EMPLOYMENT          | employment			| 24     |
+| Event::ET_ENGAGEMENT          | engagement			| 25     |
+| Event::ET_FIRST_COMMUNION     | first_communion		| 26     |
+| Event::ET_GRADUATION          | graduation			| 27     |
+| Event::ET_HOBBIES             | hobbies			| 28     |
+| Event::ET_HONOURS             | honours			| 29     |
+| Event::ET_HOSPITAL            | hospital			| 30     |
+| Event::ET_ILLNESS             | illness			| 31     |
+| Event::ET_IMMIGRATION         | immigration			| 32     |
+| Event::ET_INTERVIEW           | interview			| 33     |
+| Event::ET_LAND                | land				| 34     |
+| Event::ET_MARRIAGE_BANNS      | marriage_banns		| 35     |
+| Event::ET_MARRIAGE_CONTRACT   | marriage_contract		| 36     |
+| Event::ET_MARRIAGE_LICENSE    | marriage_license		| 37     |
+| Event::ET_MARRIAGE_NOTICE     | marriage_notice		| 38     |
+| Event::ET_MARRIAGE_SETTLEMENT | marriage_settlement		| 39     |
+| Event::ET_MEDICAL             | medical			| 40     |
+| Event::ET_MEMBERSHIP          | membership			| 41     |
+| Event::ET_MILITARY_SERVICE    | military_service		| 42     |
+| Event::ET_MISSION             | mission			| 43     |
+| Event::ET_NAMESAKE            | namesake			| 44     |
+| Event::ET_NATURALIZATION      | naturalization		| 45     |
+| Event::ET_OBITUARY            | obituary			| 46     |
+| Event::ET_OCCUPATION          | occupation			| 47     |
+| Event::ET_ORDINANCE           | ordinance			| 48     |
+| Event::ET_ORDINATION          | ordination			| 49     |
+| Event::ET_PHYSICAL_DESCRIPTION| physical_description		| 50     |
+| Event::ET_PROBATE             | probate			| 51     |
+| Event::ET_PROPERTY            | property			| 52     |
+| Event::ET_RELIGION            | religion			| 53     |
+| Event::ET_RESIDENCE           | residence			| 54     |
+| Event::ET_RETIREMENT          | retirement			| 55     |
+| Event::ET_SCHOOL              | school			| 56     |
+| Event::ET_SOCIAL_SECURITY_NUMBER| social_security_number	| 57     |
+| Event::ET_WILL                | will				| 58     |
+| Event::ET_MEDICAL_CONDITION   | medical_condition		| 59     |
+| Event::ET_MILITARY            | military			| 60     |
+| Event::ET_PHOTO               | photo				| 61     |
+| Event::ET_SOC_SEC_NUM         | soc_sec_num			| 62     |
+| Event::ET_OCCUPATION_1        | occupation_1			| 63     |
+| Event::ET_NATIONALITY         | nationality			| 64     |
+| Event::ET_FAMILY_GROUP        | family_group			| 65     |
+| Event::ET_ETHNICITY           | ethnicity			| 66     |
+| Event::ET_FUNERAL             | funeral			| 67     |
+| Event::ET_ELECTION            | election			| 68     |
+| Event::ET_MARRIAGE            | marriage			| 69     |
+| Event::ET_MARRIAGE_FACT       | marriage_fact			| 70     |
+| Event::ET_BIRTH_REGISTRATION  | birth_registration		| 71     |
+| Event::ET_DEATH_REGISTRATION  | death_registration		| 72     |
+| Event::ET_MARRIAGE_REGISTRATION| marriage_registration	| 73     |
+| Event::ET_LDS_ENDOWED         | LDS endowed			| 74     |
+| Event::ET_LDS_INITIATORY      | LDS initiatory		| 75     |
+| Event::ET_LDS_SEALED          | LDS sealed			| 76     |
+| Event::ET_MARRIAGE_END        | marriage_end			| 77     |
+| Event::ET_LDS_PAR_SEALED      | LDS par_sealed		| 78     |
+
+### Table of Contents
+* [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
+* [$event->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Event::get)
+* [$event->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Event::set)
+* [$event->save($xml)](https://github.com/jcobban/Genealogy/wiki/Event::delete)
+* [$event->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Event::save)
+
+Next: [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
