@@ -15,11 +15,4 @@ This record presents the following fields:
 | 'idirright'         | idirright | |
 
 
-### Table of Contents
-
-* [$dontMergeEntry->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::get)
-* [$dontMergeEntry->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::set)
-* [$dontMergeEntry->save($xml)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::delete)
-* [$dontMergeEntry->delete($xml)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::save)
-
-Next: [new DontMergeEntry($parms)](https://github.com/jcobban/Genealogy/wiki/new-DontMergeEntry)
+Next: [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
