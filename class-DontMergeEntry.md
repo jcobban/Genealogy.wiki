@@ -14,5 +14,7 @@ This record presents the following fields:
 | 'idirleft'         | idirleft | |
 | 'idirright'         | idirright | |
 
+This is managed by the [Do Not Merge Individuals List Dialog](https://www.jamescobban.net/FamilyTree/DontMergeEntries.php?lang=en).
+
 
 Next: [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
