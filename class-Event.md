@@ -19,7 +19,7 @@ This record presents the following fields:
 | 'eventd'          | eventd            |     |
 | 'eventsd'         | eventsd           |  'date'   |
 | 'idlrevent'       | idlrevent         |  'location'   |
-| 'desc'            | desc              |  'note'   |
+| 'desc'            | desc              |  'notes'   |
 | 'gedtag'          | gedtag            |     |
 | 'eventexclude'    | event exclude     |     |
 | 'idar'            | idar              |     |
