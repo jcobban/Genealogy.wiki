@@ -26,7 +26,5 @@ This exact set of fields depends upon the particular census the following fields
 * [new CensusLine($parms, $line)](https://github.com/jcobban/Genealogy/wiki/new-CensusLine)
 * [$censusLine->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CensusLine::get)
 * [$censusLine->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CensusLine::set)
-* [$censusLine->save($xml)](https://github.com/jcobban/Genealogy/wiki/CensusLine::save)
-* [$censusLine->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CensusLine::delete)
 
 Next: [new CensusLine($parms, $line)](https://github.com/jcobban/Genealogy/wiki/new-CensusLine)
