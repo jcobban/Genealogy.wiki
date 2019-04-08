@@ -37,9 +37,9 @@ This class defines the following constants which indicate the purpose to which t
 
 | constant                      | description                   | value |
 | ----------------------------- | ----------------------------- | ----- |
-| Event::IDTYPE_INDIV           | indiv	 	                |  0     |
-| Event::IDTYPE_MAR             | mar		                | 20     |
-| Event::IDTYPE_CHILD           | child		                | 21     |
+| Event::IDTYPE_INDIV           | 'idir' points to Person	|  0     |
+| Event::IDTYPE_MAR             | 'idir' points to Family       | 20     |
+| Event::IDTYPE_CHILD           | 'idir' points to Child        | 21     |
 | Event::ET_NULL                | null		 	    	|  1     |
 | Event::ET_ADOPTION            | adoption			|  2     |
 | Event::ET_BIRTH               | birth			    	|  3     |
