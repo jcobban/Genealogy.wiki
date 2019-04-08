@@ -10,7 +10,9 @@ This method returns a language-specific instance of Template which includes tabl
 * `$translate['srcTypes']` is an array containing the descriptions of the types of Source records corresponding to the values of 'idst' in a Source record.
 * `$translate['typeText']` is an array containing the descriptions of the citation types  corresponding to the values of 'cittype' in a Citation record.  For example `$translate['typeText'][4]` in the French version contains 'Évenement de Mort'.
 * `$translate['eventText']` is an array that provides a translation from an event type to the text  to display to the user  corresponding to the values of 'idet' in an Event record.
-* `$translate['personEvents']` is an array that provides a translation from an event type to the text  to display to the user in a selection list of event types and as the heading when editing an event, corresponding to the values of 'idet' in an Event record.
+* `$translate['personEvents']` is an array that provides a translation from an event type to the text  to display to the user in a selection list of event types, corresponding to the values of 'idet' in an Event record.
+* `$translate['marriageEvents']` is an array containing the descriptions of the citation types  corresponding to the values of 'cittype' in a Citation record for events relating to a Family.  For example `$translate['marriageEvents'][37]` in the French version contains 'Licence de Mariage'.
+* `$translate['idetTitleText']` is an array that provides a translation from an event type to the text  to display to the user as the heading when editing an event, corresponding to the values of 'idet' in an Event record.
 
 
 Next: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
