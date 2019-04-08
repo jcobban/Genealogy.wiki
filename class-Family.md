@@ -15,20 +15,20 @@ This record presents the following fields:
 | 'idmr'            | idmr              |   |
 | 'idirhusb'        | idir of husb      |   |
 | 'husborder'       | husb order        |   |
-| 'husbprefmar'     | husb pref mar     |   |
-| 'husbsurname'     | husb surname      | moved to class Name  |
-| 'husbgivenname'   | husb givenname    | moved to class Name  |
-| 'husbmarrsurname' | husb marrsurname  | moved to class Name  |
-| 'husbbirthsd'     | husb birthsd      | moved to class Name  |
+| 'husbprefmar'     | husb preferred mar     |   |
+| 'husbsurname'     | husb surname      | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
+| 'husbgivenname'   | husb givenname    | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
+| 'husbmarrsurname' | husb marrsurname  | see [$family->getHusbMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)  |
+| 'husbbirthsd'     | husb birthsd      | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'idirwife'        | idir of wife      |   |
 | 'wifeorder'       | wife order        |   |
-| 'wifeprefmar'     | wife pref mar     |   |
-| 'wifesurname'     | wife surname      | moved to class Name  |
-| 'wifegivenname'   | wife givenname    | moved to class Name  |
-| 'wifemarrsurname' | wife marrsurname  | moved to class Name  |
-| 'wifebirthsd'     | wife birthsd      | moved to class Name  |
+| 'wifeprefmar'     | wife preferred mar     |   |
+| 'wifesurname'     | wife surname      | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
+| 'wifegivenname'   | wife givenname    | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
+| 'wifemarrsurname' | wife marrsurname  | see [$family->getWifeMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)  |
+| 'wifebirthsd'     | wife birthsd      | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'marriednamerule' | married name rule |   |
-| 'idms'            | idms              |   |
+| 'idms'            | marriage status              |   |
 | 'marsd'           | mar sd            | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
 | 'mard'            | mar d             | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
 | 'marendsd'        | marend sd         | see [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)  |
@@ -77,6 +77,10 @@ This class defines the following constants which indicate the purpose to which t
 * [$family->getName()](https://github.com/jcobban/Genealogy/wiki/Family::getName)
 * [$family->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Family::get)
 * [$family->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Family::set)
+* [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)
+* [$family->getHusbMatName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)
+* [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)
+* [$family->getWifeMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)
 * [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)
 * [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)
 * [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)
