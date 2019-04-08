@@ -12,9 +12,9 @@ The associative array supports the following options:
 
 | option    | description |
 | --------- | ----------- |
-| 'includeDate'	 | if false do not include date of marriage |
-| 'connector'	 | conjunction between spouse names     |
-| 'dateprefix'	 | prefix before marriage date		|
-| 'locprefix'	 | prefix before marriage location	|
+| 'includeDate'	 | if omitted or `false` do not include date of marriage |
+| 'connector'	 | conjunction between spouse names, default 'and'     |
+| 'dateprefix'	 | prefix before marriage date, default 'on'		|
+| 'locprefix'	 | prefix before marriage location, default 'at' |
 
 Next: [$family->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Family::get)
