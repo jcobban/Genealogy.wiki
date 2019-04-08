@@ -54,8 +54,8 @@ This record presents the following fields:
 This class defines the following constants which indicate the final status of the Family:
 
 ```php
-$statusText             = Family::$statusText[$family[idms]];  // English language interpretation
-$family['idms']         = Family::MS_ANNULLED;
+$statusText       = Family::$statusText[$family[idms]];  // English language interpretation
+$family['idms']   = Family::MS_ANNULLED;
 ```
 
 | constant                  | description          | value |
