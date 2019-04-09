@@ -8,4 +8,4 @@ $h1s	= $template->getDocument()->getElementsByTagName('h1');
 ```
 returns an array containing all of the &lt;h1&gt; tags in the document.
 
-Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+Next: [$tag[$key]](https://github.com/jcobban/Genealogy/wiki/TemplateTag::subscripting)
