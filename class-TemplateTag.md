@@ -28,5 +28,6 @@ These are all public because they are accessed by the class Template.
 * [$tag->childNodes()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::childNodes)
 * [$tag->parentNode()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::parentNode)
 * [$tag->getElementsByTagName($tagname)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::getElementsByTagName)
+* [$tag[$key]](https://github.com/jcobban/Genealogy/wiki/TemplateTag::subscripting)
 
 Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
