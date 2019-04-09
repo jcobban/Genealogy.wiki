@@ -76,6 +76,12 @@ $family['idms']   = Family::MS_ANNULLED;
 | Family::MS_SINGLE         | single                | 14 |
 | Family::MS_FRIENDS        | friends               | 15 |
 
+The class provides two tables for converting values of marriage status obtained from $family['idms'] to text, but they are only in English:
+```php
+Family::$statusText[$family['idms']]   // value suitable for selection lists
+Family::$statusVerb[$family['idms']]   // value suitable for anecdotal text
+```
+Also the [Person.php](https://www.jamescobban.net/Person.php?idir=10028&lang=fr) does not translate these codes into the requested language.
 
 ### Table of Contents
 * [new Family($parms)](https://github.com/jcobban/Genealogy/wiki/new-Family)
