@@ -1,4 +1,3 @@
-# class DontMergeEntry
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
@@ -11,8 +10,8 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'idirleft'         | idirleft | |
-| 'idirright'         | idirright | |
+| 'idirleft'         | first idir | |
+| 'idirright'         | second idir | |
 
 This is managed by the [Do Not Merge Individuals List Dialog](https://www.jamescobban.net/FamilyTree/DontMergeEntries.php?lang=en).
 
