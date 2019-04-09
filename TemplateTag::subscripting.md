@@ -45,7 +45,7 @@ Given that `$template` is an instance of `class FtTemplate` which includes inter
     $april              = $lmonths[4];           // is 'Avril'
     $tranTab            = $translate['tranTab']; // get a translation table
     $after              = $tranTab['after'];     // is 'apres'
-    $tranTab['never']   = 'jamais';        // you may update the table locally
+    $tranTab['never']   = 'jamais';              // you may update the table locally
 ```
 
 Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
