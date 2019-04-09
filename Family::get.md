@@ -6,6 +6,9 @@ This gets the current value of the identified field.  It overloads the base impl
 
 | field name  | description |
 | ----------- | ----------- |
+| 'name'            | returns [$this->getName(array('includedate' => true))](https://github.com/jcobban/Genealogy/wiki/Family::getName) |
+| 'mardate'         | returns `new LegacyDate($family->getMarEvent()['eventd'])->toString()` |
+| 'marloc'          | returns `new Location(array('idlr' => $family->getMarEvent()['idlrevent']))->getName()` |
 | 'husbsurname'     | returns [$family->getHusbPriName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbgivenname'   | returns [$family->getHusbPriName()['givenname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbmarrsurname' | returns [$family->getHusbMarName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)  |
