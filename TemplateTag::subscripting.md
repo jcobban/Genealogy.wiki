@@ -17,4 +17,4 @@ Examples:
 ```
 Note that at the present time there is no support for assigning a value to a subscript reference.
 
-Next: [$template->switchCase($prefix, $value)](https://github.com/jcobban/Genealogy/wiki/Template::switchCase)
+Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
