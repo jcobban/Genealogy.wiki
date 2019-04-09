@@ -1,7 +1,9 @@
-# $family->getHusbMarName()
+# $family->getWifePriName()
 
-Get the instance of class Name for the married name of the husband.
+Up: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
 
-If `$family['idirhusb']` is not zero this returns `new Name(array('idir'   => $family['idirhusb'], 'idmr' => $this))`, otherwise it returns null.
+Get the instance of class Name for the primary name of the wife.
+
+If `$family['idirwife']` is not zero this returns `new Name(array('idir'   => $family['idirwife']))`, otherwise it returns null.
 
 Next: [$family->getWifeMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)
