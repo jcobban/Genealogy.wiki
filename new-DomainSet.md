@@ -16,7 +16,7 @@ The constructor throws an exception or adds error messages to `$record->msg` if 
 Examples:
 ```php
 $domainParms	= array(‘cc' => 'CA');
-$domains	= new BirthSet($getParms);
+$domains	= new DomainSet($getParms);
 ```
 returns the set of instances of class Domain in Canada, that is the set of provinces and territories.
 
