@@ -25,10 +25,7 @@ This gets the current value of the identified field.  It overloads the base impl
 | 'sealnote'        | returns [$family->getSealEvent()['desc']](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
 | 'ldss'            | returns [$family->getSealEvent()['ldstempleready']](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)  |
 | 'notes'           | returns [$family->getMarEvent()['desc']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
-| 'added'           | set by [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)  |
-| 'addedtime'       | set by [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)  |
-| 'updated'         | set by [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)  |
-| 'updatedtime'     | set by [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)  |
+
 | 'idar'            | returns [$family->getMarEvent()['idar']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
 
 
