@@ -16,4 +16,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class GraveStone](https://github.com/jcobban/Genealogy/wiki/class GraveStone)
+Next: [class GraveStone](https://github.com/jcobban/Genealogy/wiki/class-GraveStone)
