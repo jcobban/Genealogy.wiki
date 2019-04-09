@@ -2,7 +2,7 @@
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
-[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Template.inc)
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/FtTemplate.inc)
 
 This class is derived from class Template to implement the specific functionality required by the sample Family Tree web-site application.
 
