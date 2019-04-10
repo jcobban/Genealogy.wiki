@@ -1,15 +1,15 @@
-# $location->set($fieldname, $value)
+# $location->get($fieldname)
 
 Up: [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
 
-This changes the value of the identified field and returns the former value. It overloads the base implementation as follows:
+This  returns the value of the identified field. It overloads the base implementation as follows:
 
 | field name  | description |
 | ----------- | ----------- |
-| 'latitude'  | The input value as a floating point number in degrees is converted to the internal representation and the return value is the former internal value converted to a floating point value in degrees. |
-| 'longitude'  | The input value as a floating point number in degrees is converted to the internal representation and the return value is the former internal value converted to a floating point value in degrees. |
-| 'location'   | The fields 'shortname', 'sortedlocation', and 'zoom' are initialized to follow the same rules described [above](https://github.com/jcobban/Genealogy/wiki/class-Location) for the class. |
+| 'latitude'  | Returns the value as a floating point number in degrees. |
+| 'longitude'  | Returns the value as a floating point number in degrees. |
+| 'boundary'   | The latitude and longitude values from the database record is displayed with only 6 digits after the decimal point. |
 
 
 
-Next: [$location->toString()](https://github.com/jcobban/Genealogy/wiki/Location::toString)
+Next: [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
