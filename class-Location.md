@@ -20,7 +20,7 @@ This record presents the following fields:
 | 'shortname'       | shortname         |   |
 | 'preposition'     | preposition       |   |
 | 'notes'           | notes             |   |
-| 'zoom'            | zoom              |   |
+| 'zoom'            | zoom              | This is set based upon how narrow the location is, that is how many comma-separated parts there are to the location.  |
 | 'boundary'        | boundary          |   |
 | 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google geolocation algorithm. In particular Google does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
