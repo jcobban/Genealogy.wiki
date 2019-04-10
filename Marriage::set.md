@@ -13,6 +13,7 @@ This is overloaded as follows:
 
 | field name | action |
 | ---------- | ------ |
+| 'm_date'   | Fills in the field 'm_calcdate' |
 
 
 Next: [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/Marriage::getBride)
