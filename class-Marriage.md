@@ -33,7 +33,6 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
-* [$marriage->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Marriage::get)
 * [$marriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Marriage::set)
 * [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/getBride::set)
 * [$marriage->getGroom()](https://github.com/jcobban/Genealogy/wiki/getGroom::set)
