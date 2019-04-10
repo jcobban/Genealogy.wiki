@@ -12,7 +12,11 @@ This gets the current value of the identified field.  It overloads the base impl
 
 | field name      | description |
 | --------------- | ----------- |
-| 'district'      | The district number is returned either as an integer or as a number with a non-zero fractional part |
+| 'idlr'      | The unique numeric key identifying the record. |
+| 'latitude'  | it returns the external floating point value in degrees. |
+| 'longitude' | it returns the external floating point value in degrees. | 
+' 'boundary'    | the longitudes and latitudes are adjusted to only display 6 fractional digits. |
+
 
 
 If the requested column does not exist in the record the function returns null.
