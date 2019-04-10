@@ -34,8 +34,8 @@ This record presents the following fields:
 ### Table of Contents
 * [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
 * [$marriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Marriage::set)
-* [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/getBride::getBride)
-* [$marriage->getGroom()](https://github.com/jcobban/Genealogy/wiki/getGroom::getGroom)
-* [$marriage->getMinister()](https://github.com/jcobban/Genealogy/wiki/getMinister::getMinister)
+* [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/Marriage::getBride)
+* [$marriage->getGroom()](https://github.com/jcobban/Genealogy/wiki/Marriage::getGroom)
+* [$marriage->getMinister()](https://github.com/jcobban/Genealogy/wiki/Marriage::getMinister)
 
 Next: [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
