@@ -69,6 +69,6 @@ This record presents the following fields:
 ### Table of Contents
 * [new LegacyHeader()](https://github.com/jcobban/Genealogy/wiki/new-LegacyHeader)
 * [$header->get($item)](https://github.com/jcobban/Genealogy/wiki/LegacyHeader::get)
-* [foreach($header as $item => $setting)](https://github.com/jcobban/Genealogy/wiki/LegacyHeader::delete)
+* [foreach($header as $item => $setting)](https://github.com/jcobban//wiki/Genealogy::foreach)
 
 Next: [new LegacyHeader()](https://github.com/jcobban/Genealogy/wiki/new-LegacyHeader)
