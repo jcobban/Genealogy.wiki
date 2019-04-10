@@ -32,6 +32,7 @@ The following are examples of how the fields 'searchname', and 'county' are cons
 | Lansdowne, Leeds & Grenville, ON, CA | Lansdowne, Leeds & Grenville county, ON, CA | Leeds & Grenville | lot 7 1RN, Mosa, Middlesex, ON, CA | Mosa, Middlesex county, ON, CA | Middlesex |
 | Delaware, Middlesex, ON, CA | Delaware, Middlesex county, ON, CA | Middlesex |
 | Middlemiss, Ekfrid, Middlesex, ON, CA | Middlemiss, Ekfrid, Middlesex county, ON, CA | Middlesex |
+| N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
 
 
 The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.
