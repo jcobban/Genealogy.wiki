@@ -34,10 +34,8 @@ This record presents the following fields:
 ### Table of Contents
 * [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
 * [$marriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Marriage::set)
-* [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/getBride::set)
-* [$marriage->getGroom()](https://github.com/jcobban/Genealogy/wiki/getGroom::set)
-* [$marriage->getMinister()](https://github.com/jcobban/Genealogy/wiki/getMinister::set)
-* [$marriage->save($xml)](https://github.com/jcobban/Genealogy/wiki/Marriage::delete)
-* [$marriage->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Marriage::save)
+* [$marriage->getBride()](https://github.com/jcobban/Genealogy/wiki/getBride::getBride)
+* [$marriage->getGroom()](https://github.com/jcobban/Genealogy/wiki/getGroom::getGroom)
+* [$marriage->getMinister()](https://github.com/jcobban/Genealogy/wiki/getMinister::getMinister)
 
 Next: [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
