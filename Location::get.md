@@ -17,4 +17,4 @@ This gets the current value of the identified field.  It overloads the base impl
 
 If the requested column does not exist in the record the function returns null.
 
-Next: [$line->set()](https://github.com/jcobban/Genealogy/wiki/CensusLine::set)
+Next: [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
