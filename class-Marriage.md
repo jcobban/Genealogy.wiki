@@ -4,7 +4,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Marriage.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Marriage Transcriptons table (Marriage).  Each entry in this table contains the transcription of a Marriage registration entry, Marriage certficate, Banns certificate, or Marriage LIcense.  Information on the participants of a marriage: the bride, groom, and minister, are recorded in associated records from the Marriage Participants table (MarrigeIndi)
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Marriage Transcriptions table (Marriage).  Each entry in this table contains the transcription of a Marriage registration entry, Marriage certficate, Banns certificate, or Marriage LIcense.  Information on the participants of a marriage: the bride, groom, and minister, are recorded in associated records from the [Marriage Participants](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Marriage.inc) table (MarrigeIndi)
 
 ## Fields
 This record presents the following fields:
