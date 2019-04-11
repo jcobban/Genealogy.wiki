@@ -8,7 +8,7 @@ The parameters for this method are:
 
 | parameter | description |
 | --------- | ----------- |
-| $fldname  | A string identifying the field to be used for selecting records.  This may be an actual field name or a synonym defined for the table. |
+| $fldname  | A string identifying the field to be used for selecting records.  This may be an actual field name or a synonym defined for the table. The case of letters in the field name is ignored. |
 | $value    | The value used for the comparison.  This is a string and the comparison is for pattern match, not equality.  The default behavior of the pattern match is as if performed using the MySQL REGEXP operator, however if the value starts with 'LIKE ' then the more portable SQL LIKE pattern is used and for clarity the remainder of the value can be a quoted string.  If the string starts with an exclamation point (!) then the comparison matches all instances where the value is **not** equal to the remainder of the value, ignoring case.   If the value is an array then each element is handled as described for an elementary value. All of the patterns must match. |
 
 Note the "as if performed using the MySQL REGEXP operator".  Since support for classic regular expressions is an implementation extension specific to MySQL, MariaDB, and SyBASE using the REGEXP operator, PostgreSQL using the ~ operator, Oracle using the REGEXP_LIKE() function, and in some other implementations through the use of user defined functions, the most common cases are simulated using standard SQL operations, which will also in general be more efficient than REGEXP.  For example:
