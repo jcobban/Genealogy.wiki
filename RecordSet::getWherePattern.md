@@ -2,7 +2,7 @@
 
 Up: [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
 
-This is a shared utility method which generates the expression for selecting records for columns with character values which are compared for a pattern match.  It can be called from the getwhere method of RecordSet or a class-specific extension of RecordSet.
+This is a shared utility method which generates the expression for selecting records for columns with character values which are compared for a pattern match.  It can be called from the `getWhere` method of RecordSet or a class-specific extension of `RecordSet`.
 
 The parameters for this method are:
 
