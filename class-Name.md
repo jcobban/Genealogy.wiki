@@ -44,6 +44,4 @@ This class defines the following constants which indicate the purpose to which t
 * [$name->getName()](https://github.com/jcobban/Genealogy/wiki/Name::getName)
 * [$name->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Name::get)
 * [$name->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Name::set)
-* [$name->save($xml)](https://github.com/jcobban/Genealogy/wiki/Name::delete)
-* [$name->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Name::save)
 
