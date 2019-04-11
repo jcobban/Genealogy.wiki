@@ -11,20 +11,19 @@ This record presents the following fields:
 
 | name                  | description           | synonyms |
 | --------------------- | --------------------- | -------- |
-| 'idnx'                | idnx                  |   |
-| 'idnr'                | idnr                  |   |
-| 'idir'                | idir                  |   |
+| 'idnx'                | unique numeric identifier | 'id'  |
+| 'idir'                | reference to instance of Person |   |
 | 'surname'             | surname               |   |
 | 'soundslike'          | soundslike            |   |
 | 'givenname'           | givenname             |   |
-| 'prefix'              | prefix                |   |
-| 'title'               | title                 |   |
-| 'userref'             | userref               |   |
-| 'order'               | order                 |   |
+| 'prefix'              | text which appears before name |   |
+| 'title'               | text which appears after name |   |
+| 'userref'             | user defined reference |   |
+| 'order'               | `Name::PRIMARY` or `Name::MARRIED` or positive number |   |
 | 'marriednamecreatedby'| married name created by | 'createdby'  |
 | 'birthsd'             | birthsd               |   |
-| 'preferredaka'        | preferredaka          |   |
-| 'akanote'             | aka note              | 'namenote', 'notes'  |
+| 'preferredaka'        | preferred aka         |   |
+| 'akanote'             | notes                 | 'namenote', 'notes'  |
 | 'idmr'                | idmr                  | 'mariednamemaridid'  |
 | 'treename'            | treename              |   |
 
