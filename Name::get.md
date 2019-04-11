@@ -1,6 +1,6 @@
-# $line->get($fieldname)
+# $name->get($fieldname)
 
-Up: [class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine)
+Up: [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
 
 This gets the current value of the identified field.    It has one parameter: 
 
@@ -22,4 +22,4 @@ It overloads the base implementation as follows:
 
 If the requested column does not exist in the record the function returns null.
 
-Next: [$line->set()](https://github.com/jcobban/Genealogy/wiki/CensusLine::set)
+Next: [$name->set()](https://github.com/jcobban/Genealogy/wiki/Name::set)
