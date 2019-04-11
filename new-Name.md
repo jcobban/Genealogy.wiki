@@ -11,6 +11,13 @@ The constructor for an instance of Name takes one parameter:
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
 * `array('idnx' => integer)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  
+* `array('idir' => $idir, 'givenname' => $givenname, 'surname' => $surname) adds a new alternate name to a Person	
+* `array('idir' => $idir)` returns the primary name of a Person.
+* `array(‘idir' => $idir, ‘order' => Name::PRIMARY)` returns the primary name of a Person.
+* `array('idir' => $idir, 'order' => positiveInt)` returns the specific existing alternate name of a Person.  
+* array('idir'	=> $idir, 'idmr' => $idmr) returns the married name entry for the particular Person as a spouse in the specified family.	
+
+In all of these variations $idir may be either an IDIR value or an instance of Person and $idmr may be either an IDMR value or an instance of Family
 
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
