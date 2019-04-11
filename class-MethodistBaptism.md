@@ -37,10 +37,5 @@ This class defines the following constants which indicate the purpose to which t
 
 ### Table of Contents
 * [new MethodistBaptism($parms)](https://github.com/jcobban/Genealogy/wiki/new-MethodistBaptism)
-* [$baptism->getName()](https://github.com/jcobban/Genealogy/wiki/MethodistBaptism::getName)
-* [$baptism->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/MethodistBaptism::get)
-* [$baptism->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/MethodistBaptism::set)
-* [$baptism->save($xml)](https://github.com/jcobban/Genealogy/wiki/MethodistBaptism::delete)
-* [$baptism->delete($xml)](https://github.com/jcobban/Genealogy/wiki/MethodistBaptism::save)
 
 Next: [new MethodistBaptism($parms)](https://github.com/jcobban/Genealogy/wiki/new-MethodistBaptism)
