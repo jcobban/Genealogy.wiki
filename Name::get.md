@@ -12,12 +12,12 @@ It overloads the base implementation as follows:
 
 | field name      | description |
 | --------------- | ----------- |
-| 'idnr'          | Returns the 'idnr' value from the instance of class Surname for the 'surname' |
-| 'soundslike'    | Returns the 'soundslike' value from the instance of class Surname for the 'surname' | 'gender'        | Returns the 'gender' from the instance of class Person for the 'idir' |
-| 'birthd'        | Returns the 'birthd' from the birth event of the instance of class Person for the 'idir' |
-| 'birthsd'       | Returns the 'birthsd' from the birth event of the instance of class Person for the 'idir' |
-| 'deathd'        | Returns the 'deathd' from the birth event of the instance of class Person for the 'idir' |
-| 'deathsd'       | Returns the 'deathsd' from the birth event of the instance of class Person for the 'idir' |
+| 'idnr'          | Returns the 'idnr' value from the instance of [class Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname) for the 'surname' |
+| 'soundslike'    | Returns the 'soundslike' value from the instance of [class Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname) for the 'surname' | 'gender'        | Returns the 'gender' from the instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) for the 'idir' |
+| 'birthd'        | Returns the 'birthd' from the birth event of the instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) for the 'idir' |
+| 'birthsd'       | Returns the 'birthsd' from the birth event of the instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) for the 'idir' |
+| 'deathd'        | Returns the 'deathd' from the birth event of the instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) for the 'idir' |
+| 'deathsd'       | Returns the 'deathsd' from the birth event of the instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) for the 'idir' |
 
 
 If the requested column does not exist in the record the function returns null.
