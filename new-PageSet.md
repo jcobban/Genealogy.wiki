@@ -24,4 +24,4 @@ $pageset = new PageSet(array('sdid' => $subdistrict));  // where $subdistrict in
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class Participant](https://github.com/jcobban/Genealogy/wiki/class-Participant)
+Next: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
