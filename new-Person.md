@@ -13,6 +13,8 @@ $parms may be:
 * null to create a new record.
 * `array('id' => integer)` specifies the unique internal numeric key of the record in the table that is to be used to initialize the new instance.  
 * `array('idir' => integer)` specifies the unique external numeric key of the record in the table that is to be used to initialize the new instance.  This is the key used by other records to refer to an instance of Person.
+* `array('idir' => instance of [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name))` specifies to construct the instance with which the Name is associated.
+* `array('idir' => instance of class [Child](https://github.com/jcobban/Genealogy/wiki/class-Child))` specifies to construct the instance with which the Child is associated.
 
 Examples:
 * `$indiv = new Person();` Creates a new individual with all default values.	
