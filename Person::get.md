@@ -15,7 +15,10 @@ It overloads the base implementation as follows:
 | 'givenname'      | returns `$person->getPriName()->get('givenname')` |
 | 'surname'        | returns `$person->getPriName()->get('surname')` |
 | 'prefix'         | returns `$person->getPriName()->get('prefix')` |
-| 'title'          | returns `$person->getPriName()->get('title')` |
+| 'soundslike'     | returns `$person->getPriName()->get('soundslike')` |
+| 'userref'        | returns `$person->getPriName()->get('userref')` |
+
+	
 
 
 
