@@ -31,10 +31,10 @@ This record presents the following fields:
 | 'intellishare'     | intellishare |   |
 | 'private'          | private      |   |
 | 'dna'              | dna          |   |
-| 'fssync'           | fssync       |   |
-| 'fsdups'           | fsdups       |   |
-| 'fsordinance'      | fsordinance  |   |
-| 'fslinks'          | fslinks      |   |
+| 'fssync'           | famlysearch sync       |   |
+| 'fsdups'           | familysearch dups       |   |
+| 'fsordinance'      | familysearch ordinance  |   |
+| 'fslinks'          | familysearch links      |   |
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
