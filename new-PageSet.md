@@ -14,7 +14,7 @@ $parms may be:
 
 Example:
 ```php
-    return new PageSet(array('sdid' => $subdistrict));  // where $subdistrict instance of SubDistrict
+$pageset = new PageSet(array('sdid' => $subdistrict));  // where $subdistrict instance of SubDistrict
 ```
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
