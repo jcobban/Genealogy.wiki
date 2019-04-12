@@ -11,21 +11,14 @@ This record presents the following fields:
 
 | NickName           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'idcr'         | key of record | |
+| 'nickname'    | name as it appears in documents      |  |
+| 'prefix'      | prefix, or comma-list of prefices, used for searches      |  |
+| 'givenname'   | "standard" spelling of the given name     |  |
+| 'gender'      | gender        |  |
 
-
-## Constants
-This class defines the following constants which indicate the purpose to which the record is put:
-
-| constant                  | description          | value |
-| ------------------------- | -------------------- | ----- |
 
 ### Table of Contents
 * [new NickName($parms)](https://github.com/jcobban/Genealogy/wiki/new-NickName)
-* [$nickName->getNickName()](https://github.com/jcobban/Genealogy/wiki/NickName::getNickName)
-* [$nickName->get($fieldNickName)](https://github.com/jcobban/Genealogy/wiki/NickName::get)
-* [$nickName->set($fieldNickName, $value)](https://github.com/jcobban/Genealogy/wiki/NickName::set)
-* [$nickName->save($xml)](https://github.com/jcobban/Genealogy/wiki/NickName::delete)
-* [$nickName->delete($xml)](https://github.com/jcobban/Genealogy/wiki/NickName::save)
+* [$nickName->getName()](https://github.com/jcobban/Genealogy/wiki/NickName::getName)
 
 Next: [new NickName($parms)](https://github.com/jcobban/Genealogy/wiki/new-NickName)
