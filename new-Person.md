@@ -23,4 +23,4 @@ Examples:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$person->getPerson()](https://github.com/jcobban/Genealogy/wiki/Person::getPerson)
+Next: [$person->getPriName()](https://github.com/jcobban/Genealogy/wiki/Person::getPriName)
