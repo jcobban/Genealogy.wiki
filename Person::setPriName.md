@@ -9,4 +9,4 @@ Example:
 $person->setPriName($name);
 ```
 
-Next: [$person->g($fieldname)](https://github.com/jcobban/Genealogy/wiki/Person::get)
+Next: [$person->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Person::get)
