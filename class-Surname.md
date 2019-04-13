@@ -1,0 +1,25 @@
+
+Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Surname.inc)
+
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Surname  table (Surnames or tblNR).  Each entry in this table contains the description of a Surname.
+
+## Fields
+This record presents the following fields:
+
+| Surname           | description   | synonyms |
+| ----------------- | ------------- | -------- |
+| 'idnr'            | unique numeric key, deprecated |   |
+| 'surname'         | surname, unique key            |   |
+| 'soundslike'      | SOUNDEX code                   |   |
+| 'pattern'         | regular expression pattern     |   |
+| 'notes'           | rich text notes                |   |
+
+### Table of Contents
+* [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
+* [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
+* [$surname->get($fieldSurname)](https://github.com/jcobban/Genealogy/wiki/Surname::get)
+* [$surname->set($fieldSurname, $value)](https://github.com/jcobban/Genealogy/wiki/Surname::set)
+
+Next: [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
