@@ -25,4 +25,4 @@ It overloads the base implementation as follows:
 | 'preposition' | The new value is ignored. |
 
 
-Next: [$temple->toString()](https://github.com/jcobban/Genealogy/wiki/Temple::toString)
+Next: [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)
