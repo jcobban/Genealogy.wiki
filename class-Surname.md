@@ -16,10 +16,10 @@ This record presents the following fields:
 | 'pattern'         | regular expression pattern     |   |
 | 'notes'           | rich text notes                |   |
 
+The records in this table are managed by the [Surname Page](https://www.jamescobban.net/FamilyTree/Names.php).
 ### Table of Contents
 * [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
 * [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
 * [$surname->get($fieldSurname)](https://github.com/jcobban/Genealogy/wiki/Surname::get)
-* [$surname->set($fieldSurname, $value)](https://github.com/jcobban/Genealogy/wiki/Surname::set)
 
 Next: [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
