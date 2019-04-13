@@ -11,18 +11,18 @@ This record presents the following fields:
 
 | name          | description   | synonyms |
 | ------------- | ------------- | -------- |
-| 'fc_index'    | index         | 'index'       |
-| 'fc_census'   | census        | 'census'      |
-| 'fc_distid'   | distid        | 'distid'      |
-| 'fc_sdid'     | sdid          | 'sdid'        |
-| 'fc_div'      | div           | 'div'         |
+| 'fc_index'    | index to distinguish duplicates        | 'index'       |
+| 'fc_census'   | census identifier        | 'census'      |
+| 'fc_distid'   | district identifier numerid        | 'distid'      |
+| 'fc_sdid'     | sub-district identifier          | 'sdid'        |
+| 'fc_div'      | enumeration division           | 'div'         |
 | 'fc_page'     | page          | 'page'        |
 | 'fc_line'     | line          | 'line'        |
-| 'fc_fldname'  | fldname       | 'fldname'     |
-| 'fc_oldvalue' | oldvalue      | 'oldvalue'    |
-| 'fc_newvalue' | newvalue      | 'newvalue'    |
-| 'fc_userid'   | userid        | 'userid'      |
-| 'fc_comment'  | comment       | 'comment'     |
+| 'fc_fldname'  | field name       | 'fldname'     |
+| 'fc_oldvalue' | old value      | 'oldvalue'    |
+| 'fc_newvalue' | new value      | 'newvalue'    |
+| 'fc_userid'   | userid of proofreader        | 'userid'      |
+| 'fc_comment'  | proofreader comments       | 'comment'     |
 
 
 ### Table of Contents
