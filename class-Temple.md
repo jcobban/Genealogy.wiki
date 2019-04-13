@@ -12,7 +12,7 @@ This record presents the following fields:
 | 'idtr'           | unique numeric key       |   |
 | 'code'           | unique 6 character code       |   |
 | 'code2'          | 2 character code for some records       |   |
-| 'temple'         | name of the LDS temple       |   |
+| 'temple'         | name of the LDS temple       | 'name'  |
 | 'templestart'    | start year       |   |
 | 'templeend'      | end year       |   |
 
