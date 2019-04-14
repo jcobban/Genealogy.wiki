@@ -1,4 +1,4 @@
-# $toso->set($fieldname, $value)
+# $todo->set($fieldname, $value)
 
 Up: [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)
 
