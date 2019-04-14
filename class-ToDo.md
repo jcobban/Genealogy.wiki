@@ -1,0 +1,65 @@
+Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/ToDo.inc)
+
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the ToDo  table (tblTD).  Each entry in this table contains the description of a pending work item.
+
+## Fields
+This record presents the following fields:
+
+| ToDo              | description   | synonyms |
+| ----------------- | ------------- | -------- |
+| 'idtd'            | unique numeric key    |    |
+| 'todotype'        | todo type             |    |
+| 'idir'            | idir                  |    |
+| 'idtc'            | todo catehory         |    |
+| 'idtl'            | key of record in tblTL|    |
+| 'todoname'        | todo name             | 'name'  |
+| 'openedsd'        | opened sd             |    |
+| 'openedd'         | opened d              |    |
+| 'remindersd'      | reminder sd           |    |
+| 'reminderd'       | reminder d            |    |
+| 'closeedd'        | closeed d             |    |
+| 'idar'            | idar                  |    |
+| 'status'          | status                |    |
+| 'priority'        | priority              |    |
+| 'desc'            | desc                  | 'notes'  |
+| 'results'         | results               |    |
+| 'filingref'       | filingref             |    |
+
+## Constants
+This class defines the following constants which indicate the purpose to which the record is put:
+
+| constant                  | description           | value |
+| ------------------------- | --------------------- | ----- |
+| TC_NULL                   | null                  | 1 |
+| TC_BIRTH_CERTIFICATE      | birth_certificate     | 2 |
+| TC_CEMETERY               | cemetery              | 3 |
+| TC_CENSUS                 | census                | 4 |
+| TC_CHURCH_RECORD          | church_record         | 5 |
+| TC_COURT_RECORD           | court_record          | 6 |
+| TC_DEATH_CERTIFICATE      | death_certificate     | 7 |
+| TC_IMMIGRATION            | immigration           | 8 |
+| TC_LAND_DEED              | land_deed             | 9 |
+| TC_LAND_PATENT            | land_patent           | 10 |
+| TC_MARRIAGE_CERTIFICATE   | marriage_certificate  | 11 |
+| TC_MILITARY_RECORD        | military_record       | 12 |
+| TC_NATURALIZATION         | naturalization        | 13 |
+| TC_OBITUARY               | obituary              | 14 |
+| TC_PROBATE_ESTATE         | probate_estate        | 15 |
+| TC_SHIP_PASSENGER_LIST    | ship_passenger_list   | 16 |
+| TC_SS_DEATH_INDEX         | ss_death_index        | 17 |
+| TC_TAX_RECORDS            | tax_records           | 18 |
+| TC_TOMBSTONE              | tombstone             | 19 |
+| TC_WILL                   | will                  | 20 |
+
+
+### Table of Contents
+* [new ToDo($parms)](https://github.com/jcobban/Genealogy/wiki/new-ToDo)
+* [$todo->getName()](https://github.com/jcobban/Genealogy/wiki/ToDo::getName)
+* [$todo->get($fieldToDo)](https://github.com/jcobban/Genealogy/wiki/ToDo::get)
+* [$todo->set($fieldToDo, $value)](https://github.com/jcobban/Genealogy/wiki/ToDo::set)
+* [$todo->save($xml)](https://github.com/jcobban/Genealogy/wiki/ToDo::delete)
+* [$todo->delete($xml)](https://github.com/jcobban/Genealogy/wiki/ToDo::save)
+
+Next: [new ToDo($parms)](https://github.com/jcobban/Genealogy/wiki/new-ToDo)
