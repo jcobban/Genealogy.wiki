@@ -57,9 +57,6 @@ This class defines the following constants which indicate the purpose to which t
 ### Table of Contents
 * [new ToDo($parms)](https://github.com/jcobban/Genealogy/wiki/new-ToDo)
 * [$todo->getName()](https://github.com/jcobban/Genealogy/wiki/ToDo::getName)
-* [$todo->get($fieldToDo)](https://github.com/jcobban/Genealogy/wiki/ToDo::get)
-* [$todo->set($fieldToDo, $value)](https://github.com/jcobban/Genealogy/wiki/ToDo::set)
-* [$todo->save($xml)](https://github.com/jcobban/Genealogy/wiki/ToDo::delete)
-* [$todo->delete($xml)](https://github.com/jcobban/Genealogy/wiki/ToDo::save)
+* [$todo->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/ToDo::set)
 
 Next: [new ToDo($parms)](https://github.com/jcobban/Genealogy/wiki/new-ToDo)
