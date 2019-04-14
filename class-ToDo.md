@@ -10,9 +10,9 @@ This record presents the following fields:
 | ToDo              | description   | synonyms |
 | ----------------- | ------------- | -------- |
 | 'idtd'            | unique numeric key    |    |
-| 'todotype'        | todo type             |    |
+| 'todotype'        | todo type             | 'type'   |
 | 'idir'            | idir                  |    |
-| 'idtc'            | todo catehory         |    |
+| 'idtc'            | todo catehory         | 'category'   |
 | 'idtl'            | key of record in tblTL|    |
 | 'todoname'        | todo name             | 'name'  |
 | 'openedsd'        | opened sd             |    |
