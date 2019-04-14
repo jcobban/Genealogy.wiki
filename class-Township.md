@@ -19,9 +19,5 @@ This record presents the following fields:
 ### Table of Contents
 * [new Township($parms)](https://github.com/jcobban/Genealogy/wiki/new-Township)
 * [$township->getName()](https://github.com/jcobban/Genealogy/wiki/Township::getName)
-* [$township->get($fieldTownship)](https://github.com/jcobban/Genealogy/wiki/Township::get)
-* [$township->set($fieldTownship, $value)](https://github.com/jcobban/Genealogy/wiki/Township::set)
-* [$township->save($xml)](https://github.com/jcobban/Genealogy/wiki/Township::delete)
-* [$township->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Township::save)
 
 Next: [new Township($parms)](https://github.com/jcobban/Genealogy/wiki/new-Township)
