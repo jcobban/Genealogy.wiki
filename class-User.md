@@ -1,0 +1,30 @@
+# class User
+
+Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/User.inc)
+
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the User  table (Users).  Each entry in this table contains the description of a User.
+
+## Fields
+This record presents the following fields:
+
+| User           | description   | synonyms |
+| -------------- | ------------- | -------- |
+| 'username'        | username              | 'userid', 'name' |
+| 'password'        | password              | only used by constructor and set |
+| 'shapassword'     | SHA of password       |   |
+| 'email'           | email address         |   |
+| 'auth'            | authorizations        |   |
+| 'id'              | numeric internal id   |   |
+| 'options'         | options               |   |
+
+| ------------------------- | -------------------- | ----- |
+
+### Table of Contents
+* [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
+* [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
+* [$user->get($fieldUser)](https://github.com/jcobban/Genealogy/wiki/User::get)
+* [$user->set($fieldUser, $value)](https://github.com/jcobban/Genealogy/wiki/User::set)
+
+Next: [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
