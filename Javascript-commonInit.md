@@ -13,5 +13,6 @@ The function commonInit is called for all application-specific pages once the do
 1. If a registered user is signed on set up the menu item to display the current user's account information and, if the user has requested it, suppress popup help.  Otherwise set up the menu item to provide the option to sign on or register as a new user.
 1. Activate popup help for all form elements. 
 1. If the script is running as a result of being invoked for a page that was invoked by method-get, initialize the global variable `args` to contain a JavaScript object which for each parameter passed to the server script contains a member which is identified by the parameter name shifted to lower case and contains the value of the parameter. If the object contains a member named 'debug' then the global variable `debug` is set to its value.
+1. Activate support for [Facebook](https://www.facebook.com/) integration.
 
 Next: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
