@@ -1,6 +1,8 @@
 # Summary
 The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.
 
+This code is the implementation of the site [genealogy.jamescobban.net](https://www.jamescobban.net/genealogy.php).
+
 This product addresses several weaknesses of existing genealogical tools.
 
 Most existing products, even the mass genealogical websites, focus primarily on individual research.  This results in massive duplication of effort.  Information on a particular individual may exist in thousands of separate family trees, each maintained by an individual, with only inefficient tools for collaboration.  This tool supports creating multiple trees, but each individual person exists only once as a record even if part of multiple trees.
