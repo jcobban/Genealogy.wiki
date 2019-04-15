@@ -21,6 +21,7 @@ The implementation divides the functionality into layers:
 * Database query and update requests are exchanged between the browser and the web server using [eXtensible Markup Language (XML)](https://www.w3.org/XML/) documents or [JavaScript Object Notation (JSON)](https://www.json.org/) documents using [Asynchronous Javascript and XML (AJAX)](https://en.wikipedia.org/wiki/Ajax_(programming)#History) techniques.
 * The client browser presents the user interface based on [HyperText Markup Language (HTML) version 5](https://html.spec.whatwg.org/multipage/) documents constructed by the PHP layer using HTML templates.
 * Dynamic web page functionality is implemented using [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ECMAscript/JScript).  
+* The site supports rich-text editing for almost all input text fields through the use of [tinyMCE](https://www.tiny.cloud/). This permits creating a family tree with more links and more flexibility in embedding images.
 * The presentation is controlled using a [Cascading Style Sheets level 2 (CSS2)](https://www.w3.org/TR/CSS2/) style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
 
 ## Table of Contents:
