@@ -19,7 +19,14 @@ This record presents the following fields:
 | 'id'              | numeric internal id   |   |
 | 'options'         | options               |   |
 
+
+## Constants
+This class defines the following constants which control whether specific services are offered to this user:
+
+| constant                  | description          | value |
 | ------------------------- | -------------------- | ----- |
+| User::OPT_USEMAIL_ON      | user accepts emails  | 1 |
+| User::OPT_NOHELP_ON       | do not display popup help | 2 |
 
 ### Table of Contents
 * [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
