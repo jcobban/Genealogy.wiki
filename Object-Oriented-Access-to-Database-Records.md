@@ -7,7 +7,7 @@ The family tree database functionality uses the following tables:
 | Table | Description | Class |
 | ----- | ----------- | ----- |
 | tblAR | Address/Repository List | [Address](https://github.com/jcobban/Genealogy/wiki/class-Address) |
-| tblBP | Picture Location Path List | |
+| tblBP | Picture Location Path List | part of [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture) |
 | tblBR | Picture/Video/Sound List | [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture) |
 | tblCP | Child to Parent Relationship | Does not support i18n |
 | tblCR | Child Table, links children to parents | [Child](https://github.com/jcobban/Genealogy/wiki/class-Child) |
