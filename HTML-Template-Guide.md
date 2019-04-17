@@ -42,6 +42,8 @@ requires that the following division be defined:
         sub-district from this district.
     </div>
 ```
- 
+The templates for the [sample site](https://www.jamescobban.net/genealogy.php) are kept in the folder [/templates](https://www.jamescobban.net/templates/).  This is where the [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) looks for them, although the base [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) doesn't care.  I you look at that directory the display of the contents is adjusted so that a script is used to open the template which on the left side displays how the template looks when using the main CSS file for the site but with the substitution points left in their raw form.  The special $MSG and $TRACE substitutions are displayed with the type highlighting specified by the CSS.  The right side of the display contains the raw HTML,XML, or JSON of the template.
+
+![Viewing a Template](https://www.jamescobban.net/Images/ViewTemplate.png)
 
 Next: [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
