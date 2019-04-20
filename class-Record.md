@@ -91,6 +91,7 @@ In the documentation of derived classes methods are only documented if the class
 * [$record->table](https://github.com/jcobban/Genealogy/wiki/Record::table)
 * [$record->prime](https://github.com/jcobban/Genealogy/wiki/Record::prime)
 * [$record->msg](https://github.com/jcobban/Genealogy/wiki/Record::msg)
+* [static Record::$info](https://github.com/jcobban/Genealogy/wiki/Record::$info)
 * [static Record::$initRow](https://github.com/jcobban/Genealogy/wiki/Record::$initRow)
 * [static Record::$translate](https://github.com/jcobban/Genealogy/wiki/Record::$translate)
 * [static Record::$defaultOrder](https://github.com/jcobban/Genealogy/wiki/Record::$defaultOrder)
