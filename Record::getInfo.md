@@ -15,4 +15,6 @@ This method returns information about the database table associated with this in
 | 'classname' | Name of the class that implements the interface to this table. |
 | 'initrow'   | Default initial row.  This associated array provides information on field names, default values, and types of the fields in the table.  This is usually obtained from the `$classname::$initRow` member of the associated class.  If the table name does not have an access class defined in `Record::$primeKey`, or that class does not define $initRow, then the very first record is read from the table to be used as the initial row. |
 
+For each derived class this information comes from a protected static property `$info`.
+
 Next: [Record::getInformation()](https://github.com/jcobban/Genealogy/wiki/Record::getInformation)
