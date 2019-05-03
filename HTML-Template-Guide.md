@@ -42,7 +42,7 @@ requires that the following division be defined:
         sub-district from this district.
     </div>
 ```
-Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML `<table>` which is to be paged through by the identifier `id="dataTable"`.  This table is preceded by a block of HTML like:
+Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML `<table>` which is to be paged through by the identifier `id="dataTable"`.  Such scripts typically accept parameters LIMIT= and OFFSET= to identify the portion of the table to display.  The `<table>` is preceded by a block of HTML like:
 ```html
 `      <div class="center" id="topBrowse">
         <span class="left" id="topPrev">
