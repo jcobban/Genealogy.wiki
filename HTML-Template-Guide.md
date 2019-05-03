@@ -17,7 +17,7 @@ Each script uses one or more context specific templates which define the content
     </a>:
 </div>	
 ```
-* Any link to a help page that is in the &lt;h1&gt; tag is  copied to the division which is displayed when the user clicks on the menu button. The name of the Help page is typically the name of the page followed by the ISO language code and the file-type `.html`.  A typical &lt;h1&gt; tag contains the page title and the help link as follows:
+* Any link to a help page that is in the `&lt;h1&gt;` tag is  copied to the division which is displayed when the user clicks on the menu button. The name of the Help page is typically the name of the page followed by the ISO language code and the file-type `.html`.  A typical `&lt;h1&gt;` tag contains the page title and the help link as follows:
 ```html
   <h1>Ontario
     <span class="right">
@@ -26,10 +26,10 @@ Each script uses one or more context specific templates which define the content
     </span>
   </h1>
 ```
-* The presentation of the layout is contained within a &lt;div class="body"&gt; which permits customizing the appearance through CSS.
+* The presentation of the layout is contained within a `&lt;div class="body"&gt;` which permits customizing the appearance through CSS.
 * The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
 * The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
-* For each &lt;input name=”inputname”&gt; there should be a &lt;div class="balloon" id="Helpinputname"&gt; which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
+* For each `&lt;input name=”inputname”&gt;` there should be a `&lt;div class="balloon" id="Helpinputname"&gt;` which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
 ```html
     <button type="button" name="Delete" id="Delete">
         Delete
