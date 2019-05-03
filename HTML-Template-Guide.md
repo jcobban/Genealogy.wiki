@@ -61,8 +61,8 @@ A similar block of HTML can be placed after the table display distinguished by i
 The common dynamic functionality manipulates this header and trailer code in several ways:
 1. The displayed width of the divisions "topBrowse" and "botBrowse" is adjusted to match the minimum of the width of the table "dataTable" and the width of the view-port.
 1. If the table is wider than the view-port when the user scrolls the view-port left and right these divisions are also shifted so that the entire width is visible.
-1. If the span "topPrev" is displayed, that is the display is not at the beginning of the table, then the key PgUp follows the link in the contained &lt;a&gt: link.
-1. If the span "topNext" is displayed, that is the display is not at the beginning of the table, then the key PgDn follows the link in the contained &lt;a&gt: link.
+1. If the span "topPrev" is displayed, that is the display is not at the beginning of the table, then the key PgUp follows the link in the contained `<a>` link.
+1. If the span "topNext" is displayed, that is the display is not at the beginning of the table, then the key PgDn follows the link in the contained `<a>` link.
 
 The templates for the [sample site](https://www.jamescobban.net/genealogy.php) are kept in the folder [/templates](https://www.jamescobban.net/templates/).  This is where the [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) looks for them, although the base [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) doesn't care.  If you look at that directory the display of the contents is adjusted so that a script is used to open the template which on the left side displays how the template looks when using the main CSS file for the site but with the substitution points left in their raw form.  The special $MSG and $TRACE substitutions are displayed with the type highlighting specified by the CSS.  The right side of the display contains the raw HTML,XML, or JSON of the template.
 
