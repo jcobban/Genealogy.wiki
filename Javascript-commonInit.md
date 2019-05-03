@@ -4,7 +4,7 @@ Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Jav
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-The function commonInit is called for all application-specific pages once the document has been loaded.
+The function `commonInit` is called for all application-specific pages once the document has been loaded.
 
 1. add an event handler for [mouse button clicks](https://github.com/jcobban/Genealogy/wiki/Javascript-documentOnClick) that happen anywhere on the displayed document.  This event handler closes any open modal dialog.
 1. add an event handler for [pageUp and pageDown key down events](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownPaging).  This assists scrolling through large table which are displayed in pages.
@@ -13,8 +13,8 @@ The function commonInit is called for all application-specific pages once the do
 1. If a registered user is signed on set up the menu item to display the current user's account information and, if the user has requested it, suppress popup help.  Otherwise set up the menu item to provide the option to sign on or register as a new user.
 1. Activate popup help for all form elements. 
 1. If the script is running as a result of being invoked for a page that was invoked by method-get, initialize the global variable `args` to contain a JavaScript object which for each parameter passed to the server script contains a member which is identified by the parameter name shifted to lower case and contains the value of the parameter. If the object contains a member named 'debug' then the global variable `debug` is set to its value.
-1. Specifies action to take when the page is resized by the function commonResize. This hides or redisplays the FaceBook portion of the header depending upon whether there is enough space.
-1. Specifies action to taken when the page is scrolled by the function commonScroll.  This implements handling of table displays which are too large to be displayed in a single page.  This includes supporting the PgUp and PgDn keys.
+1. Specifies action to take when the page is resized by the function `commonResize`. This hides or re-displays the FaceBook portion of the header depending upon whether there is enough space.
+1. Specifies action to taken when the page is scrolled by the function `commonScroll`.  This implements handling of table displays which are too large to be displayed in a single page.  This includes supporting the PgUp and PgDn keys.
 1. Activate support for [Facebook](https://www.facebook.com/) integration.
 
 Next: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
