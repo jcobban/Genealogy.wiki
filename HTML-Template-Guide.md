@@ -42,6 +42,27 @@ requires that the following division be defined:
         sub-district from this district.
     </div>
 ```
+Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML &lt;table&gt; which is to be paged through by the identifier `id="dataTable"`.  This table is preceded by a block of HTML like:
+
+`      <div class="center" id="topBrowse">`
+        `<span class="left" id="topPrev">`
+      	  `<a href="$NPURI$NPAND$NPPREV">&lt;---</a>`
+        `</span>`
+        `<span class="right" id="topNext">`
+      	  `<a href="$NPURI$NPAND$NPNEXT">---&gt;</a>`
+        `</span>`
+      	  `displaying rows $FIRSTOFFSET to $LASTOFFSET of $TOTALROWS`
+        `<div style="clear: both;"></div>`
+      `</div> <!-- end of top page scroll -->`
+
+A similar block of HTML can be placed after the table display distinguished by ids starting with "bot".
+
+The common dynamic functionality manipulates this header and trailer code in several ways:
+1. The displayed width of the division "topBrowse" and "botBrowse" is adjusted to match the minimum of the width of the table "dataTable" and the width of the view-port.
+1. If the table is wider than the view-port when the user scrolls the view-port left and right the divisions are also shifted so that the entire width is visible.
+1. If the span "topPrev" is displayed, that is the display is not at the beginning of the table, then the key PgUp follows the link in the contained &lt;a&gt: link.
+1. If the span "topNext" is displayed, that is the display is not at the beginning of the table, then the key PgDn follows the link in the contained &lt;a&gt: link.
+
 The templates for the [sample site](https://www.jamescobban.net/genealogy.php) are kept in the folder [/templates](https://www.jamescobban.net/templates/).  This is where the [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) looks for them, although the base [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) doesn't care.  If you look at that directory the display of the contents is adjusted so that a script is used to open the template which on the left side displays how the template looks when using the main CSS file for the site but with the substitution points left in their raw form.  The special $MSG and $TRACE substitutions are displayed with the type highlighting specified by the CSS.  The right side of the display contains the raw HTML,XML, or JSON of the template.
 
 ![Viewing a Template](https://www.jamescobban.net/Images/ViewTemplate.png)
