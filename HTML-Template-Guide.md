@@ -43,17 +43,18 @@ requires that the following division be defined:
     </div>
 ```
 Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML &lt;table&gt; which is to be paged through by the identifier `id="dataTable"`.  This table is preceded by a block of HTML like:
-
-`      <div class="center" id="topBrowse">`
-        `<span class="left" id="topPrev">`
-      	  `<a href="$NPURI$NPAND$NPPREV">&lt;---</a>`
-        `</span>`
-        `<span class="right" id="topNext">`
-      	  `<a href="$NPURI$NPAND$NPNEXT">---&gt;</a>`
-        `</span>`
-      	  `displaying rows $FIRSTOFFSET to $LASTOFFSET of $TOTALROWS`
-        `<div style="clear: both;"></div>`
-      `</div> <!-- end of top page scroll -->`
+```html
+`      <div class="center" id="topBrowse">
+        <span class="left" id="topPrev">
+      	  <a href="$NPURI$NPAND$NPPREV">&lt;---</a>
+        </span>
+        <span class="right" id="topNext">
+      	  <a href="$NPURI$NPAND$NPNEXT">---&gt;</a>
+        </span>
+      	  displaying rows $FIRSTOFFSET to $LASTOFFSET of $TOTALROWS
+        <div style="clear: both;"></div>
+      </div> <!-- end of top page scroll -->
+```
 
 A similar block of HTML can be placed after the table display distinguished by ids starting with "bot".
 
