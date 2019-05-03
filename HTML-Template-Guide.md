@@ -17,7 +17,7 @@ Each script uses one or more context specific templates which define the content
     </a>:
 </div>	
 ```
-* Any link to a help page that is in the &lt;h1&gt; tag is  copied to the division which is displayed when the user clicks on the menu button. A typical &lt;h1&gt; tag contains the page title and the help link as follows:
+* Any link to a help page that is in the &lt;h1&gt; tag is  copied to the division which is displayed when the user clicks on the menu button. The name of the Help page is typically the name of the page followed by the ISO language code and the file-type `.html`.  A typical &lt;h1&gt; tag contains the page title and the help link as follows:
 ```html
   <h1>Ontario
     <span class="right">
