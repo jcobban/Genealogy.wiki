@@ -27,8 +27,8 @@ Each script uses one or more context specific templates which define the content
   </h1>
 ```
 * The presentation of the layout is contained within a `<div class="body">` which permits customizing the appearance through CSS.
-* The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
-* The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
+* The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to <span style="color: #806000;>dark yellow</span> text.
+* The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in <span style="color: red;>red</span>.
 * For each `<input name=”inputname”>` there should be a `<div class="balloon" id="Helpinputname">` which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
 ```html
     <button type="button" name="Delete" id="Delete">
@@ -42,7 +42,7 @@ requires that the following division be defined:
         sub-district from this district.
     </div>
 ```
-Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML &lt;table&gt; which is to be paged through by the identifier `id="dataTable"`.  This table is preceded by a block of HTML like:
+Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML `<table>` which is to be paged through by the identifier `id="dataTable"`.  This table is preceded by a block of HTML like:
 ```html
 `      <div class="center" id="topBrowse">
         <span class="left" id="topPrev">
