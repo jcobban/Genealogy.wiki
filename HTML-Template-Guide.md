@@ -59,8 +59,8 @@ Templates for tabular displays are designed to present a common user interface t
 A similar block of HTML can be placed after the table display distinguished by ids starting with "bot".
 
 The common dynamic functionality manipulates this header and trailer code in several ways:
-1. The displayed width of the division "topBrowse" and "botBrowse" is adjusted to match the minimum of the width of the table "dataTable" and the width of the view-port.
-1. If the table is wider than the view-port when the user scrolls the view-port left and right the divisions are also shifted so that the entire width is visible.
+1. The displayed width of the divisions "topBrowse" and "botBrowse" is adjusted to match the minimum of the width of the table "dataTable" and the width of the view-port.
+1. If the table is wider than the view-port when the user scrolls the view-port left and right these divisions are also shifted so that the entire width is visible.
 1. If the span "topPrev" is displayed, that is the display is not at the beginning of the table, then the key PgUp follows the link in the contained &lt;a&gt: link.
 1. If the span "topNext" is displayed, that is the display is not at the beginning of the table, then the key PgDn follows the link in the contained &lt;a&gt: link.
 
