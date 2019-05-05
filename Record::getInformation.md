@@ -40,6 +40,6 @@ and
 $surnames	= new RecordSet('Surnames');
 $info	        = $surnames->getInformation();
 ```
-except that the second is more expensive, because it accesses the database server, and provides additional information including the total number of records in the table, since that form of the RecordSet constructor creates an instance which represents all of the records in the table.  The constructor also throws an exception if the table name is unsupported.  See [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet).
+except that the second is more expensive, because it accesses the database server, and provides additional information including the total number of records in the table, since that form of the `class RecordSet` constructor creates an instance which represents all of the records in the table.  The constructor also throws an exception if the table name is unsupported where `Record::getInformation` returns null.  See [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet).
 
 Next: [$record->getTableName()](https://github.com/jcobban/Genealogy/wiki/Record::getTableName)
