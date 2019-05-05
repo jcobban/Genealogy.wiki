@@ -18,7 +18,7 @@ This method returns null if the supplied table name is not defined in Record::$p
 | 'srvmg'    | true if the setting of the primary key is managed by the database server for new records, and false if it is managed by the application.	|
 | 'fldcount' | Not currently used.  This is a number which is greater than or equal to the number of fields in the unique record identifier, and less than or equal to the number of fields in the record. |
 | 'order'    | Default value of the ORDER BY clause for SELECT operations on this table as implemented by class RecordSet.  This value is usually obtained from the $classname::$defaultOrder member of the associated class.  If that is not defined then this is the same as 'prime'.  This may be an empty string, in which case no ORDER BY clause is included in SELECT operations. |
-| 'classname' | Name of the class that implements the interface to this table.  If there is no specific class then this contains 'Record'. |
+| 'classname' | Name of the class that implements the interface to this table.  If there is no specific class then this contains 'Record'.  This does not include the namespace qualifier.  For example it contains 'Birth', not 'Genealogy\Birth'. |
 | 'initrow'  | Default initial row as an associative array.  This provides information on names, default values, and types of the fields in the table.  If this method is called for a table represented by a class, for example by calling Record::getInformation('Persons') the response contains the contents of the class specific value of the static attribute $initRow, in this example of `Person::$initRow`, otherwise it will contain a copy of the first row in the actual table. |
 
 Note that the following return similar results:
