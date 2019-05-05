@@ -58,7 +58,7 @@ In the documentation of derived classes methods are only documented if the class
 ## Table of Contents
 * [new Record($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-Record)
 * [$record->getInfo()](https://github.com/jcobban/Genealogy/wiki/Record::getInfo)
-* [Record::getInformation()](https://github.com/jcobban/Genealogy/wiki/Record::getInformation)
+* [Record::getInformation($tableName)](https://github.com/jcobban/Genealogy/wiki/Record::getInformation)
 * [$record->getTableName()](https://github.com/jcobban/Genealogy/wiki/Record::getTableName)
 * [$record->getId()](https://github.com/jcobban/Genealogy/wiki/Record::getId)
 * [$record->getName($options)](https://github.com/jcobban/Genealogy/wiki/Record::getName)
