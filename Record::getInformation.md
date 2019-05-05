@@ -8,15 +8,17 @@ This static method returns information about the database table explicitly ident
 | --------- | ----------- |
 | $tableName | A string identifying the table.  This can either be the actual SQL table name or a synonym defined in Record::$externalTableNames. |
 
-If the supplied table name is defined in `Record::$primeKey` the response is obtained from that table.  Otherwise the class name is obtained by assuming the table name is an English plural and the class name is the corresponding singular form. For example the following transformations are made:
-* table name ending in '....ies' implies a class name ending in '...y'. 
-* table name ending in '....ses' implies a class name ending in '...s'. 
-* table name ending in '....ren' implies a class name with the 'ren' omitted. 
-* table name ending in '....s' implies a class name with the 's' omitted. 
+If there is an entry for `$tableName` in `Record::$externalTableNames` then it is translated to the internal table name.  If there is an entry for the internal table name in `Record::$primeKey` the response is obtained from that table.  Otherwise `$tablename` is assumed to be an English plural and the class name is the corresponding singular form. For example the following transformations are made:
+* table name ending in '....ies' implies a class name ending in '...y'. For example a table 'Counties' is implemented by class 'Genealogy\County'. Otherwise ...
+* table name ending in '....sses' implies a class name ending in '...ss'. For example a table 'Addresses' is implemented by class 'Genealogy\Address'. Otherwise ...
+* table name ending in '....ses', where the 4th last character is not 's', implies a class name ending in '...se'. For example a table 'PictureBases' is implemented by class 'Genealogy\PictureBase'. Otherwise ...
+* table name ending in '....ren' implies a class name with the 'ren' omitted.  For example a table 'Children' is implemented by class 'Genealogy\Child'. Otherwise ...
+* table name ending in '....s' implies a class name with the 's' omitted.  For example a table 'Blogs' is implemented by class 'Genealogy\Blog'. Otherwise ...
+* the class name is assumed to be 'Genealogy\$tablename'.
 
 This is the standard method to verify that a supplied table name is valid.
 
-This returns an associative array of named characteristics or null if the table characteristics cannot be determined.
+This returns an associative array of named characteristics or null if the method was unable to load the class implementation.
 
 | name       | contents |
 | ----       | -------- |
