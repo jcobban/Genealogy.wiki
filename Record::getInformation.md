@@ -8,16 +8,24 @@ This static method returns information about the database table explicitly ident
 | --------- | ----------- |
 | $tableName | A string identifying the table.  This can either be the actual SQL table name or a synonym defined in Record::$externalTableNames. |
 
-This method returns null if the supplied table name is not defined in Record::$primeKey, otherwise an associative array of named characteristics. This is the standard method to verify that a supplied table name is valid.
+If the supplied table name is defined in `Record::$primeKey` the response is obtained from that table.  Otherwise the class name is obtained by assuming the table name is an English plural and the class name is the corresponding singular form. For example the following transformations are made:
+* table name ending in '....ies' implies a class name ending in '...y'. 
+* table name ending in '....ses' implies a class name ending in '...s'. 
+* table name ending in '....ren' implies a class name with the 'ren' omitted. 
+* table name ending in '....s' implies a class name with the 's' omitted. 
+
+This is the standard method to verify that a supplied table name is valid.
+
+This returns an associative array of named characteristics or null if the table characteristics cannot be determined.
 
 | name       | contents |
 | ----       | -------- |
 | 'table'    | Internal table name to be used in SQL commands. |
 | 'name'     | The external name of the table to be shown to users. |
-| 'prime'    | The primary key name for the table.  The key name is in lower case so it will match the field name in the query response.	If the table has multiple keys, this field is either an array of field names or an empty string. |
-| 'srvmg'    | true if the setting of the primary key is managed by the database server for new records, and false if it is managed by the application.	|
-| 'fldcount' | Not currently used.  This is a number which is greater than or equal to the number of fields in the unique record identifier, and less than or equal to the number of fields in the record. |
-| 'order'    | Default value of the ORDER BY clause for SELECT operations on this table as implemented by class RecordSet.  This value is usually obtained from the $classname::$defaultOrder member of the associated class.  If that is not defined then this is the same as 'prime'.  This may be an empty string, in which case no ORDER BY clause is included in SELECT operations. |
+| 'prime'    | The primary key name for the table.  The key name is in lower case so it will match the field name in the query response.	If the table has multiple keys, this field an array of field names. |
+| 'srvmg'    | true if the setting of the primary key is managed by the database server for new records, and false if it is managed by the application.  For example it is true for a MySQL table using an auto-increment key.  |
+| 'fldcount' | Not currently used.  This is a number which is greater than or equal to the number of fields in the primary key, and less than or equal to the number of fields in the record. |
+| 'order'    | Default value of the ORDER BY clause for SELECT operations on this table as implemented by class RecordSet.  This value is usually obtained from the `$classname::$defaultOrder` member of the associated class.  If that is not defined then this is the same as 'prime'.  This may be an empty string, in which case no ORDER BY clause is included in SELECT operations. |
 | 'classname' | Name of the class that implements the interface to this table.  If there is no specific class then this contains 'Record'.  This does not include the namespace qualifier.  For example it contains 'Birth', not 'Genealogy\Birth'. |
 | 'initrow'  | Default initial row as an associative array.  This provides information on names, default values, and types of the fields in the table.  If this method is called for a table represented by a class, for example by calling Record::getInformation('Persons') the response contains the contents of the class specific value of the static attribute $initRow, in this example of `Person::$initRow`, otherwise it will contain a copy of the first row in the actual table. |
 
