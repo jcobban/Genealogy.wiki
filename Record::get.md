@@ -34,4 +34,4 @@ However in my opinion the following is more intuitively understandable:
 	$template->set('COUNTRY',	$address['country']);
 ```
 
-Next: [$record->set()](https://github.com/jcobban/Genealogy/wiki/Record::set)
+Next: [$record->offsetExists($field)](https://github.com/jcobban/Genealogy/wiki/Record::offsetExists)
