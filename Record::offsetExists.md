@@ -2,7 +2,7 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-Part of the implementation of the interface ArrayAccess.  This returns true if the field name is in use in either the record or the array of temporary fields. This method returns false if the field name does not correspond to any field in the record.  It has one parameter: 
+Part of the implementation of the `interface ArrayAccess`.  This returns true if the field name is in use in either the record or the array of temporary fields. This method returns false if the field name does not correspond to any field in the record.  It has one parameter: 
 
 | parameter | description |
 | --------- | ----------- |
