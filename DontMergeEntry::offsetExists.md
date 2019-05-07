@@ -10,4 +10,13 @@ Part of the implementation of the `interface ArrayAccess`.  This returns true if
 
 This method is called to implement `array_key_exists($field, $record)`.
 
+For example:
+```php
+if ($dontMergeEntry->offsetExists('left.surname'))
+    print "field left.surname is defined.";
+if (array_key_exists('left.surname',$dontMergeEntry))
+    print "field left.surname is defined.";
+```
+
+
 Next: [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
