@@ -25,6 +25,6 @@ Either way the lower of the two values is used for 'idirleft' and the higher is 
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$dontMergeEntry->offsetExists($fieldname)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::offsetExists)
+Next: [$dontMergeEntry->getPersonLeft()](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::getPersonLeft)
 
 
