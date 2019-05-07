@@ -25,5 +25,9 @@ This record presents the following fields:
 
 This is viewed by the [Do Not Merge Individuals List Dialog](https://www.jamescobban.net/FamilyTree/DontMergeEntries.php?lang=en).
 
+### Table of Contents
+* [new DontMergeEntry($parms)](https://github.com/jcobban/Genealogy/wiki/new-DontMergeEntry)
+* [$address->offsetExists($fieldname)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::offsetExists)
 
-Next: [dontMergeEntry->offsetExists($fieldname)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::offsetExists)
+
+Next: [new DontMergeEntry($parms)](https://github.com/jcobban/Genealogy/wiki/new-DontMergeEntry)
