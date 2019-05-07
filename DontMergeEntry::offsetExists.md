@@ -10,4 +10,4 @@ Part of the implementation of the `interface ArrayAccess`.  This returns true if
 
 This method is called to implement `array_key_exists($field, $record)`.
 
-Next: [$record->set()](https://github.com/jcobban/Genealogy/wiki/Record::set)
+Next: [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
