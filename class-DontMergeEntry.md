@@ -27,6 +27,8 @@ This is viewed by the [Do Not Merge Individuals List Dialog](https://www.jamesco
 
 ### Table of Contents
 * [new DontMergeEntry($parms)](https://github.com/jcobban/Genealogy/wiki/new-DontMergeEntry)
+* [$address->getPersonLeft()](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::getPersonLeft)
+* [$address->getPersonRight()](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::getPersonRight)
 * [$address->offsetExists($fieldname)](https://github.com/jcobban/Genealogy/wiki/DontMergeEntry::offsetExists)
 
 
