@@ -6,7 +6,7 @@ Part of the implementation of the `interface ArrayAccess`.  This returns true if
 
 | parameter | description |
 | --------- | ----------- |
-| $field    | The field name is case insensitive and may be a synonym defined by the derived class to facilitate readability.  Late static binding is used so this method takes advantage of field name definitions in the derived class.  The field name may also be a temporary field defined by assigning a value to it in the [set method](https://github.com/jcobban/Genealogy/wiki/Record::set). |
+| $field    | The field name is case insensitive.  This is extended in `class DontMergeEntry` to permit directly referencing a field in either of the instances of `class Person` that are referenced by this class by prefixing the field name with 'left.' or 'l' to reference the Person identified by 'idirleft' or 'right.' or 'r' to reference the Person identified by 'idirright'.  The field name may also be a temporary field defined by assigning a value to it in the [set method](https://github.com/jcobban/Genealogy/wiki/Record::set). |
 
 This method is called to implement `array_key_exists($field, $record)`.
 
