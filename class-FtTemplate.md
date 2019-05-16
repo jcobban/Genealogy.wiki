@@ -6,11 +6,11 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 
 This class is derived from class Template to implement the specific functionality required by the sample Family Tree web-site application.
 
- For example the class FtTemplate which is used by the Family Tree application defines the following:
+This class defines the following common substitutions:
 
-| name     | contains |
-| -------- | -------- |
-| DEBUG    | 'Y' if debugging is activated, otherwise 'N'.  This is used to pass the debugging activation state of the current script to any scripts requested from this script. |
+| name     | contains                                            |
+| -------- | --------------------------------------------------- |
+| DEBUG    | 'Y' if debugging is activated, otherwise 'N'.  This is used to pass the debugging activation state of the current script to any scripts requested from this script.        |
 | LANG     | the two character ISO language code requested by the user |
 | ADURL    | the URL of an advertising page to display.  This is a randomly chosen page from the Advertisements directory. |
 | IECRAP   | special attributes that are required in some tags to support IE7 |
