@@ -37,7 +37,7 @@ The design of these tables is ultimately derived from the tables maintained by t
 
 To these are added several tables for managing access by multiple users to a shared resource.
 
-|   Table --|  Description | Class |
+|   Table   |  Description | Class |
 | --------- | ------------ | ----- |
 | Users     | Users authorized to update the family tree database | [User](https://github.com/jcobban/Genealogy/wiki/class-User) |
 | RecOwners | Track users who have the authority to update specific records in the database. | [RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner) |
