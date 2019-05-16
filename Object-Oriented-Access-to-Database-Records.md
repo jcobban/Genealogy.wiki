@@ -48,7 +48,7 @@ Another group of tables are added to manage transcriptions of original sources:
 
 |     Table     | Description                          | Class |
 | ------------- | ------------------------------------ | ----- |
-| Births        | Transcription of Birth registrations | Birth |
+| Births        | Transcription of Birth registrations | [Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)  |
 | CemeteryData  | Cemetery transcription data          |       |
 | Census1831    | 1831 Census of Lower Canada (Quebec) | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
 | Census1851    | 1851 Imperial Census transcription   | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
