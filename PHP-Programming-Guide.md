@@ -7,6 +7,8 @@ The classes that implement the behavior of the Genealogy application are in name
 
 In order that all of the pages on the Genealogy site have a similar appearance the logical structure of the common header portion is implemented by a common template.  One of the objectives of using a template is to support communicating with users in their language of choice.  The preferred language of communication is identified to the application by the parameter `lang`, whether passed in the URL for requests which do not alter the state of the database, or as the value of a field passed by `method=POST` for requests which do alter the database.  The value of this attribute is the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) 2-character language code. Therefore the script must have obtained the value of this parameter before invoking the template engine.  Since most scripts have other parameters all of the parameter values are typically collected by code which looks like:
 ```php
+    $lang                       = 'en';
+
     foreach($_GET as $key => $value)
     {			    // loop through all parameters
         switch(strtolower($key))
@@ -16,12 +18,12 @@ In order that all of the pages on the Genealogy site have a similar appearance t
     	       if (strlen($value) >= 2)
     		    $lang	= strtolower(substr($value,0, 2));
     	        break;
-    	    }               // lang
+    	    }               // language
             // check other parameters ... 
         }		    // act on specific parameters
     }			    // loop through all parameters
 ```
-Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated except to ignore values that are less than 2 characters long.  Note that country-specific language codes are not currently supported. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
+Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated except to ignore values that are less than 2 characters long and that the value is lower case.  Note that country-specific language codes are not currently supported. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
 
 All scripts invoke this common template by creating an instance of `class \Genealogy\FtTemplate`:
 ```php
