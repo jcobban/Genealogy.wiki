@@ -89,7 +89,7 @@ The template engine supports an alternate syntax for defining insertion points, 
 * [$template->displayBegin()](https://github.com/jcobban/Genealogy/wiki/Template::displayBegin)
 * [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/Template::displayEnd)
 * [$template->getRawTemplate()](https://github.com/jcobban/Genealogy/wiki/Template::getRawTemplate)
-* [$template->getElementById()](https://github.com/jcobban/Genealogy/wiki/Template::getElementById)
+* [$template->getElementById($id)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById)
 * [$template[$id]](https://github.com/jcobban/Genealogy/wiki/Template::subscripting)
 * [$template->switchCase($prefix, $value)](https://github.com/jcobban/Genealogy/wiki/Template::switchCase)
 * [$template->ifThenElse($expression, $thenid, $elseid)](https://github.com/jcobban/Genealogy/wiki/Template::ifThenElse)
