@@ -15,4 +15,4 @@ This method returns a language-specific instance of Template which includes tabl
 * `$translate['idetTitleText']` is an array that provides a translation from an event type to the text  to display to the user as the heading when editing an event, corresponding to the values of 'idet' in an Event record.
 
 
-Next: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
+Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
