@@ -4,7 +4,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/FtTemplate.inc)
 
-This class is derived from class Template to implement the specific functionality required by the sample Family Tree web-site application.
+This class is derived from `class \Templating\Template` to implement the specific functionality required by the sample Family Tree web-site application.
 
 This class defines the following common substitutions:
 
