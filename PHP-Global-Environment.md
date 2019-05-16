@@ -1,4 +1,3 @@
-# PHP Global Environment
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
 The PHP scripts running on the Web Server have access to a set of services specific to the implementation: 
