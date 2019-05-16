@@ -1,4 +1,4 @@
-# class /Templating/Template
+# class \Templating\Template
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
