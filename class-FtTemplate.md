@@ -1,4 +1,4 @@
-# Class FtTemplate
+# Class /Genealogy/FtTemplate
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
