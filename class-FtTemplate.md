@@ -1,4 +1,4 @@
-# Class /Genealogy/FtTemplate
+# Class \Genealogy\FtTemplate
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
@@ -33,5 +33,5 @@ This class defines the following common substitutions:
 * [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::displayEnd)
 * [$template‑>getTranslate()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::getTranslate)
 
-Next: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
+Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
 
