@@ -1,4 +1,4 @@
-# class TemplateTag
+# class \Templating\TemplateTag
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
