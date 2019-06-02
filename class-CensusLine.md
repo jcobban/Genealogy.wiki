@@ -22,6 +22,8 @@ This exact set of fields depends upon the particular census the following fields
 * 'byear'
 * 'bplace'
 
+This class is extended by classes `Census1851`, `Census1861`, `Census1871`, `Census1881`, `Census1891`, `Census1901`, `Census1906`, `Census1911`, `Census1916`, and `Census1921` for the sole purpose of providing access to the static attribute `Censusyyyy::$info` which describes the specific characteristics of each census including the primary key set, the default sort order for [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet), and the initial row definition of the census.
+
 ### Table of Contents
 * [new CensusLine($parms, $line)](https://github.com/jcobban/Genealogy/wiki/new-CensusLine)
 * [$censusLine->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CensusLine::get)
