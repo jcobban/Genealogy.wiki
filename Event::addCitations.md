@@ -16,5 +16,5 @@ $newEvent->addCitations($oldCitations);
 $oldevent->delete(false);
 ```
 
-Next: [$event->toJson($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toJson)
+Next: [$event->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toXml)
 
