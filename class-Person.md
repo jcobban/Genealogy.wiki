@@ -55,6 +55,8 @@ This class defines the following constants which indicate the purpose to which t
 * [$person->getName($options)](https://github.com/jcobban/Genealogy/wiki/Person::getName)
 * [$person->get($fieldPerson)](https://github.com/jcobban/Genealogy/wiki/Person::get)
 * [$person->set($fieldPerson, $value)](https://github.com/jcobban/Genealogy/wiki/Person::set)
+* [$person->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toXml)
+* [$person->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toJson)
 * [$person->save($xml)](https://github.com/jcobban/Genealogy/wiki/Person::delete)
 * [$person->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Person::save)
 
