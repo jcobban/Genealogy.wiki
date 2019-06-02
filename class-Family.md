@@ -81,7 +81,7 @@ The class provides two tables for converting values of marriage status obtained 
 Family::$statusText[$family['idms']]   // value suitable for selection lists
 Family::$statusVerb[$family['idms']]   // value suitable for anecdotal text
 ```
-Also the [Person.php](https://www.jamescobban.net/Person.php?idir=10028&lang=fr) does not translate these codes into the requested language.
+Also the script [/FamilyTree/Person.php](https://www.jamescobban.net/FamilyTree/Person.php?idir=10028&lang=fr) does not currently translate these codes into the requested language.
 
 ### Table of Contents
 * [new Family($parms)](https://github.com/jcobban/Genealogy/wiki/new-Family)
