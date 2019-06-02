@@ -131,5 +131,7 @@ This class defines the following constants which indicate the purpose to which t
 * [$event->getCitType()](https://github.com/jcobban/Genealogy/wiki/Event::getCitType)
 * [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::getCitations)
 * [$event->addCitations($xml)](https://github.com/jcobban/Genealogy/wiki/Event::addCitations)
+* [$event->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toXml)
+* [$event->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toJson)
 
 Next: [new Event($newCitations)](https://github.com/jcobban/Genealogy/wiki/new-Event)
