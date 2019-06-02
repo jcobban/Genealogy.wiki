@@ -2,7 +2,7 @@
 
 Up: [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
 
-This method creates a [JavaScript Object Notation (JSON)](https://www.json.org/) representation of the object  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user. JSON is the most convenient form for the representation of an object in data sent from the server to the browser because it can be trivially converted into a JavaScript object.
+This method creates a [JavaScript Object Notation (JSON)](https://www.json.org/) representation of the object.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user. JSON is the most convenient form for the representation of an object in data sent from the server to the browser because it can be trivially converted into a JavaScript object.
 
 | parameter | description |
 | --------- | ----------- |
