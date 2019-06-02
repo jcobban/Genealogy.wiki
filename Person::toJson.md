@@ -78,5 +78,5 @@ This method is customized to interpret the following fields:
 
 This returns the document as a string.
 
-Next: [$person->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toJson)
+Next: [$person->save($xml)](https://github.com/jcobban/Genealogy/wiki/Person::delete)
 
