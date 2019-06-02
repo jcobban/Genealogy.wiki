@@ -6,7 +6,7 @@ This method creates a [JavaScript Object Notation (JSON)](https://www.json.org/)
 
 | parameter | description |
 | --------- | ----------- |
-| $print    | If this is omitted or `true` the JSON document is also sent to output.  For compatibility with classes which support an associative array of settings this can also be specified as `array('print' => true/false)`. |
+| $print    | If this is omitted or `true` the JSON document is also sent to standard output.  For compatibility with classes which support an associative array of settings this can also be specified as `array('print' => true/false)`. |
 | $options  | This contains a bit mask which is used by derived classes and is declared here only because of the requirement that the signature of overloaded functions in derived classes must match the signature of the base implementation. |
 
 This method is customized to interpret the following fields:
