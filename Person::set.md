@@ -80,4 +80,4 @@ It overloads the base implementation as follows:
 
 This method returns the former value of the field.
 
-Next: [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
+Next: [$person->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toXml)
