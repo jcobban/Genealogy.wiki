@@ -2,11 +2,13 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This method returns the current value of the field identified by the field name parameter.  This method returns null if the field name does not correspond to any field in the record, and generates a warning message.It has one parameter: 
+This method obtains the current value of the field identified by the field name parameter.  It has one parameter: 
 
 | parameter | description |
 | --------- | ----------- |
 | $field    | The field name is case insensitive and may be a synonym defined by the derived class to facilitate readability.  Late static binding is used so this method takes advantage of field name definitions in the derived class.  The field name may also be a temporary field defined by assigning a value to it in the [set method](https://github.com/jcobban/Genealogy/wiki/Record::set). This method creates a trace entry if the field name does not correspond to any field in the record and debugging is enabled. |
+
+This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
 
  This method is called to implement [$record[$field]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting).
   
