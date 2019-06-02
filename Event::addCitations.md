@@ -16,4 +16,5 @@ $newEvent->addCitations($oldCitations);
 $oldevent->delete(false);
 ```
 
-Next: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
+Next: [$event->toJson($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toJson)
+
