@@ -6,10 +6,10 @@ This method obtains statistics grouped at the Township level.  For clarity it sh
 
 It returns an array each row of which is an associative array containing the following values for each town, city, or township in the county:
 
-| field name   | contents |
-| ------------ | -------- |
-| b_regcounty  | county code |
-| b_regtownship | township name |
+| field name   | contents          |
+| ------------ | ----------------- |
+| county       | county code       |
+| township     | township name     |
 | count        | number of transcribed records for the township |
 | linkcount    | number of transcriptions linked to the family tree for the township |
 | Low          | Lowest registration number in the township |
