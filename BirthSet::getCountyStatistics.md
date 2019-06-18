@@ -14,8 +14,7 @@ It returns an array each row of which is an associative array containing the fol
 | linkcount    | number of transcriptions linked to the family tree for the township |
 | Low          | Lowest registration number in the township |
 | high         | highest registration number in the township |
-| currhigh     | highest registration number in the township, excluding delayed registrations which
-are numbered above 500,000 |
+| currhigh     | highest registration number in the township, excluding delayed registrations which are numbered above 500,000 |
 
 Examples:
 ```php
