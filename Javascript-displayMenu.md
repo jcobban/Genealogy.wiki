@@ -18,6 +18,8 @@ Note that the menu is divided into four sections by dividers:
 1. The hierarchy of pages above the current page
 2. The button to either sign on to the site, or to display the account information for the current user.
 3. A list of other languages that the current page is available in.
-4. The assistance section including a reference to the help page describing the use of the current page, the help page for the site, and a link to ask for assistance.  The option to display the explanation for the current page initially has the keyboard focus, but the focus can be moved around inside the menu using Tab and Shift-Tab.
+4. The assistance section including a reference to the help page describing the use of the current page, the help page for the site, and a link to ask for assistance.  The option to display the explanation for the current page initially has the keyboard focus.
+
+The focus can be moved around inside the menu using the Up and Down arrow keys, or Tab and Shift-Tab.
 
 Next: [function addEventHandler(element, type, handler)](https://github.com/jcobban/Genealogy/wiki/Javascript-addEventHandler)
