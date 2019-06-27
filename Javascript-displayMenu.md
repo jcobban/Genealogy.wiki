@@ -12,6 +12,6 @@ Before:
 
 After:
 
-![Menu Button After Clicking](https://www.jamescobban.net/Images/MenuButtonAfter.png)
+![Menu Button After Clicking](https://www.jamescobban.net/Images/MenuButtonAfter.png?)
 
 Next: [function addEventHandler(element, type, handler)](https://github.com/jcobban/Genealogy/wiki/Javascript-addEventHandler)
