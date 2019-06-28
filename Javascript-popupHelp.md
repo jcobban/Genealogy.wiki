@@ -7,6 +7,7 @@ Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jsc
 This method is called if the mouse is clicked on an element.  It shows the associated help division.  This is used because mobile devices do not support the mouseover and mouseout events. 
 
 Input:
+
 | ------ | -------- |
 | name   | contents |
 | this   | an HTML element |
