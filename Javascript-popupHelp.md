@@ -12,8 +12,7 @@ Input:
 | name   | contents |
 | ------ | -------- |
 | this   | an HTML element |
-| ------ | -------- |
 | event  | a mouse click event |
-| ------ | -------- |
+
 
 Next: [function actMouseOverHelp(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-actMouseOverHelp)
