@@ -8,7 +8,6 @@ This method is called if the mouse is clicked on an element.  It shows the assoc
 
 Input:
 
-| ------ | -------- |
 | name   | contents |
 | ------ | -------- |
 | this   | an HTML element |
