@@ -4,7 +4,7 @@ Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-The function 
+The function displayDialog lays out and makes a modal dialog visible.  It takes the following parameters.
 
 | parameter   | contents  |
 | ----------- | --------- |
