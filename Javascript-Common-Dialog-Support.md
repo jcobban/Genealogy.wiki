@@ -1,5 +1,7 @@
 Up: [JavaScript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
 
+Common dialog support consists of all of the Javascript functions which support displaying popup dialogs including warning messages, help dialogs for individual page elements, and modal dialogs.
+
 ### Table of Contents
 
 * [function getHelpPopupOption()](https://github.com/jcobban/Genealogy/wiki/Javascript-getHelpPopupOption)
