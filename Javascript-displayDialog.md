@@ -57,7 +57,8 @@ The template for the appearance of the dialog is an HTML `<form>` element contai
 	    </p>
 	  </form>
 ```
-The template for the dialog is defined in the application specific and language specific template from the common templates directory.  Since the instantiation of a template by class Template
+The template for the dialog is defined in the application specific and language specific template from the common templates directory.  Since the instantiation of a template by [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) also causes placeholders to be replaced by parameter values, it is necessary either to escape the dollar signs in a run-time dialog template, or to load the run-time dialog template directly from the templates directory rather than as an instance of class Template.
+
 If the third parameter is:
 ```
     var parms	= {"idsx"	: idsx,
