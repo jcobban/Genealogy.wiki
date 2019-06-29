@@ -17,12 +17,12 @@ The function displayDialog lays out and makes a modal dialog visible.  It takes 
 For example:
 
 ```
-    // ask user to confirm delete
-    displayDialog('CitDelTemplate',
-	          parms,
-	          this,		    // position relative to this Element
-		  confirmDelete,    // 1st button confirms Delete
-		  false);	    // show immediately
+// ask user to confirm delete
+displayDialog('CitDelTemplate',
+              parms,
+	      this,		// position relative to this Element
+              confirmDelete,    // 1st button confirms Delete
+	      false);	        // show immediately
 ```
 
 The template for the appearance of the dialog is an HTML `<form>` element containing elements describing the dialog with placeholders for values supplied by the third parameter.
