@@ -27,23 +27,23 @@ displayDialog('CitDelTemplate',
 
 The template for the appearance of the dialog is an HTML `<form>` element containing elements describing the dialog with placeholders for values supplied by the third parameter.
 ```
-	  <!-- template for confirming the deletion of a citation-->
-	  <form name="CitDelTemplate" id="CitDelTemplate">
-	    <p class="message">$msg</p>
-	    <p>
-	      <button type="button" id="confirmDelete$idsx">
-			OK
-	      </button>
-	      <input type="hidden" id="rownum$idsx" name="rownum$idsx"
-					value="$rownum">
-	      <input type="hidden" id="formname$idsx" name="formname$idsx"
-					value="$formname">
-	      &nbsp;
-	      <button type="button" id="cancelDelete$idsx">
-			Cancel
-	      </button>
-	    </p>
-	  </form>
+  <!-- template for confirming the deletion of a citation-->
+  <form name="CitDelTemplate" id="CitDelTemplate">
+    <p class="message">$msg</p>
+    <p>
+      <button type="button" id="confirmDelete$idsx">
+		OK
+      </button>
+      <input type="hidden" id="rownum$idsx" name="rownum$idsx"
+				value="$rownum">
+      <input type="hidden" id="formname$idsx" name="formname$idsx"
+				value="$formname">
+      &nbsp;
+      <button type="button" id="cancelDelete$idsx">
+		Cancel
+      </button>
+    </p>
+  </form>
 ```
 The template for the dialog is defined in the application-specific and language-specific template from the common templates directory.  Since the instantiation of a template by [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) also causes placeholders to be replaced by parameter values, it is necessary either to escape the dollar signs in a run-time dialog template, or to load the run-time dialog template directly from the templates directory rather than as an instance of class Template.
 
