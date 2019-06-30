@@ -1,4 +1,4 @@
-# function addHelpAbbrs(helpiv, abbrTable)
+# function addHelpAbbrs(helpDiv, abbrTable)
 
 Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 
