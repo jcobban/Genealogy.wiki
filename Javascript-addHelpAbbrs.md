@@ -6,7 +6,8 @@ Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jsc
 
 This function is called for input elements which supports the expansion of abbreviations according to a table.  It adds a representation of the contents of the abbreviation table to the help text.
 
-Parameters:														
+Parameters:
+												
 | name       | contents         |
 | ---------- | ---------------- |
 | helpDiv    | the 'help' DIV element	|
