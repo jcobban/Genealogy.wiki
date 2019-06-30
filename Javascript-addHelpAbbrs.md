@@ -13,4 +13,6 @@ Parameters:
 | helpDiv    | the 'help' `<div>` element	|
 | abbrTable  | an associative array of abbreviations and their expansions |
 
+This is called by the common [function displayHelp](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp) for all elements which have an attribute `abbrTbl`.  
+
 Next: [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
