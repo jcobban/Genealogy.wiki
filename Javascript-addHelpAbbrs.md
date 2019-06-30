@@ -10,7 +10,7 @@ Parameters:
 												
 | name       | contents         |
 | ---------- | ---------------- |
-| helpDiv    | the 'help' DIV element	|
+| helpDiv    | the 'help' `<div>` element	|
 | abbrTable  | an associative array of abbreviations and their expansions |
 
 Next: [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
