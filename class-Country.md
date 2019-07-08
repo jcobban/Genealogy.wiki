@@ -18,7 +18,7 @@ These records are maintained by [Country Table Update](https://www.jamescobban.n
 
 ### Table of Contents
 * [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
-* [$Country->getName($countrycode)](https://github.com/jcobban/Genealogy/wiki/Country::getName)
+* [$Country->getName($language)](https://github.com/jcobban/Genealogy/wiki/Country::getName)
 
 
 Next: [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
