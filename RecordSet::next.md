@@ -13,6 +13,6 @@ This is part of the internal implementation of support for iteration using the f
 ```
 If the iterator is at the last entry of the set, this method returns false, otherwise it returns an instance of [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record).
 
-It is the equivalent of calling [reset($array)](https://www.php.net/manual/en/function.reset.php).
+It is the equivalent of calling [next($array)](https://www.php.net/manual/en/function.next.php).
 
 Next: [$recordSet->table](https://github.com/jcobban/Genealogy/wiki/RecordSet::table)
