@@ -10,4 +10,4 @@ If the RecordSet is empty, or too large to load into memory, this method returns
 
 It is the equivalent of calling [reset($array)](https://www.php.net/manual/en/function.reset.php).
 
-Next: [$recordSet->table](https://github.com/jcobban/Genealogy/wiki/RecordSet::table)
+Next: [$recordSet->next()](https://github.com/jcobban/Genealogy/wiki/RecordSet::next)
