@@ -1,8 +1,8 @@
-# $country->getName($lang)
+# $country->getName($language)
 
 Up: [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
 
-The getName method takes one parameter: 
+The `getName` method takes one optional parameter: 
 
 | parameter | description |
 | --------- | ----------- |
