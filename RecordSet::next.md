@@ -2,7 +2,7 @@
 
 Up: [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
 
-This is part of the internal implementation of support for iteration using the foreach statement through implementation of the [interface Iterator](https://www.php.net/manual/en/class.iterator.php).  It is called by foreach to reposition to the next member of the set.  Normally foreach is the clearest and most compact way to look at the members of the set.  However occasionally all that an application needs to sequence through the members of the set using some other iteration structure.  
+This is part of the internal implementation of support for iteration using the foreach statement through implementation of the [interface Iterator](https://www.php.net/manual/en/class.iterator.php).  It is called by foreach to reposition to the next member of the set.  Normally foreach is the clearest and most compact way to look at the members of the set.  However occasionally an application needs to sequence through the members of the set using some other iteration structure.  
 ```php
     $record     = $recordSet->rewind();
     for($i = 0; $record;}
