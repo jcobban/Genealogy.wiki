@@ -26,20 +26,26 @@ The fieldnames which may be specified in this associative array are as follows:
 | groupby   | set the GROUP BY clause  |
 | order     | set the ORDER BY clause  |
 
-The following examples show to ways to obtain a UserSet:
+The following examples show ways to obtain a UserSet:
 ```php
 // get all users
 $set	 = new UserSet();                 
 // get all users except the current user
-$set     = new UserSet(array('username' => '!' . $userid);
+$set     = new UserSet(array('username' => '!' . $userid));
 // get all users whose name contains 'sam'
-$set     = new UserSet(array('username' => 'sam');
+$set     = new UserSet(array('username' => 'sam'));
 // get all users whose name contains 'sam' but excluding the current user
-$set     = new UserSet(array('username' => array('!' . $userid, 'sam'));
+$set     = new UserSet(array('username' => array('!' . $userid, 'sam')));
 // get all users who are awaiting confirmation
-$set     = new UserSet(array('auth' => 'pending');
+$set     = new UserSet(array('auth' => 'pending'));
+// get all users who can edit the database
+$set     = new UserSet(array('auth' => 'edit'));
+// get all Users who accept e-mails
+$set     = new UserSet(array('options' => 1));
 // get all administrators
-$set     = new UserSet(array('auth' => 'all');
+$set     = new UserSet(array('auth' => 'all'));
+// get all users who can update a specific record
+$set     = new UserSet(array('table' => 'Persons', 'recordid' => 12345));
 ```
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
