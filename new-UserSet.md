@@ -30,4 +30,4 @@ $set     = new UserSet(array('auth' => 'all');
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
