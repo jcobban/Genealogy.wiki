@@ -9,8 +9,22 @@ The constructor for an instance of UserSet takes one parameter:
 | --------- | ----------- |
 | $parms    | identifies the database records to be associated with this instance.  This is an associative array. |
 
-$parms may be:
-* An associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. The parameter can also be an array of instances of the class Census to be converted into a RecordSet. If this parameter is omitted, or null, the object contains every record in the table in the default order for the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters.
+$parms is an associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. The parameter can also be an array of instances of the class User to be converted into a RecordSet. If this parameter is omitted, or null, the object contains every record in the table in the default order for the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters.
+
+The fieldnames which may be specified in this associative array are as follows:
+
+| fieldname | description |
+| --------- | ----------- |
+| username  | Specifies a pattern which is matched against the table of Users.  This may either be a string or an array of strings.  If an array of strings is specified then only Users who match all of the patterns are included.  If a pattern starts with an exclamation mark (!) then the unique userid matching the remainder of the value is excluded from the result. If the pattern starts with a caret (^) and ends with a dollar sign ($) then the pattern matches the unique username between those marks.  Otherwise the pattern matches any user whose username contains the pattern.  |
+| auth      | specifies a capability.  Only those Users who have that capability are included.  Specifically the 'pending' capability matches only those Users who have not confirmed their e-mail addresses.  Note that administrators have all capabilities except 'pending'. For example `'auth' => 'edit'` will return all Users who either have the specific authority 'edit' or are administrators. |
+| email     | specifies a string which is matched against the e-mail addresses of Users. All Users whose e-mail address contains that string are included in the set.  |
+| options   | specifies a number, currently limited to decimal notation, which is used as a bit-wise mask to select Users to include.  See the description of `options` in [class User](https://github.com/jcobban/Genealogy/wiki/class-User).  |
+| table     | specifies the name of an SQL table.  This may either be an external table name, such as "Persons", or an internal table name, such as "tblIR". |
+| recordid  | specifies a number in decimal notation, which identifies a specific record in the table identified by the parameter `table`.  Only Users who are authorized to update and access the private information in the specified record are included in the result set. |
+| offset    | set the OFFSET clause    |
+| limit     | set the LIMIT clause     |
+| groupby   | set the GROUP BY clause  |
+| order     | set the ORDER BY clause  |
 
 The following examples show to ways to obtain a UserSet:
 ```php
