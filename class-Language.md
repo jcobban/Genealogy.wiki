@@ -24,5 +24,6 @@ This record presents the following fields:
 * [new Language($parms)](https://github.com/jcobban/Genealogy/wiki/new-Language)
 * [$language->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Language::get)
 * [$language->getName()](https://github.com/jcobban/Genealogy/wiki/Language::getName)
+* [$language->getSorry()](https://github.com/jcobban/Genealogy/wiki/Language::getSorry)
 
 Next: [new Language($parms)](https://github.com/jcobban/Genealogy/wiki/new-Language)
