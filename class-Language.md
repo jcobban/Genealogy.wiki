@@ -10,7 +10,7 @@ This record presents the following fields:
 
 | name              | description   | synonyms |
 | ----------------- | ------------- | -------- |
-| 'code639_1'       | ISO 639-1 code| 'code'  |
+| 'code639_1'       | ISO 639-1 two character language code| 'code'  |
 | 'name'            | name          |   |
 | 'nativename'      | nativename    |   |
 | 'article'         | article       | 'the'  |
