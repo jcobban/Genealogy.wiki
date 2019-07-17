@@ -48,6 +48,6 @@ $set     = new UserSet(array('auth' => 'all'));
 $set     = new UserSet(array('table' => 'Persons', 'recordid' => 12345));
 ```
 
-The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
+The constructor adds error messages to `$userset->msg` if it is unable to complete due to bad parameters.
 
 Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
