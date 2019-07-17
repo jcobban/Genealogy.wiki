@@ -13,7 +13,8 @@ It overloads the base implementation as follows:
 | field name  | description |
 | ----------- | ----------- |
 | 'name'      | if the constructor was invoked with a country-qualified language code then this returns the name of the language qualified by the name of the country, for example "English(Canada)". |
-| 'cc'        | if the constructor was invoked with a country-qualified language code then this returns the ISO country code identifier. |
+| 'sorry'     | the value is guaranteed to be enclose in an HTML paragraph `<p>` tag |
+ | 'cc'        | if the constructor was invoked with a country-qualified language code then this returns the ISO country code identifier. Otherwise it returns null.  |
 
 
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
