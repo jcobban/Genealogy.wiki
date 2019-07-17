@@ -15,4 +15,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class LegacyHeader](https://github.com/jcobban/Genealogy/wiki/class-LegacyHeader)
+Next: [$language->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Language::get)
