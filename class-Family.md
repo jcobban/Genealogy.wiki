@@ -97,7 +97,7 @@ Also the script [/FamilyTree/Person.php](https://www.jamescobban.net/FamilyTree/
 * [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)
 * [$family->getEvents()](https://github.com/jcobban/Genealogy/wiki/Family::getEvents)
 * [$family->addEvent()](https://github.com/jcobban/Genealogy/wiki/Family::addEvent)
-* [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::delete)
-* [$family->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)
+* [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)
+* [$family->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Family::delete)
 
 Next: [new Family($parms)](https://github.com/jcobban/Genealogy/wiki/new-Family)
