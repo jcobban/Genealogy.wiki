@@ -16,7 +16,7 @@ It overloads the base implementation as follows:
 | 'password'  | The supplied password is converted into a hash value and that value is stored in the field `'shapassword'`. |
 | 'usemail'  | If the supplied value is non-zero the flag `User::OPT_USEMAIL_ON` is set in the `options` field. Otherwise that flag is turned off.  |
 | 'auth'       | If the new value is `'pending'` and the old value was not `'pending'` then a confirmation identifier is set in field `'confirmid'`.  Otherwise the field `'confirmid'` is set to null. The new authorization is always set.  |  
-| 'email'      | The new value is used to update the field `'email'` only if it does not match the value of that field for any other User. |
+| 'email'      | The new value is used to update the field `'email'` only if it does not match the value of that field for any other User. If the new value is a duplicate an error message is added and the method returns `false` instead of the former value of the field.  |
 
 
 
