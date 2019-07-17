@@ -9,15 +9,17 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| User           | description   | synonyms |
-| -------------- | ------------- | -------- |
+| User              | description           | synonyms |
+| ----------------- | --------------------- | -------- |
 | 'username'        | username              | 'userid', 'name' |
 | 'password'        | password              | only used by constructor and set |
 | 'shapassword'     | SHA of password       |   |
 | 'email'           | email address         |   |
+| 'cellphone'       | mobile telephone number |   |
 | 'auth'            | authorizations        |   |
 | 'id'              | numeric internal id   |   |
 | 'options'         | options               |   |
+| 'confirmid'       | temporary code used during authentication |   |
 
 
 ## Constants
@@ -33,5 +35,6 @@ This class defines the following constants which control whether specific servic
 * [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
 * [$user->get($fieldUser)](https://github.com/jcobban/Genealogy/wiki/User::get)
 * [$user->set($fieldUser, $value)](https://github.com/jcobban/Genealogy/wiki/User::set)
+* [$user->save($xml)](https://github.com/jcobban/Genealogy/wiki/User::save)
 
 Next: [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
