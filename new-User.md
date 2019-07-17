@@ -17,6 +17,6 @@ $parms may be:
 
 
 
-The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
+The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.  In particular if the supplied email address matches any already existing record an error message is added identifying the other user name.  If there are any such messages `$user->save()` will fail.
 
 Next: [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
