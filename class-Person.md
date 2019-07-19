@@ -9,38 +9,38 @@ This record presents the following fields:
 
 | Person           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'id'               | id           |   |
-| 'idir'             | idir         |   |
+| 'id'               | internal auto-increment sequence |   |
+| 'idir'             | external unique numeric identifier |   |
 | 'fsid'             | fsid         |   |
 | 'gender'           | gender       |   |
-| 'living'           | living       |   |
-| 'idmrpref'         | preferred family     |   |
-| 'idmrparents'      | preferred parents  |   |
-| 'idar'             | idar         |   |
+| 'living'           | 1 if known to still be alive  |   |
+| 'idmrpref'         | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred marriage     |   |
+| 'idmrparents'      | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred parents  |   |
+| 'idar'             | numeric key of instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address) |   |
 | 'ancinterest'      | ancestor interest  |   |
 | 'decinterest'      | decendant interest  |   |
-| 'ancestralref'     | ancestral ref |   |
-| 'notes'            | notes        |   |
-| 'references'       | references   |   |
-| 'medical'          | medical      |   |
-| 'added'            | added        |   |
+| 'ancestralref'     | ancestral reference |   |
+| 'notes'            | text of general notes        |   |
+| 'references'       | text of references   |   |
+| 'medical'          | text of medical notes     |   |
+| 'added'            | added date        |   |
 | 'addedtime'        | added time    |   |
-| 'updated'          | updated      |   |
+| 'updated'          | updated date     |   |
 | 'updatedtime'      | updated time  |   |
-| 'nevermarried'     | never married |   |
+| 'nevermarried'     | 1 if never married |   |
 | 'intellishare'     | intellishare |   |
-| 'private'          | private      |   |
+| 'private'          | 1 if private      |   |
 | 'dna'              | dna          |   |
-| 'fssync'           | famlysearch sync       |   |
-| 'fsdups'           | familysearch dups       |   |
-| 'fsordinance'      | familysearch ordinance  |   |
-| 'fslinks'          | familysearch links      |   |
+| 'fssync'           | [FamilySearch](https://www.familysearch.org/) sync       |   |
+| 'fsdups'           | [FamilySearch](https://www.familysearch.org/) dups       |   |
+| 'fsordinance'      | [FamilySearch](https://www.familysearch.org/) ordinance  |   |
+| 'fslinks'          | [FamilySearch](https://www.familysearch.org/) links      |   |
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
 
-| constant                  | description          | value |
-| ------------------------- | -------------------- | ----- |
+| constant                      | description           | value |
+| ----------------------------- | --------------------- | ----- |
 | Person::MALE                  | male                  | 0 |
 | Person::FEMALE                | female                | 1 |
 | Person::UNKNOWN               | unknown               | 2 |
