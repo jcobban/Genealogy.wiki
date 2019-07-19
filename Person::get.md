@@ -1,4 +1,4 @@
-# $address->get($fieldname)
+# $person->get($fieldname)
 
 Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 
