@@ -6,6 +6,7 @@ This method changes the instance of [class Name](https://github.com/jcobban/Gene
 
 Example:
 ```php
+$name          = new Name($parms);
 $person->setPriName($name);
 ```
 
