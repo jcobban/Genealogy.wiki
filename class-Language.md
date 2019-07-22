@@ -17,7 +17,7 @@ This record presents the following fields:
 | 'possessive'      | possessive    | 'of'  |
 | 'conjunction'     | conjunction   |   |
 | 'dateprefix'      | dateprefix    |   |
-| 'sorry'           | sorry         |   |
+| 'sorry'           | A sentence which apologises for not being able to present the current page in the user's preferred language.  This happens if a template for that language or dialect has not been implemented.  Note that the actual name of the language in this sentence should be replaced by `$nativename`.  This is to permit replacing that token with a country-qualified native name when it is displayed to the user.  For example if this instance of Language was created using the code `'es-MX'` then `$nativename` is replaced by "Español(México)".         |   |
 
 
 ### Table of Contents
