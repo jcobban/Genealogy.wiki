@@ -10,7 +10,7 @@ The constructor for an instance of Domain takes one parameter:
 
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
-* `array('domain' => string, 'language' => string)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.  If 'domain' is omitted the default is 'CAON' for Ontario, Canada.  If 'language' is omitted the default is 'en' for English, so if both are omitted or if the constructor is called with no parameters this creates the English entry for Ontario, Canada.
+* `array('domain' => string, 'language' => string)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.  If 'domain' is omitted the default is 'CA-ON' for Ontario, Canada.  If 'language' is omitted the default is 'en' for English, so if both are omitted or if the constructor is called with no parameters this creates the English entry for Ontario, Canada.
 * The domain may be identified by separate country code and state/province identifiers, for example: `array('cc' => 'US', 'state' => 'AK', 'lang' => 'en')`.  The country code value may either be a two-character string or an instance of class Country.  Again the language parameter defaults to English.
 
 If there is no matching record in the database `$domain->isExisting()` returns false.
