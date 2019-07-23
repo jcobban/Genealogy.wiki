@@ -11,7 +11,7 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'domain' | domain identifier string | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
+| 'domain' | domain identifier string as specified by [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
 | 'language' | language code, either 'll' or 'll-CC' | 'lang' |
 | 'name' | name of the Domain in the specified language|  |
 | 'resourcesurl' | resources URL | |
