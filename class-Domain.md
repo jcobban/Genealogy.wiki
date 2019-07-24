@@ -11,14 +11,15 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'domain' | domain identifier string as specified by [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
-| 'language' | language code, either 'll' or 'll-CC' | 'lang' |
-| 'name' | name of the Domain in the specified language|  |
+| 'domain'       | domain identifier string as specified by [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) with the hyphen omitted.  | 'code', 'state', 'prov', 'province', 'countrycode', 'cc' |
+| 'language'     | language code, either 'll' or 'll-CC' | 'lang' |
+| 'name'         | name of the Domain in the specified language|  |
 | 'resourcesurl' | resources URL | |
+| 'partof'       | If this is not a first level domain under the country then this contains the ISO 3166-2 domain code of the higher level domain that it is part of.  For example 'GB-BKM' is part of 'GB-ENG' |
 
-Fields 'countrycode' and 'cc' reference the first two characters of 'domain'.
+Fields 'countrycode' and its synonym 'cc' reference the first two characters of 'domain'.
 
-Fields 'state', 'prov', and 'province' reference the portion of 'domain' starting after the two character country code.
+Fields 'state' and its synonyms 'prov' and 'province' reference the portion of 'domain' starting after the two character country code.
 
 ### Table of Contents
 * [new Domain($parms)](https://github.com/jcobban/Genealogy/wiki/new-Domain)
