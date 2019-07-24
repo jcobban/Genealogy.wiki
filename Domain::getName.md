@@ -8,5 +8,5 @@ This method returns the name of the Domain from the current record.  It has one 
 | --------- | ----------- |
 | $options  | If this is even, including zero, or omitted then the method returns the value of the name field.  If it is odd, including 1, then it returns "country name: name". |
 
-Next: [$domain->getCodeIso()](https://github.com/jcobban/Genealogy/wiki/Domain::getCodeIso)
+Next: [$domain->get($fldname)](https://github.com/jcobban/Genealogy/wiki/Domain::get)
 
