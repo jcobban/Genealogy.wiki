@@ -18,7 +18,7 @@ It overloads the base implementation as follows:
 | 'state'       | The value replaces the portion of the domain identifier after the country code and hyphen. |
 
 Examples:
-* `$domain->set('domain',`    'AUNSW');`
+* `$domain->set('domain',     'AUNSW');`
 * `$domain->set('domain',     'AU-NSW');`
 
 Next: [$domain->getCountry()](https://github.com/jcobban/Genealogy/wiki/Domain::getCountry)
