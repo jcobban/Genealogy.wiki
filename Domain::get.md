@@ -10,11 +10,12 @@ This gets the current value of the identified field.  It has one parameter:
 
 It overloads the base implementation as follows:
 
-| field name  | description |
-| ----------- | ----------- |
-| 'domain'    | returns the domain identifier in the form specified by ISO 3166-2 but with the hyphen omitted because only 2-character county codes are supported. See [$domain->getCodeIso()](https://github.com/jcobban/Genealogy/wiki/Domain::getCodeIso) for the interface to obtain the id with the hyphen present. |
-| 'countrycode' | returns the first country code portion of the domain code. |
-| 'state'     | returns the portion of the domain identifier after the country code. | 
+| field name    | description |
+| ------------- | ----------- |
+| 'domain'      | returns the domain identifier in the form specified by ISO 3166-2 but with the hyphen omitted because only 2-character county codes are supported. for example 'AUNSW' |
+| 'iso'         | returns the domain identifier in the form specified by ISO 3166-2 including the hyphen separating the country code from the code for the lower level administrative area. or example 'AU-NSW' |
+| 'countrycode' | returns the country code portion of the domain code. |
+| 'state'       | returns the portion of the domain identifier after the country code. | 
 
 
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
