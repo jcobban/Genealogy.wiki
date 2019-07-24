@@ -12,8 +12,8 @@ It overloads the base implementation as follows:
 
 | field name  | description |
 | ----------- | ----------- |
-| 'domain'    | returns the domain identifier in the form specified by ISO 3166-2.  That is as the country code separated from the state code by a hyphen. |
-| 'countrycode' | returns the first two characters of the domain code. |
+| 'domain'    | returns the domain identifier in the form specified by ISO 3166-2 but with the hyphen omitted because only 2-character county codes are supported. See [$domain->getIsoCode()](https://github.com/jcobban/Genealogy/wiki/Domain::getIsoCode) for the interface to obtain the id with the hyphen present. |
+| 'countrycode' | returns the first country code portion of the domain code. |
 | 'state'     | returns the portion of the domain identifier after the country code. | 
 
 
