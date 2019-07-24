@@ -11,11 +11,14 @@ This changes the value of the identified field and returns the former value.  It
 
 It overloads the base implementation as follows:
 
-| field name  | description |
-| ----------- | ----------- |
-| 'domain'  | The input value may be specified in the format specified by ISO 3166-2 or the hyphen between the country code and the state identifier may be omitted. |
-| 'countrycode'  | The value replaces the first 2 characters of the domain identifier. |
+| field name    | description |
+| ------------- | ----------- |
+| 'domain'      | The input value may be specified in the format specified by ISO 3166-2 or the hyphen between the country code and the state identifier may be omitted. |
+| 'countrycode' | The value replaces the first 2 characters of the domain identifier. |
 | 'state'       | The value replaces the portion of the domain identifier after the country code and hyphen. |
 
+Examples:
+* `$domain->set('domain',`    'AUNSW');`
+* `$domain->set('domain',     'AU-NSW');`
 
 Next: [$domain->getCountry()](https://github.com/jcobban/Genealogy/wiki/Domain::getCountry)
