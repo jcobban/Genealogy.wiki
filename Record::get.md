@@ -6,11 +6,11 @@ This method obtains the current value of the field identified by the field name 
 
 | parameter | description |
 | --------- | ----------- |
-| $field    | The field name is case insensitive and may be a synonym defined by the derived class to facilitate readability.  Late static binding is used so this method takes advantage of field name definitions in the derived class.  The field name may also be a temporary field defined by assigning a value to it in the [set method](https://github.com/jcobban/Genealogy/wiki/Record::set). This method creates a trace entry if the field name does not correspond to any field in the record and debugging is enabled. |
+| $field    | The field name is case insensitive and may be a synonym defined by the derived class to facilitate readability.  Late static binding is used so this method takes advantage of field name definitions in the derived class.  The field name may also be a defined field name with 'checked' appended.  The field name may also be a temporary field defined by assigning a value to it in the [set method](https://github.com/jcobban/Genealogy/wiki/Record::set). This method creates a trace entry if the field name does not correspond to any field in the record and debugging is enabled. |
 
-This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
+This method returns the current value of the field. If the field name is defined field name with 'checked' appended.  the method returns the string 'checked="checked"' if the field is not zero. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
 
- This method is called to implement [$record[$field]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting).
+This method is called to implement [$record[$field]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting).
   
 The warning message for an undefined reference is displayed to the client as, for example:
 ![Undefined field warning](https://www.jamescobban.net/Images/RecordGetUndefinedField.png)
