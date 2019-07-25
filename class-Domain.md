@@ -15,7 +15,7 @@ This record presents the following fields:
 | 'language'     | language code, either 'll' or 'll-CC' | 'lang' |
 | 'name'         | name of the Domain in the specified language|  |
 | 'resourcesurl' | resources URL | |
-| 'partof'       | If this is not a first level domain under the country then this contains the ISO 3166-2 domain code of the higher level domain that it is part of.  For example 'GB-BKM' is part of 'GB-ENG' |
+| 'partof'       | If this is a first level domain under the country then this is `null`.  Otherwise it contains the ISO 3166-2 domain code of the higher level domain that it is part of.  For example 'GB-BKM' is part of 'GB-ENG'. |
 
 Fields 'countrycode' and its synonym 'cc' reference the first two characters of 'domain'.
 
