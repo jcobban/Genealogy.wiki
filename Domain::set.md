@@ -16,6 +16,7 @@ It overloads the base implementation as follows:
 | 'domain'      | The input value may be specified in the format specified by ISO 3166-2 or the hyphen between the country code and the state identifier may be omitted. |
 | 'countrycode' | The value replaces the first 2 characters of the domain identifier. |
 | 'state'       | The value replaces the portion of the domain identifier after the country code and hyphen. |
+| 'partof'      | If the supplied value is `null` or is equal to the country code portion of `'domain'` then the field is set to `null`.  If the first two characters of the supplied value are not equal to the country code portion of `'domain'` the field is not changed.  If the supplied value does not have a hyphen between the country code and sub-domain identifier one is inserted. |
 
 Examples:
 * `$domain->set('domain',     'AUNSW');`
