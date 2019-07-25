@@ -16,6 +16,7 @@ It overloads the base implementation as follows:
 | 'iso'         | returns the domain identifier in the form specified by ISO 3166-2 including the hyphen separating the country code from the code for the lower level administrative area. or example 'AU-NSW' |
 | 'countrycode' | returns the country code portion of the domain code. |
 | 'state'       | returns the portion of the domain identifier after the country code. | 
+| 'partof'      | If this Domain is a highest level administrative domain under a country, for example a state in a federal state, then this returns the country code.  Otherwise it returns the ISO 3166-1 code for the next higher evel domain, including the hyphen between the country code and the sub-domain identifier. |
 
 
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
