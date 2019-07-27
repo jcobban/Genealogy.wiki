@@ -1,4 +1,3 @@
-# Organization of a Page
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
