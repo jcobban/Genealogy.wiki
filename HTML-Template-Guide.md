@@ -29,7 +29,7 @@ Each script uses one or more context specific templates which define the content
 * The presentation of the layout is contained within a `<div class="body">` which permits customizing the appearance through CSS.
 * The insertion point $TRACE is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global $warn.  The warning text is displayed in class “warning” which defaults to dark yellow text.
 * The insertion point $MSG is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
-* For each `<input name=”inputname”>` there should be a `<div class="balloon" id="Helpinputname">` which contains the popup which is displayed if the user holds the mouse over the input field. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
+* For each named form element there should be a `<div class="balloon" id="Helpinputname">` which contains the popup which is displayed if the user holds the mouse over the input field or touches the element on a touch-sensitive device. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
 ```html
     <button type="button" name="Delete" id="Delete">
         Delete
