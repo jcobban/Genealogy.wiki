@@ -77,6 +77,7 @@ In general the filename of an HTML template as supported by [class FtTemplate](h
 5. In addition there are a set of general translation tables for each supported language and dialect whose names are `'tranTabll.html'` where ll is the language code specified in the previous point.
 
 For example:
+
 | Template Name | Description |
 | ------------- | ----------- |
 | `LanguagesDisplayen.html` | template for displaying the defined Languages to a casual visitor using English |
