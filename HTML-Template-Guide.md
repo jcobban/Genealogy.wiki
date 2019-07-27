@@ -68,4 +68,24 @@ The templates for the [sample site](https://www.jamescobban.net/genealogy.php) a
 
 ![Viewing a Template](https://www.jamescobban.net/Images/ViewTemplate.png)
 
+In general the filename of an HTML template as supported by [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) has the following structure:
+
+1. Each PHP script uses multiple templates depending upon the context.  Each template controls the appearance of the page for each context including headings, labels, message texts, and the appearance of dates.  The first part of the name corresponds to the name of the script.  For example the first part of the templates used by the script `Location.php` is `'Location'`.
+2. Some PHP scripts use parameters to identify the specific data table that they act on. For example the script `CensusForm.php` is used to display a complete page from the population schedule of any of the censuses of Canada.  So the enumeration year qualifies the template name.  For example templates starting with `'CensusForm1881'` display inforamation from the 1881 Census of Canada.
+3. Many census forms present differently depending upon whether or not the current user has permission to update the database, or is restricted to merely viewing the contents.  For example the script `Location.php` uses templates starting with `'LocationUpdate'` if the current user has permission to update the instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) but uses templates starting with `'LocationDisplay'` for casual visitors.
+4. Any user, including casual visitors, can specify the preferred language of communication.  This is represented by an ISO 639-1 two-character language code, optionally qualified by an ISO 3166 country code.  Examples of such codes include 'en', 'fr', 'es-MX', 'fr-CA', and 'de-AT'. For example the page displayed by script 'Person.php' is customized by templates `'Personen.html'`, `'Personfr.html'`, `'Persones.html'`, and `'Personde.html'`.  The main menu displayed for each page lists all of the alternate languages supported for that page.
+5. In addition there are a set of general translation tables for each supported language and dialect whose names are `'tranTabll.html'` where ll is the language code specified in the previous point.
+
+For example:
+| Template Name | Description |
+| ------------- | ----------- |
+| `LanguagesDisplayen.html` | template for displaying the defined Languages to a casual visitor using English |
+| `LanguagesUpdatefr.html`  | template for displaying the defined Languages to a registered user using French |
+| `CensusForm1911Updateen.html` | template for displaying a page of the 1911 census of Canada to a registered user who has authority to update that page, using English |
+| `CensusForm1911Displayen.html` | template for displaying a page of the 1911 census of Canada to a casual visitor, using English |
+| `CensusForm1911Proofreaden.html` | template for displaying a page of the 1911 census of Canada to a registered user can review and suggest corrections to that page, using English |
+| `Personde.html`           | template for displaying the information about an individual in the family tree and his/her parents, spouses, and children in German |
+| `Personen-US.html`        | (hypothetical) template for displaying the information about an individual in the family tree and his/her parents, spouses, and children in American English |
+
+
 Next: [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
