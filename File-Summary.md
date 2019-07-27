@@ -1,4 +1,3 @@
-# File Summary
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
