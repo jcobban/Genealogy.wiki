@@ -42,7 +42,12 @@ requires that the following division be defined:
         sub-district from this district.
     </div>
 ```
-As discussed in more detail in the description of the [class Template]()
+As discussed in more detail in the description of the [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) there are two kinds of substitutions that are used to customize the presentation of a template:
+
+1) Simple text substitutions, usually identified using PERL/PHP style insertion markers `$NAME`.
+2) HTML-tag-based substitutions in which individual tags, identified by their `id` attribute are customized.
+
+To support the latter style the template engine parses the template to create a DOM.  However while this parser understands many of the formal idiosyncrasies of HTML, for example that tags with VOID content, such as the `<input>` tag, do not have ending tags, it is not tolerant of genuine violations of formal syntax which browsers traditionally give silent warnings for. In particular the tags `<html>`, `<head>`, `<body>`, `<p>`, `<dt>`, `<dd>`, `<li>`, `<option>`, `<thead>`, `<th>`, `<tbody>`, `<tr>`, `<td>`, `<tfoot>`, and `<colgroup>` are implicitly closed by browsers when a tag that is not permitted as part of the content of those tags is encountered.
 
 Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML `<table>` which is to be paged through by the identifier `id="dataTable"`.  Such scripts typically accept parameters LIMIT= and OFFSET= to identify the portion of the table to display.  The `<table>` is preceded by a block of HTML like:
 ```html
@@ -69,6 +74,8 @@ The common dynamic functionality manipulates this header and trailer code in sev
 The templates for the [sample site](https://www.jamescobban.net/genealogy.php) are kept in the folder [/templates](https://www.jamescobban.net/templates/).  This is where the [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) looks for them, although the base [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) doesn't care.  If you look at that directory the display of the contents is adjusted so that a script is used to open the template which on the left side displays how the template looks when using the main CSS file for the site but with the substitution points left in their raw form.  The special $MSG and $TRACE substitutions are displayed with the type highlighting specified by the CSS.  The right side of the display contains the raw HTML,XML, or JSON of the template.
 
 ![Viewing a Template](https://www.jamescobban.net/Images/ViewTemplate.png)
+
+It is useful to use this tool to look at any template that you add or modify as you can see issues immediately such as improperly nested tags.
 
 In general the filename of an HTML template as supported by [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) has the following structure:
 
