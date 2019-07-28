@@ -11,7 +11,7 @@ This function replaces the standard Javascript alert function but uses the commo
 | msg	    | string text to display in the popup |
 | element   | an element on the page to use for positioning |
 
-The appearance of the alert is provided by &lt;form id='Msg$template'&gt; which is defined in all of the base page and dialog templates.
+The appearance of the alert is provided by `<form id='Msg$template'>` which is defined in all of the base page and dialog templates.
 
 ```html
     <div class="balloon" id="msgDiv">
