@@ -83,6 +83,7 @@ In the documentation of derived classes methods are only documented if the class
 * [Record::getRealFieldName($fldname)](https://github.com/jcobban/Genealogy/wiki/Record::getRealFieldName)
 * [foreach($record as $fieldname => $value)](https://github.com/jcobban/Genealogy/wiki/Record::foreach)
 * [$record[$fieldName]](https://github.com/jcobban/Genealogy/wiki/Record::subscripting)
+* [$record->selected](https://github.com/jcobban/Genealogy/wiki/Record::selected)
 * [$record->row](https://github.com/jcobban/Genealogy/wiki/Record::row)
 * [$record->changed](https://github.com/jcobban/Genealogy/wiki/Record::changedrow)
 * [$record->former](https://github.com/jcobban/Genealogy/wiki/Record::former)
