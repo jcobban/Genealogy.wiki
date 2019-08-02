@@ -90,12 +90,12 @@ If the page requires dynamic functionality that runs in the browser then add one
     </script>
     <script src="/jscripts/util.js" type="text/javascript">
     </script>
-    <script src="/jscripts/default.js" type="text/javascript">
+    <script src="/jscripts/scriptname.js" type="text/javascript">
     </script>
 ```
 
 It is recommended to include these at the bottom of the file because scripts are acted on when they are encountered as the page is loaded from the server.   
-* Placing scripts at the bottom of the template file ensures these scripts have access to the DOM for all of the tags defined in the template file prior to the &lt;script&gt; tag.  Otherwise the scripts would have to define a method to be called once the entire DOM is loaded and only examine the DOM from that function.
+* Placing scripts at the bottom of the template file ensures these scripts have access to the DOM for all of the tags defined in the template file prior to the `<script>` tag.  Otherwise the scripts would have to define a method to be called once the entire DOM is loaded and only examine the DOM from that function.
 * Placing script includes at the bottom also speeds up the presentation of the page because the browser does not have to wait for the scripts to be loaded before starting to display the body of the page. 
 
 ## Alternate Syntax
