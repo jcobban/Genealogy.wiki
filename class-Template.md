@@ -59,6 +59,7 @@ This is customized by the script 'CensusResponse.php' as follows:
     else
     ...
 ```
+The value of the "expression" must be evaluated by the invoking script.  It is not evaluated by the template engine.
 
 The application script can insert at each insertion point:
 
