@@ -19,9 +19,49 @@ Insertion points for text are identified using a notation based upon [Perl](http
 ```
 the insertion `{$censusYear}` is marked off with braces so that it is not interpreted as a request to insert the value of 'censusYearDetails'.
 
-The template engine supports the syntax of variable insertion in a string literal constant enclosed in double quotes '”' as defined by PHP 7. Specifically if the character before or after the dollar sign is not a left brace “{“ then the name cannot start with a digit or a special character other than underscore, although it can start with any UNICODE character that is not part of ASCII.  For example "$15.25" is not interpreted as a request to insert the value of variable "15", and "${}" is not interpreted as a request to insert the value of variable "", but “$Ümłãůt” is interpreted as a request to insert the value assigned to 'Ümłãůt'.  To match PHP 7 the “name” can contain an unquoted subscript or a member name reference: for example “$array[1]”, “$array[name]”, or “$object->member”.  However a non-numeric subscript should not be enclosed in quotes: for example “$array['name']” is interpreted as  the insertion point '$array' followed by literal text “['name']” for consistency with PHP.  There is no validation of the contents of anything inside curly braces, for example "{$array*$index}" or “${end-$start}” are accepted by the template engine.  However all expressions, whether valid or not for PHP, are interpreted by the template engine as literal strings to search the set of substitution values.  “$array[1]” is replaced by the value assigned by `$template‑>set('array[1]', 'value')` not the second element of the array assigned by `$template‑>set('array', array('1stvalue','2ndvalue'))`.  If a dollar sign is not to be interpreted as the beginning of an insertion point but is followed by a character that would make it look like an insertion point, the dollar sign should be escaped: “\\$”.
+If the character before or after the dollar sign is not a left brace “{“ then the name cannot start with a digit or a special character other than underscore, although it can start with any UNICODE character that is not part of ASCII.  For example "$15.25" is not interpreted as a request to insert the value of variable "15", and "${}" is not interpreted as a request to insert the value of variable "", but “$Ümłãůt” is interpreted as a request to insert the value assigned to 'Ümłãůt'.  To match PHP 7 the “name” can contain an unquoted subscript or a member name reference: for example “$array[1]”, “$array[name]”, or “$object->member”.  However a non-numeric subscript should not be enclosed in quotes: for example “$array['name']” is interpreted as  the insertion point '$array' followed by literal text “['name']” for consistency with PHP.  There is no validation of the contents of anything inside curly braces, for example "{$array*$index}" or “${end-$start}” are accepted by the template engine.  However all expressions, whether valid or not for PHP, are interpreted by the template engine as literal strings to search the set of substitution values.  “$array[1]” is replaced by the value assigned by `$template‑>set('array[1]', 'value')` not the second element of the array assigned by `$template‑>set('array', array('1stvalue','2ndvalue'))`.  If a dollar sign is not to be interpreted as the beginning of an insertion point but is followed by a character that would make it look like an insertion point, the dollar sign should be escaped: “\\$”.
+
+A specific example of the use of what appears to be an expression within a substitution is in the templates `'CensusResponse...html'`.  These scripts contain popups which are displayed when the mouse is held over the left and right arrows used for paging through the response.  These are customized based upon the type of request and the position within the response, so the template contains:
+
+```HTML
+    <div class="popup" id="mouseprenpprev">
+      <p class="label">
+	<span id="familyminusonepre">
+		Go to Family {$family - 1}}&nbsp;
+	</span>
+	<span id="pageminusonepre">
+		Go to Page {$page - 1}}&nbsp;
+	</span>
+	<span id="rowminuscountpre">
+		Go to Row {$offset - limit + 1}}&nbsp;
+	</span>
+      </p>
+    </div>
+```
+This is customized by the script 'CensusResponse.php' as follows:
+
+```PHP
+    if ($family)
+    {
+	$template['familyminusonepre']->update(array('family - 1'=> ($family - 1)));
+	$template['familyplusonepre']->update(array('family + 1'=> ($family + 1)));
+	$template['familyminusonepost']->updatearray('family - 1'=> ($family - 1)));
+	$template['familyplusonepost']->update(array('family + 1'=> ($family + 1)));
+	$template['rowminuscountpre']->update(null);
+	$template['rowpluscountpre']->update(null);
+	$template['rowminuscountpost']->update(null);
+	$template['rowpluscountpost']->update(null);
+	$template['pageminusonepre']->update(null);
+	$template['pageplusonepre']->update(null);
+	$template['pageminusonepost']->update(null);
+	$template['pageplusonepost']->update(null);
+    }
+    else
+    ...
+```
 
 The application script can insert at each insertion point:
+
 1. A file, referred to as a sub-template.  This supports using a master template that provides a common appearance to pages on the site, plus separate templates from named files for major sub-divisions of the page to customize it for a particular application.  This is specified by calling `$template‑>includeSub($filename, $insertionpointname)`.  For example the sample template [/templates/pageen.html](https://www.jamescobban.net/ViewTemplate.php?template=pageen.html&lang=en) defines a page divided into HTML5 header, main, and footer sections, initializes the contents of the header and footer, and contains an insertion point $MAIN that permits using a sub-template to define the contents of the main section.
 2. A simple text substitution.  This is specified by calling:
 ```php
