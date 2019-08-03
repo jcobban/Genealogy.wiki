@@ -16,7 +16,7 @@ This class provides access to the following attributes of the tag:
 | attributes | associative array of attributes on the tag.  Loop through them using `foreach($tag‑>attributes as $name => $value)`, check for existence by either `isset($tag‑>attributes[$name])` or `array_key_exists($name, $tag‑>attributes)` and access value by `$tag‑>attributes[$name]`. |
 | outerHTML  | If used in an expression this is the entire text of the tag. If used on the right-hand side of an assignment it replaces the tag in the expansion of the template. See [$tag->outerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::outerHTML) for details. |
 | innerHTML  | If used in an expression this is the contents of the tag between the opening and closing tags.  If used on the left-hand side of an assignment it replaces the contents between the opening and closing tags. See [$tag->innerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::innerHTML) for details. |
-| childNodes | this is a collection which can be iterated through.  It is read-only.  |
+| childNodes | this is a collection of instances of `TemplateTag` representing the tags which are immediately under the tag which can be iterated through.  It invokes the function [$tag->childNodes()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::childNodes) to provide a JavaScript like user interface.  It is read-only.  |
 
 These are all public because they are accessed by the class Template.
 
