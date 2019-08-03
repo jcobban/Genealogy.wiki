@@ -9,16 +9,16 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| User              | description           | synonyms |
-| ----------------- | --------------------- | -------- |
-| 'username'        | username              | 'userid', 'name' |
-| 'password'        | password              | only used by constructor and set |
-| 'shapassword'     | SHA of password       |   |
-| 'email'           | email address         |   |
-| 'cellphone'       | mobile telephone number |   |
-| 'auth'            | authorizations        |   |
-| 'id'              | numeric internal id   |   |
-| 'options'         | options               |   |
+| User              | description             | notes    |
+| ----------------- | ----------------------- | -------- |
+| 'username'        | username                | synonyms 'userid', 'name' |
+| 'password'        | password                | only used by constructor and set |
+| 'shapassword'     | secret hash of password |          |
+| 'email'           | email address           |          |
+| 'cellphone'       | mobile telephone number |          |
+| 'auth'            | authorizations          |          |
+| 'id'              | numeric internal id     |          |
+| 'options'         | options                 |          |
 | 'confirmid'       | temporary code used during authentication |   |
 
 
