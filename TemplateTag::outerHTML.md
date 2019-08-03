@@ -10,8 +10,10 @@ Returns a string from the beginning of the opening tag to the end of the closing
 
 For example:
 ```PHP
-    $html           = $tag->outerHTML;
-    $tag->outerHTML = $string;
+    $html           = $tag->outerHTML();
+    $html           = $tag->outerHTML;          // equivalent
+    $tag->outerHTML($string);
+    $tag->outerHTML = $string;                  // equivalent
 ```
 
 Next: [$tag->innerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::innerHTML)
