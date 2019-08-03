@@ -2,7 +2,7 @@
 
 Up: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
 
-This method returns the immediate children of the tag as an array of instances of TemplateTag.  Note that this is a method, not a property as it is in JavaScript.
+This method returns the immediate children of the tag as an array of instances of TemplateTag.  This can be called as a method, or accessed as a property as it is in JavaScript.
 
 Tables of context specific information can be placed in a template and extracted for use by the server application, particularly for support of internationalization.  For example the names of months for a particular language could be stored as follows:
 ```html
@@ -24,15 +24,10 @@ Tables of context specific information can be placed in a template and extracted
 ```
 and loaded into an array to translate month numbers into names by:
 ```php
-$monthsTag		= $template->getElementById('Months');
-if ($monthsTag)
-{
-    $months		= array();
-    foreach($monthsTag->childNodes() as $span)
-        $months[]	= trim($span->innerHTML());
-}
+$months		= $template['Months'];
+$november       = $months[11];      // contains 'Novembre'
 ```
-Most internationalization solutions exploit a table that translates words and phrases from the language of the original implementation into the language of the user.  Such a table can be defined in the template file as follows:
+Internationalization solutions exploit a table that translates words and phrases from the language of the original implementation into the language of the user.  Such a table can be defined in the template file as follows:
 ```html
 <div id="tranTab">
     <span data-key=""></span>
@@ -48,19 +43,11 @@ Most internationalization solutions exploit a table that translates words and ph
     <span data-key="Young">Jeune</span>
 </div>
 ```
-Although the template engine does not care what attribute name you use, the HTML5 specification reserves attribute names that start with "data-" for application use, and ensures that they are accessible to the application.   Therefore the attribute data-key is used so that the template remains valid HTML5.  This translation table is loaded into the application as follows:
+Although the template engine does not care what attribute name you use, the HTML5 specification reserves attribute names that start with "data-" for application use, and ensures that they are accessible to the application.   Therefore the attribute `data-key` is used so that the template remains valid HTML5.  This translation table is loaded into the application as follows:
 ```php
-$tranTabTag		= $template->getElementById('tranTab');
-if ($tranTabTag)
-{
-    $tranTab		= array();
-    foreach($tranTabTag->childNodes() as $span)
-    {
-        $key		= $span->attributes['data-key'];
-        $tranTab[$key]	= trim($span->innerHTML());
-    }
-}
+$tranTab	        = $template['tranTab'];
+$and                    = $tranTab['and'];        // contains 'et'
 ```
-Note that a translation table of this sort can be passed to the toString method of an instance of the [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate), in order to provide the translation required for expressing dates in other languages.  Such a translation table can also be passed to the getName method of an instance of Person, which will in turn pass it to the toString method of LegacyDate so that the dates presented as part of the value returned from [$person->getName($tranTab)](https://github.com/jcobban/Genealogy/wiki/Person::getName), will be expressed in the target language.
+Note that a translation table of this sort can be passed to the toString method of an instance of the [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate), in order to provide the translation required for expressing dates in other languages.  Such a translation table can also be passed to the `getName` method of an instance of `Person`, which will in turn pass it to the `toString` method of `LegacyDate` so that the dates presented as part of the value returned from [$person->getName($tranTab)](https://github.com/jcobban/Genealogy/wiki/Person::getName), will be expressed in the target language.
 
 Next: [$template->parentNode()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::parentNode)
