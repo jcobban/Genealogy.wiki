@@ -12,4 +12,4 @@ This determines whether this User is authorized to perform the requested action.
 This method returns true if the User is authorized to perform the function
 
 
-Next: [$user->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/User::get)
+Next: [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
