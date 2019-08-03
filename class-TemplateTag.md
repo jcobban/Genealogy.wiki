@@ -19,6 +19,27 @@ This class provides access to the following attributes of the tag:
 
 These are all public because they are accessed by the class Template.
 
+For example if a portion of the template is:
+```HTML
+    <div id="tagid" parm="something">
+         <span>contents</span>
+    </div>
+```
+```PHP
+    $tag            = $template['tagid'];
+    print $tag.id;                        // displays 'tagid'  
+    foreach($tag‑>attributes as $name => $value)
+    {
+        print "$name=$value,";
+    }
+    $t              = $tag->template;     // returns $template 
+    $html           = $tag->outerHTML;    // from the opening <div to the closing </div>
+    $inner          = $tag->innerHTML;    // the <span> tag
+    $tag->innerHTML = "<b>something else</b>";  // replaces the <span> tag and its contents
+    $tag->outerHTML = $string;            // replaces the entire <div>
+```
+
+
 ## Table of Contents
 * [new TemplateTag($template, $start, $inTemplate)](https://github.com/jcobban/Genealogy/wiki/new-TemplateTag)
 * [$tag->printTag()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::printTag)
