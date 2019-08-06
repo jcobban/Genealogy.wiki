@@ -19,7 +19,7 @@ This record presents the following fields:
 | 'prefix'              | text which appears before name |   |
 | 'title'               | text which appears after name |   |
 | 'userref'             | user defined reference |   |
-| '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or positive number | 'type'  |
+| '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or integer -1, 0, or positive.  The fieldname must be enclosed in backticks to prevent conflict with the `ORDER BY` clause.  This is also one reason why a more intuitive synonym is defined. | 'type'  |
 | 'marriednamecreatedby'| married name created by | 'createdby'  |
 | 'birthsd'             | birthsd               |   |
 | 'preferredaka'        | preferred aka         |   |
