@@ -44,8 +44,7 @@ This record presents the following fields:
 
 
 ## Constants
-This class defines the following constants which indicate the type of fact or event that the Citation
-documents:
+This class defines the following constants which indicate the type of Source document:
 
 | constant                  | description           | value |
 | ------------------------- | --------------------- | ----- |
