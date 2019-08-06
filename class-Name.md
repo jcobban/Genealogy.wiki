@@ -24,7 +24,7 @@ This record presents the following fields:
 | 'birthsd'             | birthsd               |   |
 | 'preferredaka'        | preferred aka         |   |
 | 'akanote'             | notes                 | 'namenote', 'notes'  |
-| 'idmr'                | idmr                  | 'mariednamemaridid'  |
+| 'idmr'                | the unique numeric key of the associated instance of Family.  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'mariednamemaridid'  |
 | 'treename'            | treename              |   |
 
 ## Constants
