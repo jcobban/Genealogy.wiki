@@ -24,4 +24,4 @@ In the optional additional field name value pairs two field names have special s
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$citation->get()](https://github.com/jcobban/Genealogy/wiki/Citation::get)
+Next: [$citation->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Citation::get)
