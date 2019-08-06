@@ -19,7 +19,7 @@ This record presents the following fields:
 | 'prefix'              | text which appears before name |   |
 | 'title'               | text which appears after name |   |
 | 'userref'             | user defined reference |   |
-| '``order``'             | `Name::PRIMARY` or `Name::MARRIED` or positive number | 'type'  |
+| '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or positive number | 'type'  |
 | 'marriednamecreatedby'| married name created by | 'createdby'  |
 | 'birthsd'             | birthsd               |   |
 | 'preferredaka'        | preferred aka         |   |
