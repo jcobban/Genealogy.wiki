@@ -13,4 +13,4 @@ It overloads the base implementation as described by the [class Citation](https:
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
 
 
-Next: [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address::set)
+Next: [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
