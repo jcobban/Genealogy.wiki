@@ -64,37 +64,38 @@ This record presents the following fields:
 This class defines the following constants which indicate the type of fact or event that the Citation
 documents:
 
-| constant  | description | value |
-| --------- | ----------- | ----- |
-| Citation::STYPE_UNSPECIFIED		| unspecified      | 0 |
-| Citation::STYPE_NAME				| name             | 1 |
-| Citation::STYPE_BIRTH				| birth            | 2 |
-| Citation::STYPE_CHRISTEN			| christen         | 3 |
-| Citation::STYPE_DEATH				| death            | 4 |
-| Citation::STYPE_BURIED			| buried           | 5 |
-| Citation::STYPE_NOTESGENERAL		| general notes    | 6 |
-| Citation::STYPE_NOTESRESEARCH		| research notes   | 7 |
-| Citation::STYPE_NOTESMEDICAL		| medical notes    | 8 |
-| Citation::STYPE_DEATHCAUSE		| deathcause       | 9 |
-| Citation::STYPE_LDSB				| Baptism          | 15 |
-| Citation::STYPE_LDSE				| Endowment        | 16 |
-| Citation::STYPE_LDSC				| Confirmation     | 26 |
-| Citation::STYPE_LDSI				| Initiatory       | 27 |
-| Citation::STYPE_ALTNAME			| alternate name   | 10 |
-| Citation::STYPE_CHILDSTATUS	    | Child Status     | 11 |
-| Citation::STYPE_CPRELDAD	        | Relationship to Father | 12 |
-| Citation::STYPE_CPRELMOM	        | Relationship to Mother | 13 |
-| Citation::STYPE_LDSP		        | Sealed to Parents | 17 |
-| Citation::STYPE_LDSS		        | Sealed to Spouse | 18 |
-| Citation::STYPE_NEVERMARRIED	    | This individual never married  | 19 |
-| Citation::STYPE_MAR		        | Marriage	       | 20 |
-| Citation::STYPE_MARNOTE		    | Marriage Note    | 21 |
-| Citation::STYPE_MARNEVER	        | Never Married	   | 22 |
-| Citation::STYPE_MARNOKIDS	        | This couple had no children | 23 |
-| Citation::STYPE_MAREND			| Marriage ended   | 24 |		// 
-| Citation::STYPE_EVENT		        | Individual Event | 30 |
-| Citation::STYPE_MAREVENT	        | Marriage Event   | 31 |
-| Citation::STYPE_TODO		        | To-Do            | 40 |
+| Constant Name                         | Description | Value | Class |
+| ------------------------------------- | ----------- | ----- | ----- |
+| Citation::STYPE_UNSPECIFIED		| unspecified      | 0 | Person |
+| Citation::STYPE_NAME			| name             | 1 | Person |
+| Citation::STYPE_BIRTH			| birth            | 2 | Person |
+| Citation::STYPE_CHRISTEN		    | christen         | 3 | Person |
+| Citation::STYPE_DEATH			    | death            | 4 | Person |
+| Citation::STYPE_BURIED		    | buried           | 5 | Person |
+| Citation::STYPE_NOTESGENERAL		| general notes    | 6 | Person |
+| Citation::STYPE_NOTESRESEARCH		| research notes   | 7 | Person |
+| Citation::STYPE_NOTESMEDICAL		| medical notes    | 8 | Person |
+| Citation::STYPE_DEATHCAUSE		| deathcause       | 9 | Person |
+| Citation::STYPE_LDSB			    | Baptism          | 15 | Person |
+| Citation::STYPE_LDSE				| Endowment        | 16 | Person |
+| Citation::STYPE_LDSC				| Confirmation     | 26 | Person |
+| Citation::STYPE_LDSI				| Initiatory       | 27 | Person |
+| Citation::STYPE_ALTNAME			| alternate name   | 10 | Name |
+| Citation::STYPE_CHILDSTATUS	    | Child Status     | 11 | Child |
+| Citation::STYPE_CPRELDAD	        | Relationship to Father | 12 | Child |
+| Citation::STYPE_CPRELMOM	        | Relationship to Mother | 13 | Child |
+| Citation::STYPE_LDSP		        | Sealed to Parents | 17 | Child |
+| Citation::STYPE_LDSS		        | Sealed to Spouse | 18 | Family |
+| Citation::STYPE_NEVERMARRIED	    | This individual never married  | 19 | Family |
+| Citation::STYPE_MAR		        | Marriage	       | 20 | Family |
+| Citation::STYPE_MARNOTE		    | Marriage Note    | 21 | Family |
+| Citation::STYPE_MARNEVER	        | Never Married	   | 22 | Family |
+| Citation::STYPE_MARNOKIDS	        | This couple had no children | 23 | Family |
+| Citation::STYPE_MAREND			| Marriage ended   | 24 | Family |
+| Citation::STYPE_EVENT		        | Individual Event | 30 | Event |
+| Citation::STYPE_MAREVENT	        | Marriage Event   | 31 | Event |
+| Citation::STYPE_TODO		        | To-Do            | 40 | ToDo |
+
 
 
 ### Table of Contents
