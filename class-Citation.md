@@ -101,7 +101,13 @@ documents:
 ### Table of Contents
 * [new Citation($parms)](https://github.com/jcobban/Genealogy/wiki/new-Citation)
 * [$Citation->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Citation::get)
+* [$Citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
+* [$Citation->getPerson()](https://github.com/jcobban/Genealogy/wiki/Citation::getPerson)
+* [$Citation->getSource()](https://github.com/jcobban/Genealogy/wiki/Citation::getSource)
+* [$Citation->getDate()](https://github.com/jcobban/Genealogy/wiki/Citation::getDate)
 * [$Citation->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Citation::set)
+* [$Citation->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Citation::setTemplate)
+* [$Citation->toHTML()](https://github.com/jcobban/Genealogy/wiki/Citation::toHTML)
 
 
 Next: [new Citation($parms)](https://github.com/jcobban/Genealogy/wiki/new-Citation)
