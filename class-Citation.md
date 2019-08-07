@@ -1,7 +1,7 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Citation table (`Citations` or `tblSX`).  Each entry in this table contains a description of citation to a master [Source](https://github.com/jcobban/Genealogy/wiki/class-Source) document.
+This class is derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Citation table (`Citations` or `tblSX`).  Each entry in this table contains a description of citation to a master [Source](https://github.com/jcobban/Genealogy/wiki/class-Source) document.
 
 ## Fields
 This record presents the following fields:
@@ -66,7 +66,7 @@ documents:
 
 | Constant Name                         | Description | Value | Class |
 | ------------------------------------- | ----------- | ----- | ----- |
-| Citation::STYPE_UNSPECIFIED		| unspecified      | 0 | Person |
+| Citation::STYPE_UNSPECIFIED		| unspecified      | 0 | [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) |
 | Citation::STYPE_NAME			| name             | 1 | Person |
 | Citation::STYPE_BIRTH			| birth            | 2 | Person |
 | Citation::STYPE_CHRISTEN		    | christen         | 3 | Person |
@@ -80,21 +80,21 @@ documents:
 | Citation::STYPE_LDSE				| Endowment        | 16 | Person |
 | Citation::STYPE_LDSC				| Confirmation     | 26 | Person |
 | Citation::STYPE_LDSI				| Initiatory       | 27 | Person |
-| Citation::STYPE_ALTNAME			| alternate name   | 10 | Name |
-| Citation::STYPE_CHILDSTATUS	    | Child Status     | 11 | Child |
+| Citation::STYPE_ALTNAME			| alternate name   | 10 | [Name](https://github.com/jcobban/Genealogy/wiki/class-Name) |
+| Citation::STYPE_CHILDSTATUS	    | Child Status     | 11 | [Child](https://github.com/jcobban/Genealogy/wiki/class-Child) |
 | Citation::STYPE_CPRELDAD	        | Relationship to Father | 12 | Child |
 | Citation::STYPE_CPRELMOM	        | Relationship to Mother | 13 | Child |
 | Citation::STYPE_LDSP		        | Sealed to Parents | 17 | Child |
-| Citation::STYPE_LDSS		        | Sealed to Spouse | 18 | Family |
+| Citation::STYPE_LDSS		        | Sealed to Spouse | 18 | [Family](https://github.com/jcobban/Genealogy/wiki/class-Family) |
 | Citation::STYPE_NEVERMARRIED	    | This individual never married  | 19 | Family |
 | Citation::STYPE_MAR		        | Marriage	       | 20 | Family |
 | Citation::STYPE_MARNOTE		    | Marriage Note    | 21 | Family |
 | Citation::STYPE_MARNEVER	        | Never Married	   | 22 | Family |
 | Citation::STYPE_MARNOKIDS	        | This couple had no children | 23 | Family |
 | Citation::STYPE_MAREND			| Marriage ended   | 24 | Family |
-| Citation::STYPE_EVENT		        | Individual Event | 30 | Event |
+| Citation::STYPE_EVENT		        | Individual Event | 30 | [Event](https://github.com/jcobban/Genealogy/wiki/class-Event) |
 | Citation::STYPE_MAREVENT	        | Marriage Event   | 31 | Event |
-| Citation::STYPE_TODO		        | To-Do            | 40 | ToDo |
+| Citation::STYPE_TODO		        | To-Do            | 40 | [ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo) |
 
 
 
