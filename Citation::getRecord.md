@@ -1,0 +1,7 @@
+
+Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
+
+This gets the instance of [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record) that contains the description of the fact or event which is documented by this Citation.  The type of class returned is determined by the 'cittype' field as documented in the description of  [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
+
+
+Next: [$citation->getPerson()](https://github.com/jcobban/Genealogy/wiki/Citation::getPerson)
