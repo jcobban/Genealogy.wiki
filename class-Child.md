@@ -66,5 +66,6 @@ This class defines the following constants which are the valid values of the 'cp
 * [$child->getFamily()](https://github.com/jcobban/Genealogy/wiki/Child::getFamily)
 * [$child->getPerson()](https://github.com/jcobban/Genealogy/wiki/Child::getPerson)
 * [$child->getParSealEvent($create)](https://github.com/jcobban/Genealogy/wiki/Child::getParSealEvent)
+* [$child->clearEvent($eventId)](https://github.com/jcobban/Genealogy/wiki/Child::clearEvent)
 
 Next: [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
