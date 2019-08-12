@@ -9,9 +9,9 @@ The constructor for an instance of Child takes one parameter:
 | $parms    | identifies the database record to be associated with this instance.  This is an associative array. |
 
 $parms may be:
-* An associative array containing all of the fields in a record as obtained by a database SELECT.
-* `array('id' => integer)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  
-
+* An associative array containing all of the fields in a record as obtained by a database SELECT. All of the field names must be valid lower class field names.
+* `array('idcr' => integer)` specifies the unique numeric key of the existing record in the table that is to be used to initialize the new instance.  
+* `array('idmr' => $idmr, 'idir' => $idir)` identifies the record for a particular [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) as a child of a specific [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family). This can also be used to add a Person as a child of a Family.
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
