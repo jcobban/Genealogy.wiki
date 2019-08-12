@@ -6,24 +6,20 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name           | description   | synonyms |
-| -------------- | ------------- | -------- |
-| 'idcr'         | key of record | |
-| 'idmr'         | IDMR of parents | |
-| 'idir'         | IDIR of child | |
-| 'order'        | order in family | 'childorder' |
-| 'prefchild'    | preferred child | |
-| 'idcs'         | default status | |
-| 'idcpdad'      | relation to father | |
-| 'idcpmom'      | relation to mother | |
-| 'cpdadprivate' | rel to dad private? | |
-| 'cpmomprivate' | rel to mom private? | |
-| 'parsealsd'    | deprecated    | |
-| 'parseald'     | deprecated    | |
-| 'idtrparseal'  | deprecated    | |
-| 'ldsp'         | deprecated    | |
-| 'templetag'    | LDS           | |
-| 'parsealnote' | deprecated | |
+| name           | description       | synonyms |
+| -------------- | ----------------- | -------- |
+| 'idcr'         | key of record     | |
+| 'idmr'         | IDMR of parents   | |
+| 'idir'         | IDIR of child     | |
+| 'order'        | order in family   | 'childorder' |
+| 'prefchild'    | preferred child   | |
+| 'idcs'         | status, see Child::STATUS_... | |
+| 'idcpdad'      | relation to father, see Child::RELATE_... | |
+| 'idcpmom'      | relation to mother, see Child::RELATE_... | |
+| 'cpdadprivate' | relation to dad private? | |
+| 'cpmomprivate' | relation to mom private? | |
+
+The fields 'parsealsd', 'parseald', 'idtrparseal', 'ldsp', 'templetag', and 'parsealnote' have been moved to an instance of class Event obtained by [$child->getParSealEvent($create)](https://github.com/jcobban/Genealogy/wiki/Child::getParSealEvent).
 
 ## Constants
 This class defines the following constants which modify the returned value from `$child->getName()`:
@@ -69,6 +65,8 @@ This class defines the following constants which are the valid values of the 'cp
 * [$child->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Child::get)
 * [$child->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Child::set)
 * [$child->save($xml)](https://github.com/jcobban/Genealogy/wiki/Child::save)
-* [$child->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Child::delete)
+* [$child->getFamily()](https://github.com/jcobban/Genealogy/wiki/Child::getFamily)
+* [$child->getPerson()](https://github.com/jcobban/Genealogy/wiki/Child::getPerson)
+* [$child->getParSealEvent($create)](https://github.com/jcobban/Genealogy/wiki/Child::getParSealEvent)
 
 Next: [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
