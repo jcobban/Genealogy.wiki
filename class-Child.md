@@ -1,4 +1,4 @@
-# class Child
+
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Child Relationships table (tblCR or Children).  Each entry in this table contains information about the relationship between a child and the child's parents.
@@ -60,7 +60,7 @@ This class defines the following constants which are the valid values of the 'cp
 
 ### Table of Contents
 * [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
-* [$child->getName()](https://github.com/jcobban/Genealogy/wiki/Child::getName)
+* [$child->getName($options)](https://github.com/jcobban/Genealogy/wiki/Child::getName)
 * [$child->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Child::get)
 * [$child->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Child::set)
 * [$child->save($xml)](https://github.com/jcobban/Genealogy/wiki/Child::save)
