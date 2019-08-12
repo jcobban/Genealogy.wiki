@@ -27,7 +27,7 @@ This class defines the following constants which modify the returned value from 
 | ------------------------- | -------------------- | ----- |
 | Child::NAME_INCLUDE_DATES | include dates        | 1     |
 | Child::NAME_SURNAME_FIRST | surname first        | 2     |
-| Child::NAME_INCLUDE_MDATE | include married date | 4     |
+| Child::NAME_INCLUDE_LOCS  | include locations    | 4     |
 
 This class defines the following constants which are the valid values of the 'status' field:
 
