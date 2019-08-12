@@ -8,5 +8,5 @@ This method updates the record contents in the database server.  If previously d
 | --------- | ----------- |
 | $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<cmd>` tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<$xml>` tag.  For example if the text is to be displayed as part of a web page then you may set this parameter to ‘p'. Otherwise no output is generated. |
 
-Next: [$child->getPerson()](https://github.com/jcobban/Genealogy/wiki/Child::getPerson)
+Next: [$child->getFamily()](https://github.com/jcobban/Genealogy/wiki/Child::getFamily)
 
