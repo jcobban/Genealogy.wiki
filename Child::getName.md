@@ -19,4 +19,4 @@ The bit-mask options have symbolic names:
 | Child::NAME_SURNAME_FIRST | put surname first		    |
 | Child::NAME_INCLUDE_LOCS  | include locations if birth and death  |
 
-Next: [$census->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Census::get)
+Next: [$child->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Child::get)
