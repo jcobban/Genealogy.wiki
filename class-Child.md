@@ -19,7 +19,6 @@ This record presents the following fields:
 | 'cpdadprivate' | relation to dad private? | |
 | 'cpmomprivate' | relation to mom private? | |
 
-The fields 'parsealsd', 'parseald', 'idtrparseal', 'ldsp', 'templetag', and 'parsealnote' have been moved to an instance of class Event obtained by [$child->getParSealEvent($create)](https://github.com/jcobban/Genealogy/wiki/Child::getParSealEvent).
 
 ## Constants
 This class defines the following constants which modify the returned value from `$child->getName()`:
