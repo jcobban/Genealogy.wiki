@@ -16,10 +16,10 @@ It overloads the base implementation as follows:
 | 'idmr'         | IDMR of parents   |
 | 'idir'         | IDIR of child     |
 | 'order'        | order in family   |
-| 'prefchild'    | preferred child   |
-| 'idcs'         | only set if valid value |
-| 'idcpdad'      | only set if valid value |
-| 'idcpmom'      | only set if valid value |
+| 'prefchild'    | if value is equivalent to true this is set to 1, otherwise to 0   |
+| 'idcs'         | only set if valid value Child::STATUS_... |
+| 'idcpdad'      | only set if valid value Child::RELATE_... |
+| 'idcpmom'      | only set if valid value Child::RELATE_... |
 | 'cpdadprivate' | if value is equivalent to true this is set to 1, otherwise to 0 |
 | 'cpmomprivate' | if value is equivalent to true this is set to 1, otherwise to 0 |
 
