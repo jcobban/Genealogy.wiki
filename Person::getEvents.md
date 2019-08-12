@@ -1,0 +1,9 @@
+# $person->getEvents()
+
+Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+
+This method is used to obtain an array of all of the events associated with this instance of Person.  This method exists for symmetry with [$child->getEvents()](https://github.com/jcobban/Genealogy/wiki/Child::getEvents) and [$family->getEvents()](https://github.com/jcobban/Genealogy/wiki/Family::getEvents).
+
+This returns an empty array if there are no events associated with this Person.  Otherwise it returns an array containing instances of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) which are identified either by the numeric `'ider'` value identifying the corresponding record in table `tblER` (or `Events`) or else by a string constant representing an Event that is still represented by the obsolete use of multiple fields within the Person record itself.  
+
+Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
