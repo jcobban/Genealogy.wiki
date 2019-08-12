@@ -6,4 +6,4 @@ This method is used to obtain an array of all of the events associated with this
 
 This returns an empty array if there are no events associated with this Family.  Otherwise it returns an array containing instances of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) which are identified either by the numeric `'ider'` value identifying the corresponding record in table `tblER` (or `Events`) or else by a string constant representing an Event that is still represented by the obsolete use of multiple fields within the Family record itself.  
 
-Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
+Next: [$family->addEvent()](https://github.com/jcobban/Genealogy/wiki/Family::addEvent)
