@@ -24,4 +24,4 @@ It overloads the base implementation as follows:
 | 'cpmomprivate' | if value is equivalent to true this is set to 1, otherwise to 0 |
 
 
-Next: [$child->toString()](https://github.com/jcobban/Genealogy/wiki/Child::toString)
+Next: [$child->save($xml)](https://github.com/jcobban/Genealogy/wiki/Child::save)
