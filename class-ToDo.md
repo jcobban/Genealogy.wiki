@@ -34,24 +34,24 @@ This class defines the following constants which indicate the purpose to which t
 
 | constant                  | description           | value |
 | ------------------------- | --------------------- | ----- |
-| TC_NULL                   | null                  | 1 |
-| TC_BIRTH_CERTIFICATE      | birth_certificate     | 2 |
-| TC_CEMETERY               | cemetery              | 3 |
-| TC_CENSUS                 | census                | 4 |
-| TC_CHURCH_RECORD          | church_record         | 5 |
-| TC_COURT_RECORD           | court_record          | 6 |
-| TC_DEATH_CERTIFICATE      | death_certificate     | 7 |
-| TC_IMMIGRATION            | immigration           | 8 |
-| TC_LAND_DEED              | land_deed             | 9 |
-| TC_LAND_PATENT            | land_patent           | 10 |
-| TC_MARRIAGE_CERTIFICATE   | marriage_certificate  | 11 |
-| TC_MILITARY_RECORD        | military_record       | 12 |
+| TC_NULL                   | null                  |  1 |
+| TC_BIRTH_CERTIFICATE      | birth certificate     |  2 |
+| TC_CEMETERY               | cemetery              |  3 |
+| TC_CENSUS                 | census                |  4 |
+| TC_CHURCH_RECORD          | church record         |  5 |
+| TC_COURT_RECORD           | court record          |  6 |
+| TC_DEATH_CERTIFICATE      | death certificate     |  7 |
+| TC_IMMIGRATION            | immigration record    |  8 |
+| TC_LAND_DEED              | land deed             |  9 |
+| TC_LAND_PATENT            | land patent           | 10 |
+| TC_MARRIAGE_CERTIFICATE   | marriage certificate  | 11 |
+| TC_MILITARY_RECORD        | military record       | 12 |
 | TC_NATURALIZATION         | naturalization        | 13 |
 | TC_OBITUARY               | obituary              | 14 |
-| TC_PROBATE_ESTATE         | probate_estate        | 15 |
-| TC_SHIP_PASSENGER_LIST    | ship_passenger_list   | 16 |
-| TC_SS_DEATH_INDEX         | ss_death_index        | 17 |
-| TC_TAX_RECORDS            | tax_records           | 18 |
+| TC_PROBATE_ESTATE         | probate estate        | 15 |
+| TC_SHIP_PASSENGER_LIST    | ship passenger list   | 16 |
+| TC_SS_DEATH_INDEX         | US Social Security Death Index | 17 |
+| TC_TAX_RECORDS            | tax records           | 18 |
 | TC_TOMBSTONE              | tombstone             | 19 |
 | TC_WILL                   | will                  | 20 |
 
