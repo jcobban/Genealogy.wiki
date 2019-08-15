@@ -29,13 +29,12 @@ For example the shared translate template 'TranTabfr.html', which contains trans
     <!-- general I18N translate table -->
     <div id="tranTab" class="hidden">
       <span data-key=""></span>
-      <span data-key="a[fem]">a</span>
-      <span data-key="a[masc]">a</span>
+      <span data-key="a[fem]">une</span>
+      <span data-key="a[masc]">un</span>
       <span data-key="about">environ</span>
       <span data-key="AD">ap. J.-C.</span>
       <span data-key="adopted">adopté</span>
  ...
-      <span data-key='eventText27000'>[Pronoun] a reçu l'Initiatory LDS [onDate] [Location].[Citations] [Notes]</span>
     </div>
 ```
 Given that `$template` is an instance of `class FtTemplate` which includes internationalization support:
