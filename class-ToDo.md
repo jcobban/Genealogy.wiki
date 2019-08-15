@@ -7,25 +7,27 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| ToDo              | description   | synonyms |
-| ----------------- | ------------- | -------- |
-| 'idtd'            | unique numeric key    |    |
-| 'todotype'        | todo type             | 'type'   |
-| 'idir'            | idir                  |    |
-| 'idtc'            | todo catehory         | 'category'   |
-| 'idtl'            | key of record in tblTL|    |
-| 'todoname'        | todo name             | 'name'  |
-| 'openedsd'        | opened sd             |    |
-| 'openedd'         | opened d              |    |
-| 'remindersd'      | reminder sd           |    |
-| 'reminderd'       | reminder d            |    |
-| 'closeedd'        | closeed d             |    |
-| 'idar'            | idar                  |    |
-| 'status'          | status                |    |
-| 'priority'        | priority              |    |
-| 'desc'            | desc                  | 'notes'  |
-| 'results'         | results               |    |
-| 'filingref'       | filingref             |    |
+| field name        | description            | synonyms |
+| ----------------- | ---------------------- | -------- |
+| 'idtd'            | unique numeric key     |    |
+| 'todotype'        | to do type             | 'type'   |
+| 'idir'            | idir                   |    |
+| 'idtc'            | to do document category | 'category'   |
+| 'idtl'            | identifier of instance of [Location](https://github.com/jcobban/Genealogy/wiki/class-Location)|    |
+| 'todoname'        | to do name             | 'name'  |
+| 'openedsd'        | opened sorting date (yyyymmdd) |    |
+| 'openedd'         | opened internal date   |    |
+| 'remindersd'      | reminder sorting date  |    |
+| 'reminderd'       | reminder internal date |    |
+| 'closedd'         | closed internal date   |    |
+| 'idar'            | identifier of instance of [Address](https://github.com/jcobban/Genealogy/wiki/class-Address)  |    |
+| 'status'          | status                 |    |
+| 'priority'        | priority               |    |
+| 'desc'            | desc                   | 'notes'  |
+| 'results'         | results                |    |
+| 'filingref'       | filingref              |    |
+
+Note that this implementation does not use the `ToDoLocations` table (tblTL).
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
