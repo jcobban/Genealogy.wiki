@@ -13,11 +13,16 @@ It overloads the base implementation as follows:
 
 | field name   | description |
 | ------------ | ----------- |
-| 'idtc'       | The value is validated as a key of table tblTC |
-| 'openedd'    | The input value maybe an external string date or an instance of LegacyDate. |
-| 'reminderd'  | The input value maybe an external string date or an instance of LegacyDate. |
-| 'closedd'    | The input value maybe an external string date or an instance of LegacyDate. |
-| 'idar'       | The value must be a positive integer or an instance of class Address. |
+| 'idtc'       | The value is validated as a key of table tblTC.  The category constants should be used for legibility. |
+| 'openedd'    | The input value may be an external string date or an instance of [`LegacyDate`](https://github.com/jcobban/Genealogy/wiki/class-ToDo). |
+| 'reminderd'  | The input value may be an external string date or an instance of `LegacyDate`. |
+| 'closedd'    | The input value may be an external string date or an instance of `LegacyDate`. |
+| 'idtl'       | The value must be a positive integer or an instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location). |
+| 'idar'       | The value must be a positive integer or an instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address). |
+| 'status'     | The value is set to 1 if the value is considered true by PHP, otherwise it is set to 0. |
+| 'tag1'      | The value is set to 1 if the value is considered true by PHP, otherwise it is set to 0. |
+| 'qstag'     | The value is set to 1 if the value is considered true by PHP, otherwise it is set to 0. |
+| 'used'      | The value is set to 1 if the value is considered true by PHP, otherwise it is set to 0. |
 
 
 Next: [class Township](https://github.com/jcobban/Genealogy/wiki/class-Township)
