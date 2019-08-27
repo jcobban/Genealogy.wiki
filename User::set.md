@@ -20,4 +20,4 @@ It overloads the base implementation as follows:
 
 
 
-Next: [$user->save($xml)](https://github.com/jcobban/Genealogy/wiki/User::save)
+Next: [$user->setPassword($password)](https://github.com/jcobban/Genealogy/wiki/User::setPassword)
