@@ -11,5 +11,4 @@ This determines whether this User is authorized to perform the requested action.
 
 This method returns true if the User is authorized to perform the function. This always returns true for an administrator, that is a User who has $user‑>get('auth') == 'yes'. It returns true if the requested capability appears as a token in the value of field 'auth'.  It returns false for casual visitors.
 
-
-Next: [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
+Next: [$user->get($fieldName)](https://github.com/jcobban/Genealogy/wiki/User::get)
