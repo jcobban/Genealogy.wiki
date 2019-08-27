@@ -36,7 +36,7 @@ This class defines the following constants which control whether specific servic
 * [$user->get($fieldUser)](https://github.com/jcobban/Genealogy/wiki/User::get)
 * [$user->getId()](https://github.com/jcobban/Genealogy/wiki/User::getId)
 * [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
-* [$user->set($fieldUser, $value)](https://github.com/jcobban/Genealogy/wiki/User::set)
+* [$user->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/User::set)
 * [$user->save($xml)](https://github.com/jcobban/Genealogy/wiki/User::save)
 
 Next: [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
