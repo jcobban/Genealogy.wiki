@@ -13,9 +13,9 @@ This record presents the following fields:
 | 'todotype'        | to do type             | 'type'   |
 | 'idir'            | idir                   |    |
 | 'idtc'            | to do document category | 'category'   |
-| 'idtl'            | identifier of instance of [class `Locatio`n](https://github.com/jcobban/Genealogy/wiki/class-Location)|    |
+| 'idtl'            | identifier of instance of [`class Location`](https://github.com/jcobban/Genealogy/wiki/class-Location)|    |
 | 'todoname'        | to do name             | 'name'  |
-| 'username'        | name of the instance of [class `User`](https://github.com/jcobban/Genealogy/wiki/class-User) that created this work item |    |
+| 'username'        | name of the instance of [`class User`](https://github.com/jcobban/Genealogy/wiki/class-User) that created this work item |    |
 | 'openedsd'        | opened sorting date (yyyymmdd) |    |
 | 'openedd'         | opened internal date   |    |
 | 'remindersd'      | reminder sorting date  |    |
