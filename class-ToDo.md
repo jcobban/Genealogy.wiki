@@ -13,13 +13,14 @@ This record presents the following fields:
 | 'todotype'        | to do type             | 'type'   |
 | 'idir'            | idir                   |    |
 | 'idtc'            | to do document category | 'category'   |
-| 'idtl'            | identifier of instance of [Location](https://github.com/jcobban/Genealogy/wiki/class-Location)|    |
+| 'idtl'            | identifier of instance of [class `Locatio`n](https://github.com/jcobban/Genealogy/wiki/class-Location)|    |
 | 'todoname'        | to do name             | 'name'  |
+| 'username'        | name of the instance of [class `User`](https://github.com/jcobban/Genealogy/wiki/class-User) that created this work item |    |
 | 'openedsd'        | opened sorting date (yyyymmdd) |    |
 | 'openedd'         | opened internal date   |    |
 | 'remindersd'      | reminder sorting date  |    |
 | 'reminderd'       | reminder internal date |    |
-| 'closedd'         | closed internal date   |    |
+| 'closedd'         | closed text date       |    |
 | 'idar'            | identifier of instance of [Address](https://github.com/jcobban/Genealogy/wiki/class-Address)  |    |
 | 'status'          | status                 |    |
 | 'priority'        | priority               |    |
@@ -30,7 +31,7 @@ This record presents the following fields:
 Note that this implementation does not use the `ToDoLocations` table (tblTL).
 
 ## Constants
-This class defines the following constants which indicate the purpose to which the record is put:
+This class defines the following constants which indicate the type of source document which the work item focuses on:
 
 | constant                  | description           | value |
 | ------------------------- | --------------------- | ----- |
