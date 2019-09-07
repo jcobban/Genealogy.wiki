@@ -22,4 +22,4 @@ In all of these variations $idir may be either an IDIR value or an instance of P
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$name->getName()](https://github.com/jcobban/Genealogy/wiki/Name::getName)
+Next: [$name->getName($options, $options2)](https://github.com/jcobban/Genealogy/wiki/Name::getName)
