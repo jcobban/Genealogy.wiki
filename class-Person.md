@@ -7,8 +7,8 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| Person           | description   | synonyms |
-| -------------- | ------------- | -------- |
+| Person             | description   | synonyms |
+| ------------------ | ------------- | -------- |
 | 'id'               | internal auto-increment sequence |   |
 | 'idir'             | external unique numeric identifier |   |
 | 'fsid'             | fsid         |   |
@@ -66,6 +66,7 @@ This class defines the following constants which indicate the purpose to which t
 * [$person->getBuriedEvent($create)](https://github.com/jcobban/Genealogy/wiki/Person::getBuriedEvent)
 * [$person->getEvents()](https://github.com/jcobban/Genealogy/wiki/Person::getEvents)
 * [$person->addEvent($parms)](https://github.com/jcobban/Genealogy/wiki/Person::addEvent)
+* [$person->mergeFrom($indiv2)](https://github.com/jcobban/Genealogy/wiki/Person::mergeFrom)
 * [$person->getBPrivLim()](https://github.com/jcobban/Genealogy/wiki/Person::getBPrivLim)
 * [$person->getDPrivLim()](https://github.com/jcobban/Genealogy/wiki/Person::getDPrivLim)
 * [$person->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toXml)
