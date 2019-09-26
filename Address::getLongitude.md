@@ -6,4 +6,4 @@ This method returns the longitude of the physical location associated with the i
 
 The return value is a double-precision floating point number between -180.0 and +180.0.
 
-Next: [$address->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Address::getLongitude)
+Next: [$address->getZoom()](https://github.com/jcobban/Genealogy/wiki/Address::getZoom)
