@@ -18,6 +18,21 @@ This method returns a language-specific instance of [`class Template`](https://g
 * `$translate['idtdText']` is an instance of `class TableTag` that provides a translation from a ToDo type to the text  to display to the user  corresponding to the value of 'idtd' in an instance of [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo).
 * `$translate['idtcText']` is an instance of `class TableTag` that provides a translation from a ToDo document category to the text  to display to the user  corresponding to the value of 'idtc' in an instance of [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo).
 
+For example:
+```
+    $template       = new FtTemplate("mypagede.html");
+    $translate      = $template->getTranslate();
+    $t              = $translate['tranTab'];              // the main localization table
+    $months         = $translate['Months'];               // the month name abbreviations
+    print "<p>deleted -> " . $t['deleted'];
+    print "<p>Apr -> " . $months[4];
+```
 
+Displays
+
+```
+deleted -> gelöscht
+Oct -> Okt
+```
 
 Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
