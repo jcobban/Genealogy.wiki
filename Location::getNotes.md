@@ -6,4 +6,4 @@ This method returns the notes associated with the instance of `Location`. This m
 
 The return value is a string containing the contents of the `addrnotes` field as HTML text.
 
-Next: [$address->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Address::getLatitude)
+Next: [$location->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLatitude)
