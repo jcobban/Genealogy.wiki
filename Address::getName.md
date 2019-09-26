@@ -21,7 +21,7 @@ when used with the sample application database displays:
 
 ```
 Ancestry.com: Repository
-Ancestry.com: Dépôt
+Ancestry.com: Lager
 ```
 
 Next: [$address->getNotes()](https://github.com/jcobban/Genealogy/wiki/Address::getNotes)
