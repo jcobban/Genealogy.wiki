@@ -12,13 +12,12 @@ It overloads the base implementation as follows:
 
 | field name    | description |
 | ------------- | ----------- |
-| 'idar'        | returns zero if the the instance does not correspond to a record in the database. That is if `$address->isExisting()` is `false`. |
+| 'idar'        | the unique identifier of the instance.  This returns zero if the the instance does not correspond to a record in the database. That is if `$address->isExisting()` is `false`. |
 | 'latitude'    | returns the external floating point value in degrees. |
 | 'longitude'   | returns the external floating point value in degrees. | 
 | 'zoom'        | returns 12 |
 | 'preposition' | 'at' |
 
-This method returns the current value of the field. If the field normally contains a string but its value is null the method returns an empty string.  This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
-
+This method returns the current value of the field. If the field normally contains a string but its value is `null` the method returns an empty string.  This method returns `null` if the field name does not correspond to any field in the record, and generates a warning message if debugging is enabled.
 
 Next: [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address::set)
