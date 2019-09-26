@@ -8,41 +8,48 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| field name | description | synonyms |
-| ---------- | ----------- | -------- |
-| 'idar'     | idar        | 'id' |
-| 'kind'     | kind        | default Address::REPOSITORY |
-| 'style'    | style       |  |
-| 'addrname' | name        | 'name' |
-| 'addrsort' | sort        | 'sort' |
-| 'address1' | address line 1 |  |
-| 'address2' | address line 2 |  |
-| 'city'     | city        |  |
-| 'state'    | state       |  |
-| 'zipcode'  | postal code |  |
-| 'country'  | country     |  |
-| 'phone1'   | phone 1     |  |
-| 'phone2'   | phone 2     |  |
-| 'email'    | email       |  |
-| 'homepage' | homepage    |  |
-| 'addrnotes' | notes      |  |
-| 'latitude' | latitude    |  |
-| 'longitude' | longitude  |  |
-| 'private'  | private?    |  |
+| field name  | description | synonyms |
+| ----------- | ----------- | -------- |
+| 'idar'      | idar        | 'id'     |
+| 'kind'      | kind        | default Address::REPOSITORY |
+| 'style'     | style       |          |
+| 'addrname'  | name        | 'name'   |
+| 'addrsort'  | sort key    | 'sort'   |
+| 'address1'  | address line 1 |       |
+| 'address2'  | address line 2 |       |
+| 'city'      | city        |          |
+| 'state'     | state       |          |
+| 'zipcode'   | postal code |          |
+| 'country'   | country     |          |
+| 'phone1'    | phone 1     |          |
+| 'phone2'    | phone 2     |          |
+| 'email'     | email       |          |
+| 'homepage'  | homepage    |          |
+| 'addrnotes' | notes       | 'notes'  |
+| 'latitude'  | latitude    |          |
+| 'longitude' | longitude   |          |
+| 'private'   | private?    |          |
 
 
 ## Constants
 This class defines the following constants which are used in the `'kind'` field to indicate the purpose to which the record is put:
 
-| constant  | description |
-| --------- | ----------- |
+| constant          | description |
+| ---------         | ----------- |
 | Address::MAILING: | the record represents a surface mailing address of an individual or business. |
-| Address::EVENT: | the record represents the structured address of an event, rarely used as an alternative to the unstructured Location record. |
-| Address::REPOSITORY: | the record represents the address of an institution that holds original source documents. |
+| Address::EVENT:   | the record represents the structured address of an event, rarely used as an alternative to the unstructured [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) record. |
+| Address::REPOSITORY: | the record represents the address of an institution such as a library or archives that holds original source documents.   |
 | Address::MAXKIND: | this constant is the highest value of `'kind'` currently defined. |
 
 ### Table of Contents
 * [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
+* [$address->getIdar()](https://github.com/jcobban/Genealogy/wiki/Address::getIdar)
+* [$address->getName()](https://github.com/jcobban/Genealogy/wiki/Address::getName)
+* [$address->getNotes()](https://github.com/jcobban/Genealogy/wiki/Address::getNotes)
+* [$address->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Address::getLatitude)
+* [$address->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Address::getLongitude)
+* [$address->getZoom()](https://github.com/jcobban/Genealogy/wiki/Address::getZoom)
+* [$address->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Address::getPreposition)
 * [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
 * [$address->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Address::set)
 * [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
