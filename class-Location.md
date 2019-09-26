@@ -47,6 +47,12 @@ The following are examples of how the field 'sortedlocation' is constructed in o
 
 ### Table of Contents
 * [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
+* [$location->getName()](https://github.com/jcobban/Genealogy/wiki/Location::getName)
+* [$location->getNotes()](https://github.com/jcobban/Genealogy/wiki/Location::getNotes)
+* [$location->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLatitude)
+* [$location->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLongitude)
+* [$location->getZoom()](https://github.com/jcobban/Genealogy/wiki/Location::getZoom)
+* [$location->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Location::getPreposition)
 * [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
 * [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
 
