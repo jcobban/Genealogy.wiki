@@ -9,4 +9,4 @@ If a parameter is specified it is ignored.
 The return value is an empty string as the `Temple` class does not currently contain a field to hold notes.
 
 
-Next: [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
+Next: [$temple->getZoom()](https://github.com/jcobban/Genealogy/wiki/Temple::getZoom)
