@@ -21,6 +21,7 @@ The records in this table are managed by the [LDS Temples page](https://www.jame
 ### Table of Contents
 * [new Temple($parms)](https://github.com/jcobban/Genealogy/wiki/new-Temple)
 * [$temple->getName()](https://github.com/jcobban/Genealogy/wiki/Temple::getName)
+* [$temple->getNotes()](https://github.com/jcobban/Genealogy/wiki/Temple::getNotes)
 * [$temple->get($fieldTemple)](https://github.com/jcobban/Genealogy/wiki/Temple::get)
 * [$temple->set($fieldTemple, $value)](https://github.com/jcobban/Genealogy/wiki/Temple::set)
 
