@@ -25,7 +25,7 @@ For example:
     $t              = $translate['tranTab'];              // the main localization table
     $months         = $translate['Months'];               // the month name abbreviations
     print "<p>deleted -> " . $t['deleted'];
-    print "<p>Apr -> " . $months[4];
+    print "<p>Oct -> " . $months[10];
 ```
 
 Displays
