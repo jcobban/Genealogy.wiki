@@ -6,4 +6,4 @@ This method returns the preposition to be used when displaying the instance of `
 
 The return value is the string value of the `` `preposition` `` field of the `Location`.
 
-Next: [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
+Next: [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
