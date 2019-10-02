@@ -42,8 +42,8 @@ Given that `$template` is an instance of `class FtTemplate` which includes inter
     $translate          = $template->getTranslate();
     $lmonths            = $translate['LMonths']; // get a translation table
     $april              = $lmonths[4];           // is 'Avril'
-    $tranTab            = $translate['tranTab']; // get a translation table
-    $after              = $tranTab['after'];     // is 'apres'
+    $t                  = $translate['tranTab']; // get a translation table
+    $after              = $t['after'];           // is 'apres'
     $tranTab['never']   = 'jamais';              // you may update the table locally
 ```
 
