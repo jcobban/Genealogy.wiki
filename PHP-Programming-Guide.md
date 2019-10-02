@@ -5,9 +5,9 @@ This section of the documentation describes how to write a PHP script to display
 
 The classes that implement the behavior of the Genealogy application are in namespace Genealogy. So each script in the application identifies that it is in the Genealogy application by specifying `namespace Genealogy;`. While PHP handles references to functions that are globally defined, in particular the built-in functions of PHP, references to classes defined in any other namespace must be qualified.  For example if the script uses or handles Exceptions then there must be a `use \Exception;` statement at the beginning of the script.  The classes that are not specific to the Genealogy application are in other namespaces.  In particular the Template engine is in `namespace Templating`.  Most scripts only access the Template engine through the application specific `class \Genealogy\FtTemplate` but those scripts that access `class \Templating\Template` directly must add `use \Templating\Template;`.
 
-In order that all of the pages on the Genealogy site have a similar appearance the logical structure of the common header portion is implemented by a common template.  One of the objectives of using a template is to support communicating with users in their language of choice.  The preferred language of communication is identified to the application by the parameter `lang`, whether passed in the URL for requests which do not alter the state of the database, or as the value of a field passed by `method=POST` for requests which do alter the database.  The value of this attribute is a [IETF BCP 47](https://tools.ietf.org/html/bcp47) identifier string which contains an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) 2-character language code optionally separated from a qualifier by a hyphen. Therefore the script must have obtained the value of this parameter before invoking the template engine.  Since most scripts have other parameters all of the parameter values are typically collected by code which looks like:
+In order that all of the pages on the Genealogy site have a similar appearance the logical structure of the common header portion is implemented by a common template.  One of the objectives of using a template is to support communicating with users in their language of choice.  The preferred language of communication is identified to the application by the parameter `lang`, whether passed in the URL for requests which do not alter the state of the database, or as the value of a field passed by `method=POST` for requests which do alter the database.  The value of this attribute is a [IETF BCP 47](https://tools.ietf.org/html/bcp47) identifier string which contains an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) 2-character language code optionally separated from a qualifier by a hyphen. A country code specification may be included, for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX” or "lang=de-AT". Therefore the script must have obtained the value of this parameter before invoking the template engine.  Since most scripts have other parameters all of the parameter values are typically collected by code which looks like:
 ```php
-    $lang                       = 'en';
+    $lang                       = 'en';     // default non-country-specific English
 
     foreach($_GET as $key => $value)
     {			    // loop through all parameters
@@ -15,14 +15,14 @@ In order that all of the pages on the Genealogy site have a similar appearance t
         {		    // act on specific parameters
             case 'lang':
     	    {
-    		$lang	= strtolower(substr($value,0, 2));
+    		$lang	= FtTemplate::valiateLang($value);
     	        break;
     	    }               // language
             // check other parameters ... 
         }		    // act on specific parameters
     }			    // loop through all parameters
 ```
-Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated except to ignore values that are less than 2 characters long and make the value lower case.  Note that country-specific language codes are not currently supported. A country code specification may be included,  for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX”, but the country code is currently ignored.
+Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template for the application.  If the language code is not supported by a matching template then a language specific message to that effect is presented when the page is displayed by the template engine.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated except to ignore values that are less than 2 characters long and make the language code portion of the value lower case.  
 
 All scripts invoke this common template by creating an instance of `class \Genealogy\FtTemplate`:
 ```php
@@ -32,7 +32,17 @@ or
 ```php
  $template	        = new FtTemplate("PageName$option$lang.html");
 ```
-Where "PageName" is the name of the application specific template.  A common reason for inserting a $option into the requested file name is to choose a different layout for users who are authorized to update the information on the page.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
+Where "PageName" is the name of the application specific template.  A common reason for inserting a $option into the requested file name is to choose a different layout for users who are authorized to update the information on the page.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application and support that applications implementation of localization.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
+
+The language code is used by `class FtTemplate` to load a template `"tranTab$lang.html"` containing a number of localization translations.  In particular this localization template contains a table `'tranTab'` which contains translations of common phrases used by the Genealogy application into the target language.
+
+```php
+ $template	        = new FtTemplate("PageName$lang.html");
+ $translate             = $template->getTranslate();
+ $t                     = $translate['tranTab']
+ ...
+ $after                 = $t['after'];            // the word 'after' in the requested language
+```
 
 The header section displayed for the site can be customized in the base template. The distributed version has three columns:
 1. The left column displays a menu button, commonly called a "hamburger" button, which looks like a stack of three thick lines.
@@ -51,7 +61,7 @@ The main section is displayed using style `div.body`.  The page script fills thi
 If the page requires specific CSS additions then the page PHP script should include:
 ```php
 $template->updateTag('otherStylesheets',
-                     array('filename'   => $filename));
+                     array('filename'   => 'PageName'));
 ```
 which causes the standard page template to expand the following element inside the `<head>` tag:
 ```html
