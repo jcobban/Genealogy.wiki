@@ -12,7 +12,7 @@ This class provides access to the following attributes of the tag:
 | ---------  | ----------- |
 | tagName    | the tag name |
 | id         | id attribute value.  This attribute is always defined but is an empty string if the id attribute is not specified on the tag. |
-| template   | the containing instance of class Template |
+| template   | the containing instance of [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) |
 | attributes | associative array of attributes on the tag.  Loop through them using `foreach($tag‑>attributes as $name => $value)`, check for existence by either `isset($tag‑>attributes[$name])` or `array_key_exists($name, $tag‑>attributes)` and access value by `$tag‑>attributes[$name]`. |
 | outerHTML  | If used in an expression this is the entire text of the tag. If used on the right-hand side of an assignment it replaces the tag in the expansion of the template. See [$tag->outerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::outerHTML) for details. |
 | innerHTML  | If used in an expression this is the contents of the tag between the opening and closing tags.  If used on the left-hand side of an assignment it replaces the contents between the opening and closing tags. See [$tag->innerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::innerHTML) for details. |
