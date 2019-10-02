@@ -22,8 +22,8 @@ For example:
 ```
     $template       = new FtTemplate("mypagede.html");
     $translate      = $template->getTranslate();
-    $t              = $translate['tranTab'];              // the main localization table
-    $months         = $translate['Months'];               // the month name abbreviations
+    $t              = $translate['tranTab'];          // the main localization table
+    $months         = $translate['Months'];           // the month name abbreviations
     print "<p>deleted -> " . $t['deleted'];
     print "<p>Oct -> " . $months[10];
 ```
