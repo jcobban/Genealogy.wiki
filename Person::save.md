@@ -1,4 +1,4 @@
-#$person->save($xml)
+# $person->save($xml)
 
 Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 
