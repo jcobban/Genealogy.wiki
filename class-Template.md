@@ -2,7 +2,7 @@
 
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
-[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/TemplateOnly.inc)
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Templating/Template.inc)
 
 `class \Templating\Template` provides the ability to load a model of a document into the server and then customize it by inserting information obtained from the user or from the database.  This separates the presentation of information to the client from its internal representation.  There are several reasons to do this:
 * The expertise required for doing web presentation is very different from the expertise required to design the application logic of the system.  Web presentation should be done by staff who are as close to the end user as possible using tools which facilitate this aspect of development including graphical web page design programs.
