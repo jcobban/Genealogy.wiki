@@ -71,7 +71,7 @@ This class defines the following constants which indicate the purpose to which t
 * [$person->getDPrivLim()](https://github.com/jcobban/Genealogy/wiki/Person::getDPrivLim)
 * [$person->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toXml)
 * [$person->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Person::toJson)
-* [$person->save($xml)](https://github.com/jcobban/Genealogy/wiki/Person::delete)
-* [$person->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Person::save)
+* [$person->save($xml)](https://github.com/jcobban/Genealogy/wiki/Person::save)
+* [$person->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Person::delete)
 
 Next: [new Person($parms)](https://github.com/jcobban/Genealogy/wiki/new-Person)
