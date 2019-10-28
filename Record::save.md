@@ -1,8 +1,8 @@
-#$record->save($xml)
+# $record->save($xml)
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This method updates the record contents in the database server.  If previously detected errors have been accumulated in `$this‑>msg` this method suppresses the update, generates a warning that includes the text of the messages to explain why the record was not updated, and returns 0.  If `$record‑>isExisting()` is false this inserts a new record into the table.  The value of the primary key is not passed in the INSERT if it is an auto-increment field, whose value will be determined by the database server.  If `$record->isExisting()` is true  the existing database record  is updated.  If the record was inserted or there were updates that needed to be applied to the database this method returns 1, otherwise it returns 0.
+This method updates the record contents in the database server.  If previously detected errors have been accumulated in `$this‑>msg` this method suppresses the update, generates a warning that includes the text of the messages to explain why the record was not updated, and returns 0.  If `$record‑>isExisting()` is false this inserts a new record into the table.  The value of the primary key is not passed in the INSERT if it is an auto-increment field, whose value will be determined by the database server.  If `$record->isExisting()` is true  the existing database record  is updated.
 
 | parameter | description |
 | --------- | ----------- |
