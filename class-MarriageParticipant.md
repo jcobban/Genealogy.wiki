@@ -11,7 +11,7 @@ This record presents the following fields:
 
 | name                  | description           | synonyms |
 | --------------------- | --------------------- | -------- |
-| 'm_regdomain'         | registration domain   | 'regdomain', 'domain'  |
+| 'm_regdomain'         | identifier of registration [class Domain](https://github.com/jcobban/Genealogy/Genealogy/wiki/class-Domain)   | 'regdomain', 'domain'  |
 | 'm_regyear'           | registration year     | 'regyear', 'year'  |
 | 'm_regnum'            | unique number within the domain and registration year | 'regnum', 'num', 'number'  |
 | 'm_role'              | single character identifying the role the participant played in the marriage | 'role'  |
