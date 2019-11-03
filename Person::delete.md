@@ -23,5 +23,6 @@ The method returns boolean `false` if the method was unable to update the databa
 
 The method throws an `Exception` if user is not authorized to update the database.
 
-Next: [$person->delete()](https://github.com/jcobban/Genealogy/wiki/Person::delete)
+Next: [class PersonSet](https://github.com/jcobban/Genealogy/wiki/class-PersonSet)
+
 
