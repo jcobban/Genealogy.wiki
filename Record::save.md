@@ -6,9 +6,11 @@ This method updates the record contents in the database server.  If previously d
 
 | parameter | description |
 | --------- | ----------- |
-| $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML &lt;cmd&gt; tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML &lt;$xml&gt; tag.  If the leading characters of the string contain spaces these are extracted and used as an indentation value before the tag and end-tag.  For example if the text is to be displayed as part of a web page then you may set this parameter to ‘p'. Otherwise no output is generated. |
+| $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<cmd>` tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<$xml>` tag.  If the leading characters of the string contain spaces these are extracted and used as an indentation value before the tag and end-tag.  If there are any characters after a valid XML tag name these are extracted and presented only in the opening tag.  Otherwise no output is generated. |
 
-The method returns boolean `false` if the method was unable to update the database,    1 if the method updated the database record, or 0 if the database did not need to be updated because there were no changes to the record.	
+For example if the text is to be displayed as part of a web page then you may set the parameter to `'p'` or `"   p class='cssclassname'"`.
+
+The method returns boolean `false` if the method was unable to update the database,   It returns 1 if the method updated the database record, or 0 if the database did not need to be updated because there were no changes to the record.	
 
 The method throws an `Exception` if user is not authorized to update the database.
 
