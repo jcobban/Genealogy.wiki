@@ -9,20 +9,20 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name          | description   | synonyms |
-| ------------- | ------------- | -------- |
-| 'fc_index'    | index to distinguish duplicates        | 'index'       |
+| name          | description              | synonyms       |
+| ------------- | ------------------------ | -------------- |
+| 'fc_index'    | index to distinguish duplicates    | 'index'       |
 | 'fc_census'   | census identifier        | 'census'      |
-| 'fc_distid'   | district identifier numerid        | 'distid'      |
-| 'fc_sdid'     | sub-district identifier          | 'sdid'        |
-| 'fc_div'      | enumeration division           | 'div'         |
-| 'fc_page'     | page          | 'page'        |
-| 'fc_line'     | line          | 'line'        |
-| 'fc_fldname'  | field name       | 'fldname'     |
-| 'fc_oldvalue' | old value      | 'oldvalue'    |
-| 'fc_newvalue' | new value      | 'newvalue'    |
-| 'fc_userid'   | userid of proofreader        | 'userid'      |
-| 'fc_comment'  | proofreader comments       | 'comment'     |
+| 'fc_distid'   | district identifier numeric        | 'distid'      |
+| 'fc_sdid'     | sub-district identifier  | 'sdid'         |
+| 'fc_div'      | enumeration division     | 'div'          |
+| 'fc_page'     | page                     | 'page'         |
+| 'fc_line'     | line                     | 'line'         |
+| 'fc_fldname'  | field name               | 'fldname'      |
+| 'fc_oldvalue' | old value                | 'oldvalue'     |
+| 'fc_newvalue' | new value                | 'newvalue'     |
+| 'fc_userid'   | userid of proofreader    | 'userid'       |
+| 'fc_comment'  | proofreader comments     | 'comment'      |
 
 
 ### Table of Contents
