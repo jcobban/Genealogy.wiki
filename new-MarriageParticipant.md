@@ -17,4 +17,4 @@ Note that `$domain` may be either the unique character string identifier of an i
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$marriage->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Marriage::set)
+Next: [$marriageParticipant->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::set)
