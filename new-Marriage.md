@@ -13,6 +13,8 @@ $parms may be:
 * `array('m_regdomain' => $domain, 'm_regyear' => $year, 'm_regnum' => $number)` specifies the unique identification of the record in the table that is to be used to initialize the new instance.  
 * `array('m_regdomain' => $domain, 'm_regyear' => $year, 'm_originalvolume' => $volume, 'm_originalpage' => $page, 'm_originalitem' => $item)` specifies the unique identification of the record in terms of its location in the original hard-copy registry that is to be used to initialize the new instance.  
 
+Note that `$domain` may be either the unique character string identifier of an instance of [`class Domain`](https://github.com/jcobban/Genealogy/wiki/class-Domain) or else  an instance of [`class Domain`](https://github.com/jcobban/Genealogy/wiki/class-Domain)
+
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
