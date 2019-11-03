@@ -35,6 +35,9 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new MarriageParticipant($parms)](https://github.com/jcobban/Genealogy/wiki/new-MarriageParticipant)
+* [$marriageParticipant->set($field, $value)](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::set) 
+* [$marriageParticipant->save()](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::save)
+* [$marriageParticipant->delete()](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::delete)
 
 
 Next: [new MarriageParticipant($parms)](https://github.com/jcobban/Genealogy/wiki/new-MarriageParticipant)
