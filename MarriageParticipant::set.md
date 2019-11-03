@@ -17,4 +17,4 @@ This is overloaded as follows:
 | 'm_byear'   | Cannot be altered, its value is set by the class when the field `'m_age'` is altered. |
 
 
-Next: [$marriage->getsave()](https://github.com/jcobban/Genealogy/wiki/Marriage::save)
+Next: [$marriageParticipant->save()](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::save)
