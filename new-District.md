@@ -21,4 +21,4 @@ $district        = new District(array('censusid' => $census, 'id' => 54));
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$census->getName()](https://github.com/jcobban/Genealogy/wiki/District::get)
+Next: [$census->get()](https://github.com/jcobban/Genealogy/wiki/District::get)
