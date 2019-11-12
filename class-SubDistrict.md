@@ -31,7 +31,7 @@ This record presents the following fields:
 | 'd_nom'               | nom                     |          |
 | 'd_province'          | province                |          |
 
-The last three fields are obtained from the associated instance of `class District`.
+The last three fields are obtained from the associated instance of [`class District`](https://github.com/jcobban/Genealogy/wiki/class-District).
 ### Table of Contents
 * [new SubDistrict($parms)](https://github.com/jcobban/Genealogy/wiki/new-SubDistrict)
 * [$subdistrict->getName()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getName)
