@@ -25,10 +25,15 @@ The last two fields are filled in by the constructor from information in the Sub
 
 ### Table of Contents
 * [new District($parms)](https://github.com/jcobban/Genealogy/wiki/new-District)
-* [$district->getName()](https://github.com/jcobban/Genealogy/wiki/District::getName)
 * [$district->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/District::get)
 * [$district->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/District::set)
 * [$district->save($xml)](https://github.com/jcobban/Genealogy/wiki/District::delete)
 * [$district->delete($xml)](https://github.com/jcobban/Genealogy/wiki/District::save)
+* [$district->getPrev()](https://github.com/jcobban/Genealogy/wiki/District::getPrev)
+* [$district->getNext()](https://github.com/jcobban/Genealogy/wiki/District::getNext)
+* [$district->getCensus()](https://github.com/jcobban/Genealogy/wiki/District::getCensus)
+* [$district->getSubDistricts()](https://github.com/jcobban/Genealogy/wiki/District::getSubDistricts)
+* [$district->synchPopulation()](https://github.com/jcobban/Genealogy/wiki/District::synchPopulation)
+
 
 Next: [new District($parms)](https://github.com/jcobban/Genealogy/wiki/new-District)
