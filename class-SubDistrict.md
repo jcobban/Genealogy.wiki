@@ -34,7 +34,6 @@ This record presents the following fields:
 The last three fields are obtained from the associated instance of [`class District`](https://github.com/jcobban/Genealogy/wiki/class-District).
 ### Table of Contents
 * [new SubDistrict($parms)](https://github.com/jcobban/Genealogy/wiki/new-SubDistrict)
-* [$subdistrict->getName()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getName)
 * [$subdistrict->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::get)
 * [$subdistrict->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::set)
 * [$subdistrict->save($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::delete)
