@@ -28,9 +28,7 @@ These records are maintained by the [Census Administration Page](https://www.jam
 * [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
 * [$census->getName()](https://github.com/jcobban/Genealogy/wiki/Census::getName)
 * [$census->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Census::get)
-* [$census->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Census::set)
-* [$census->save($xml)](https://github.com/jcobban/Genealogy/wiki/Census::save)
-* [$census->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Census::delete)
+* [$census->getStats()](https://github.com/jcobban/Genealogy/wiki/Census::getStats)
 
 Next: [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
 
