@@ -8,6 +8,7 @@ This returns an empty `RecordSet` if there are no events associated with this `F
 
 ```
 $events                    = $family->getEvents();
+$numEvents	           = count($events);
 foreach($events as $ider => $event)
 {
     ...
