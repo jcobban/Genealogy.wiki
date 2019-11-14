@@ -6,4 +6,6 @@ This method returns the preposition to be used when displaying the instance of `
 
 The return value is an string.  At the moment there is no field in the `Address` record to store this value so the value is 'at'.
 
+`$address['preposition']` is a synonym for this method.
+
 Next: [$address->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Address::get)
