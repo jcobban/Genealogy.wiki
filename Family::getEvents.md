@@ -6,4 +6,11 @@ This method is used to obtain a [`RecordSet`](https://github.com/jcobban/Genealo
 
 This returns an empty `RecordSet` if there are no events associated with this `Family`.  Otherwise it returns a `RecordSet` containing instances of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) which are identified either by the numeric `'ider'` value identifying the corresponding record in table `tblER` (or `Events`) or else by a string constant representing an `Event` that is still represented by the obsolete use of multiple fields within the `Family` record itself.  
 
+```
+$events                    = $family->getEvents();
+foreach($events as $ider => $event)
+{
+    ...
+}
+```
 Next: [$family->addEvent($xml)](https://github.com/jcobban/Genealogy/wiki/Family::addEvent)
