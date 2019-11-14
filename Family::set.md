@@ -40,4 +40,4 @@ It overloads the base implementation as follows:
 
 
 
-Next: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
+Next: [$family->getHusband()](https://github.com/jcobban/Genealogy/wiki/Family::getHusband)
