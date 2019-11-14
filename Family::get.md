@@ -18,13 +18,15 @@ It overloads the base implementation as follows:
 | 'husbsurname'     | returns [$family->getHusbPriName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbgivenname'   | returns [$family->getHusbPriName()['givenname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbmarrsurname' | returns [$family->getHusbMarName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)  |
-| 'husbbirthsd'     | returns [$family->getHusbPriName()['birthsd']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
+| 'husbbirthsd'     | returns [$family->getHusband()['birthsd']](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'wifesurname'     |  returns [$family->getWifePriName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'wifegivenname'   |  returns [$family->getWifePriName()['givenname']](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'wifemarrsurname' |  returns [$family->getWifeMarName()['surname']](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)  |
-| 'wifebirthsd'     |  returns [$family->getWifePriName()['birthsd']](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
+| 'wifebirthsd'     |  returns [$family->getWife()['birthsd']](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'marsd'           | returns [$family->getMarEvent()['eventsd']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
 | 'mard'            | returns [$family->getMarEvent()['eventd']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
+| 'idlrmar'            | returns [$family->getMarEvent()['idlrevent']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
+| 'idarmar'            | returns [$family->getMarEvent()['idlrevent']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent) |
 | 'marendsd'        | returns [$family->getMarEndEvent()['eventsd']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)  |
 | 'marendd'         | returns [$family->getMarEndEvent()['eventd']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)  |
 | 'idlrmar'         | returns [$family->getMarEvent()['idlrevent']](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
