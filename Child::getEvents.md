@@ -6,4 +6,15 @@ This method is used to obtain a [RecordSet](https://github.com/jcobban/Genealogy
 
 This returns an empty [RecordSet] if there are no events associated with this ``Child``.  Otherwise it returns a [RecordSet] containing a single instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) which is identified either by the numeric `'ider'` value identifying the corresponding record in table `tblER` (or `Events`) or else by the string `'parseal'`.  
 
+For example: 
+
+```
+$events                    = $child->getEvents();
+$numEvents	           = count($events);
+foreach($events as $ider => $event)
+{
+    ...
+}
+```
+
 Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
