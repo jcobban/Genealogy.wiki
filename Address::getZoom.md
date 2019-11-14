@@ -6,4 +6,6 @@ This method returns the map zoom level associated with the instance of `Address`
 
 The return value is an integer.  At the moment there is no field in the `Address` record to store this value so the value is 12.
 
+`$address['zoom']` is a synonym for this method.
+
 Next: [$address->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Address::getPreposition)
