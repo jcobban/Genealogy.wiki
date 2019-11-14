@@ -6,6 +6,8 @@ This method is used to obtain a [`RecordSet`](https://github.com/jcobban/Genealo
 
 This returns an empty `RecordSet` if there are no children associated with this `Family`.  Otherwise it returns a `RecordSet` containing instances of [`class Child`](https://github.com/jcobban/Genealogy/wiki/class-Child) which are identified by the numeric `'idcr'` value. 
 
+For example:
+
 ```
 $children             = $family->getChildren();
 foreach($children as $idcr => $child)
