@@ -18,14 +18,14 @@ This record presents the following fields:
 | 'husbsurname'     | husb surname      | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbgivenname'   | husb givenname    | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
 | 'husbmarrsurname' | husb marrsurname  | see [$family->getHusbMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)  |
-| 'husbbirthsd'     | husb birthsd      | see [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)  |
+| 'husbbirthsd'     | husb birthsd      | see [$family->getHusband()](https://github.com/jcobban/Genealogy/wiki/Family::getHusband)  |
 | 'idirwife'        | idir of wife      |   |
 | 'wifeorder'       | wife order        |   |
 | 'wifeprefmar'     | wife preferred mar     |   |
 | 'wifesurname'     | wife surname      | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'wifegivenname'   | wife givenname    | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
 | 'wifemarrsurname' | wife marrsurname  | see [$family->getWifeMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)  |
-| 'wifebirthsd'     | wife birthsd      | see [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)  |
+| 'wifebirthsd'     | wife birthsd      | see [$family->getWife()](https://github.com/jcobban/Genealogy/wiki/Family::getWife)  |
 | 'marriednamerule' | married name rule |   |
 | 'idms'            | marriage status              |   |
 | 'marsd'           | mar sd            | see [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)  |
@@ -87,15 +87,28 @@ Also the script [/FamilyTree/Person.php](https://www.jamescobban.net/FamilyTree/
 * [$family->getName()](https://github.com/jcobban/Genealogy/wiki/Family::getName)
 * [$family->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Family::get)
 * [$family->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Family::set)
+* [$family->getHusband()](https://github.com/jcobban/Genealogy/wiki/Family::getHusband)
 * [$family->getHusbPriName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)
-* [$family->getHusbMatName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)
+* [$family->getHusbName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbPriName)
+* [$family->getHusbMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getHusbMarName)
+* [$family->getWife()](https://github.com/jcobban/Genealogy/wiki/Family::getWife)
 * [$family->getWifePriName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)
+* [$family->getWifeName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifePriName)
 * [$family->getWifeMarName()](https://github.com/jcobban/Genealogy/wiki/Family::getWifeMarName)
+* [$family->setName()](https://github.com/jcobban/Genealogy/wiki/Family::setName)
 * [$family->getMarEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEvent)
 * [$family->getSealEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getSealEvent)
 * [$family->getMarEndEvent()](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)
 * [$family->getEvents()](https://github.com/jcobban/Genealogy/wiki/Family::getEvents)
 * [$family->addEvent()](https://github.com/jcobban/Genealogy/wiki/Family::addEvent)
+* [$family->getStatus()](https://github.com/jcobban/Genealogy/wiki/Family::getStatus)
+* [$family->getStatusVerb()](https://github.com/jcobban/Genealogy/wiki/Family::getStatusVerb)
+* [$family->getChildren()](https://github.com/jcobban/Genealogy/wiki/Family::getChildren)
+* [$family->addChild()](https://github.com/jcobban/Genealogy/wiki/Family::addChild)
+* [$family->detachChild()](https://github.com/jcobban/Genealogy/wiki/Family::detachChild)
+* [$family->showCitationsXml()](https://github.com/jcobban/Genealogy/wiki/Family::showCitationsXml)
+* [$family->showCitationsJson()](https://github.com/jcobban/Genealogy/wiki/Family::showCitationsJson)
+* [$family->merge($oldFamily)](https://github.com/jcobban/Genealogy/wiki/Family::merge)
 * [$family->save($xml)](https://github.com/jcobban/Genealogy/wiki/Family::save)
 * [$family->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Family::delete)
 
