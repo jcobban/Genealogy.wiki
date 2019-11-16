@@ -25,6 +25,7 @@ Common functionality which must be performed for all pages once they are loaded 
 * [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
 * [function openFrame(name, url, side)](https://github.com/jcobban/Genealogy/wiki/Javascript-openFrame)
 * [function closeFrame()](https://github.com/jcobban/Genealogy/wiki/Javascript-closeFrame)
+* [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
 * [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
 
