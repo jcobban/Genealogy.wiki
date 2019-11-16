@@ -1,6 +1,6 @@
 # function locationChanged(event)
 
-Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
+Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
 The function `locationChanged` is the change event handler for fields which contain the text representation of a [`Location`](https://github.com/jcobban/Genealogy/wiki/class-Location).  This method is invoked with `this` a reference to the `<input>` tag, and is passed an instance of a change [`Event`](https://developer.mozilla.org/en-US/docs/Web/API/Event) object as a parameter.
 
