@@ -32,4 +32,4 @@ These methods are implemented in [CommonForm.js](https://github.com/jcobban/Gene
 * [function checkNumeric()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkNumeric)
 * [function checkURL()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkURL)
 
-Next: [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged)
+Next: [function gotNicknames(obj)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotNicknames)
