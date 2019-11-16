@@ -12,4 +12,4 @@ If the current window is not an &lt;iframe&gt; but the current contents are the 
 
 Otherwise the current window is closed.
 
-Next: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
+Next: [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
