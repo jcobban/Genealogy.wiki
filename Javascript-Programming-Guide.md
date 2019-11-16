@@ -3,7 +3,8 @@ Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
 The dynamic functionality of the page is implemented in the file “pageName.js” in the same directory folder as the PHP script.
 
-There is a library of utility functions used to present a common appearance in /jscripts/util.js.  This includes
+There is a library of utility functions used to present a common appearance implemented in [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js).
+This includes
 
 * common functionality for displaying popup or modal dialogs, including element specific help, and alerts.  A Help dialog appears if you click on an input field, press the F1 key while the focus is on a form element, or hover the mouse over a form element for 2 seconds.  
 * To avoid making the family tree editing experience too confusing the edit window is tiled into two sub-windows so the user can always see not only the current editing window, but also the window from which the current window was opened.
