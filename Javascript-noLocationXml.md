@@ -8,4 +8,4 @@ The function `noLocationXml` handles the server response if the script `/Family/
 
 
 
-Next: [function noLocationXml(xmlDoc)](https://github.com/jcobban/Genealogy/wiki/Javascript-noLocationXml)
+Next: [function locationChosen(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChosen)
