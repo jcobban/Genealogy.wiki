@@ -13,14 +13,7 @@ $lang     = FtTemplate::valiateLang('FR');       // returns 'fr'
 $lang     = FtTemplate::valiateLang('es-mx');    // returns 'es-MX'
 $lang     = FtTemplate::valiateLang('deu-ot');   // returns 'deu-OT'
 $lang     = FtTemplate::valiateLang('en-usa');   // returns 'en-USA'
-$lang     = FtTemplate::valiateLang('FR.CAN');   // returns 'fr-CAN'
-```
-
-Displays
-
-```
-deleted -> gelöscht
-Oct -> Okt
+$lang     = FtTemplate::valiateLang('FR-CAN');   // returns 'fr-CAN'
 ```
 
 Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
