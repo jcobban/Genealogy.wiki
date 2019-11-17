@@ -8,12 +8,12 @@ This method returns a valid BCP 47 code.  If the parameter value is less than 2 
 
 For example:
 ```
-$lang     = FtTemplate::valiateLang('');         // returns 'en'
-$lang     = FtTemplate::valiateLang('FR');       // returns 'fr'
-$lang     = FtTemplate::valiateLang('es-mx');    // returns 'es-MX'
-$lang     = FtTemplate::valiateLang('deu-ot');   // returns 'deu-OT'
-$lang     = FtTemplate::valiateLang('en-usa');   // returns 'en-USA'
-$lang     = FtTemplate::valiateLang('FR-CAN');   // returns 'fr-CAN'
+$lang     = FtTemplate::validateLang('');         // returns 'en'
+$lang     = FtTemplate::validateLang('FR');       // returns 'fr'
+$lang     = FtTemplate::validateLang('es-mx');    // returns 'es-MX'
+$lang     = FtTemplate::validateLang('deu-ot');   // returns 'deu-OT'
+$lang     = FtTemplate::validateLang('en-usa');   // returns 'en-USA'
+$lang     = FtTemplate::validateLang('FR-CAN');   // returns 'fr-CAN'
 ```
 
 Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
