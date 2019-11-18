@@ -78,4 +78,4 @@ This response has multiple matches so the method prompts the user to choose one.
 ![Prompt to Choose from Mutliple Location Matches](https://www.jamescobban.net/Images/LocationMultipleMatches.png)
 
 
-Next: [function noLocationXml(xmlDoc)](https://github.com/jcobban/Genealogy/wiki/Javascript-noLocationXml)
+Next: [function locationChosen(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChosen)
