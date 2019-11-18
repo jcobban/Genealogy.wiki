@@ -13,7 +13,6 @@ The Top Level scripts implement common functions which are not specific to an ap
 * [confirmUserXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-confirmUserXml.php)
 * [contactAuthor.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-contactAuthor.js)
 * [contactAuthor.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-contactAuthor.php)
-* [DateTime.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-DateTime.js)
 * [deleteBlogXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-deleteBlogXml.php)
 * [deleteUserXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-deleteUserXml.php)
 * [displayPage.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.js)
