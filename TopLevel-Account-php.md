@@ -21,7 +21,7 @@ When invoked by `method='post'` it supports the following parameters:
 
 This script displays a dialog such as:
 
-![Account Management Dialog](https://www.jamescobban.net/Images/AccountManagementDialog.png)
+![Account Management Dialog](https://www.jamescobban.net/Images/AccountManagement.png)
 
 Next: [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
 
