@@ -8,6 +8,6 @@ The script invokes the script [postBlogXml.php](https://github.com/jcobban/Genea
 
 
 
-Next: [BlogPost.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
+Next: [BlogPost.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.php)
 
 
