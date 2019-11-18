@@ -2,7 +2,7 @@
 
 Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
-The function `gotLocationJSON` handles the Javascript Object Notation (JSON) response from invocation of the script `/Family/getLocationJSON.php` to a search of the database for matching instance of `class Location` requested by function `locationChanged`. It displays a dialog based upon the response.
+The function `gotLocationJSON` handles the Javascript Object Notation (JSON) response from invocation of the script `/Family/getLocationJSON.php` to a search of the database for matching instances of [`class Location`](https://github.com/jcobban/Genealogy/wiki/class-Location) requested by function `locationChanged`. It modifies the input field or displays a dialog based upon the response.
 
 The response from the server is a JSON document such as:
 
