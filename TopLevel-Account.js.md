@@ -5,6 +5,6 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 This script implements the dynamic functionality of the page Account.php
 
 
-Next: [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
+Next: [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account-php)
 
 
