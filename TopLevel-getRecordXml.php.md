@@ -2,7 +2,7 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/getRecordXml.php)
 
-This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site.
+This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site as an XML document.
 
 The parameters are passed by `method=get` are:
 
