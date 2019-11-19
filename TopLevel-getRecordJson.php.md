@@ -4,7 +4,7 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site.
 
-The parameters are passed by method=get are:
+The parameters are passed by `method=get` are:
 
 | name | description |
 | ---- | ----------- |
