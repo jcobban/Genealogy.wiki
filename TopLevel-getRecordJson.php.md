@@ -5,5 +5,5 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 This script implements the functionality of the page .php
 
 
-Next: [getRecordXml.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.js)
+Next: [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php)
 
