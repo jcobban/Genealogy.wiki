@@ -22,5 +22,6 @@ Parameters (passed by method='GET'):
 | 'zoom'        | map zoom level, an integer |
 | 'boundary'    | boundary, a comma list of longitude and latitude values |
 
+This information is also available with slightly different parameters and results using [getRecordJson.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordJson.php).
 
 Next: [FamilyTree getLocationXml.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getLocationXml-php)
