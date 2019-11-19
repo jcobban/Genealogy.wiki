@@ -6,9 +6,32 @@ This script provides the ability for the dynamic code of any web page to obtain 
 
 The parameters are passed by `method=get` are:
 
-| name | description |
-| ---- | ----------- |
-| table | the name of the table to be read.  |
+| name    | description |
+| ------- | ----------- |
+| 'table'               | the name of the table to be read.  |
+| 'id'                  | unique key of auto-increment table |
+| 'domain'	        | default 'CAON'  |
+| 'year'	        | registration year    |
+| 'number'	        | registration number within the year    |
+| 'county'	        | county abbreviation    |
+| 'townshipcode         | abbreviation           |
+| 'townshipname         | full name              |
+| 'volume'		| volume number for vital statistics    |
+| 'reportno'		| report number within volume of county marriage    |
+| 'reports'		|    |
+| 'itemno'		| item within a county marriage report    |
+| 'iduser'		| key of Users table    |
+| 'idblog'		| key of Blogs table    |
+| 'censusid'            | identifier of a census, usually country code plus enumeration year |
+| 'district'            | numeric district within census |
+| 'subdistrict'         | sub-district within district |
+| 'division'            | enumeration division if required |
+| 'page'                | page number |
+| 'line'                | line number within page |
+| 'offset'		| starting offset in results    |
+| 'limit'		| max number of records to return    |
+| other			| field name within database, e.g. surname    |
+
 
 The parameters which must be specified to identify a specific record depend upon the table.
 
