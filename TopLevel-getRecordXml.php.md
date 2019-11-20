@@ -45,7 +45,7 @@ The parameters which must be specified to identify a specific record depend upon
 
  | table		         | Content | keys    | 
  | ----------------------------- | ------- | ------- |
- | 'Addresses'			 | records representing a fully structured postal address.  For example this is used for the addresses of repositories. This table is implied if the `idar` parameter is specified.  For further information see [Addresses](https://www.jamescobban.net/getRecordAddressHelpen.html)      | `id` or `idar`    |
+ | 'Addresses'			 | records representing a fully structured postal address.  For example this is used for the addresses of repositories. This table is implied if the `idar` parameter is specified.  For further information see [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)      | `id` or `idar`    |
  | 'PictureBases'		 |  records representing a folder on the Web which contains images.     | `id` or `idbp`    |
  | 'Pictures'			 | records representing images.      | `id` or `idbr`    |
  | 'Children'			 | records representing the relationship between a `Child` and a `Family`     | `id`  or `idcr`   |
