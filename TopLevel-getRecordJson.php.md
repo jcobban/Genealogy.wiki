@@ -86,7 +86,7 @@ For some tables if the lowest level identifier is omitted then the output will i
 
 For example:
 
-`getRecordJson.php?table=Picture&idtype=0&idir=5` displays all pictures associated with individual 5.
+`getRecordJson.php?table=Pictures&idtype=0&idir=5` displays all pictures associated with individual 5.
 
 `getRecordJson.php?table=Counties&domain=USMI` displays all counties in Michigan.
 
