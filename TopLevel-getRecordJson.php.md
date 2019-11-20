@@ -46,21 +46,19 @@ The parameters which must be specified to identify a specific record depend upon
  | ----------------------------- | ------- | ------- |
  | 'Addresses'			 | records representing a fully structured postal address.  For example this is used for the addresses of repositories. This table is implied if the `idar` parameter is specified.  For further information see [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)      | `id` or `idar`    |
  | 'PictureBases'		 |  records representing a folder on the Web which contains images.     | `id` or `idbp`    |
- | 'Pictures'			 | records representing images.      | `id` or `idbr`    |
- | 'Children'			 | records representing the relationship between a `Child` and a `Family`     | `id`  or `idcr`   |
- | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged     | `idirleft` and `idirright`    |
- | 'Events'			 | facts or events      | `id`  or `ider`   |
- | 'Bookmarks'			 |       | `id`  or `idhb`   |
- | 'HistoryList'		 |       | `id`  or `idar`   |
- | 'Header'			 | general information about the database      | no parameters required |
- | 'Persons'			 | individuals in the family tree      | `id`  or `idir`   |
- | 'Locations'			 | locations of facts or events     | `id` or `idlr`    |
- | 'Families'			 | connect two spouses in a relationship     | `id` or `idmr`    |
- | 'Surnames'			 | a family name     | `surname`    |
- | 'Names'			 | name by which a `Person` is known      | `id` or `idnx`    |
- | 'Nicknames'			 | alternate spellings of given names for searching      | `nickname`    |
- | 'Sources'			 |  source documents      | `id` or `idsr`    |
- | 'Citations'			 | citations to source documents      | `id` or `idsx`    |
+ | 'Pictures'			 | records representing images.  See [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).    | `id` or `idbr`    |
+ | 'Children'			 | records representing the relationship between a `Child` and a `Family`. See [Child](https://github.com/jcobban/Genealogy/wiki/class-Child).     | `id`  or `idcr`   |
+ | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged. See [DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry).     | `idirleft` and `idirright`    |
+ | 'Events'			 | facts or events. See [Event](https://github.com/jcobban/Genealogy/wiki/class-Event).      | `id`  or `ider`   |
+ | 'Header'			 | general information about the database. See [Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
+ | 'Persons'			 | individuals in the family tree. [Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
+ | 'Locations'			 | locations of facts or events. See [Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
+ | 'Families'			 | connect two spouses in a relationship. See [Family](https://github.com/jcobban/Genealogy/wiki/class-Family.     | `id` or `idmr`    |
+ | 'Surnames'			 | a family name. See [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
+ | 'Names'			 | name by which a `Person` is known. See [Name](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idnx`    |
+ | 'Nicknames'			 | alternate spellings of given names for searching. See [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname).      | `nickname`    |
+ | 'Sources'			 |  source documents. See [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idsr`    |
+ | 'Citations'			 | citations to source documents. See [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation).      | `id` or `idsx`    |
  | 'Temples'			 | LDS temples for sacraments      | `id` or `idtr`    |
  | 'RemovedPersons'		 | no longer used keys of Persons      | `id` or `idxi`    |
  | 'RemovedFamilies'		 | no longer used keys of Fammilies      | `id` or `idxm`    |
