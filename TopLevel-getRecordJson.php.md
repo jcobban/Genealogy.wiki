@@ -53,7 +53,7 @@ The parameters which must be specified to identify a specific record depend upon
  | 'Header'			 | general information about the database. See [Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
  | 'Persons'			 | individuals in the family tree. [Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
  | 'Locations'			 | locations of facts or events. See [Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
- | 'Families'			 | connect two spouses in a relationship. See [Family](https://github.com/jcobban/Genealogy/wiki/class-Family.     | `id` or `idmr`    |
+ | 'Families'			 | connect two spouses in a relationship. See [Family](https://github.com/jcobban/Genealogy/wiki/class-Family).     | `id` or `idmr`    |
  | 'Surnames'			 | a family name. See [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
  | 'Names'			 | name by which a `Person` is known. See [Name](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idnx`    |
  | 'Nicknames'			 | alternate spellings of given names for searching. See [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname).      | `nickname`    |
