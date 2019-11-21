@@ -15,29 +15,11 @@ The parameters are passed by `method=get` are:
 
 | name    | description |
 | ------- | ----------- |
-| 'table'               | the name of the table to be read.  |
-| 'id'                  | unique key of auto-increment table |
-| 'domain'	        | default 'CAON'  |
-| 'year'	        | registration year    |
-| 'number'	        | registration number within the year    |
-| 'county'	        | county abbreviation    |
-| 'townshipcode         | abbreviation           |
-| 'townshipname         | full name              |
-| 'volume'		| volume number for vital statistics    |
-| 'reportno'		| report number within volume of county marriage    |
-| 'reports'		|    |
-| 'itemno'		| item within a county marriage report    |
-| 'iduser'		| key of Users table    |
-| 'idblog'		| key of Blogs table    |
-| 'censusid'            | identifier of a census, usually country code plus enumeration year |
-| 'district'            | numeric district within census |
-| 'subdistrict'         | sub-district within district |
-| 'division'            | enumeration division if required |
-| 'page'                | page number |
-| 'line'                | line number within page |
+| 'table'               | the name of the table to be read. If this is the only parameter specified then the script attempts to return the entire table. |
+| 'id'                  | unique primary key value |
 | 'offset'		| starting offset in results    |
 | 'limit'		| max number of records to return    |
-| other			| field name within database, e.g. surname    |
+| other			| any field name within the table, e.g. surname    |
 
 
 The parameters which must be specified to identify a specific record depend upon the table.
@@ -45,16 +27,15 @@ The parameters which must be specified to identify a specific record depend upon
  | table		         | Content | keys    | 
  | ----------------------------- | ------- | ------- |
  | 'Addresses'			 | records representing a fully structured postal address.  For example this is used for the addresses of repositories. This table is implied if the `idar` parameter is specified.  For further information see [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)      | `id` or `idar`    |
- | 'PictureBases'		 |  records representing a folder on the Web which contains images.     | `id` or `idbp`    |
- | 'Pictures'			 | records representing images.  See [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).    | `id` or `idbr`    |
- | 'Children'			 | records representing the relationship between a `Child` and a `Family`. See [Child](https://github.com/jcobban/Genealogy/wiki/class-Child).     | `id`  or `idcr`   |
- | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged. See [DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry).     | `idirleft` and `idirright`    |
- | 'Events'			 | facts or events. See [Event](https://github.com/jcobban/Genealogy/wiki/class-Event).      | `id`  or `ider`   |
- | 'Header'			 | general information about the database. See [Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
+ | 'Children'			 | records representing the relationship between a `Child` and a `Family`. See [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child).     | `id`  or `idcr`   |
+ | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged. See [class DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry).     | `idirleft` and `idirright`    |
+ | 'Events'			 | facts or events. See [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event).      | `id`  or `ider`   |
+ | 'Header'			 | general information about the database. See [class Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
  | 'Persons'			 | individuals in the family tree. [Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
  | 'Locations'			 | locations of facts or events. See [Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
  | 'Families'			 | connect two spouses in a relationship. See [Family](https://github.com/jcobban/Genealogy/wiki/class-Family).     | `id` or `idmr`    |
- | 'Surnames'			 | a family name. See [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
+ | 'PictureBases'		 |  records representing a folder on the Web which contains images.     | `id` or `idbp`    |
+ | 'Pictures'			 | records representing images.  See [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).    | `id` or `idbr`    | | 'Surnames'			 | a family name. See [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
  | 'Names'			 | name by which a `Person` is known. See [Name](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idnx`    |
  | 'Nicknames'			 | alternate spellings of given names for searching. See [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname).      | `nickname`    |
  | 'Sources'			 |  source documents. See [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idsr`    |
@@ -71,7 +52,7 @@ The parameters which must be specified to identify a specific record depend upon
  | 'CountyMarriages'		 | marriage transcriptions      | `Domain`, `Volume`, `ReportNo`, `ItemNo`	|
  | 'CountyMarriageReports'	 | reports of marriage transcriptions     | `Domain`, `Volume`, `ReportNo`			 | 
  | 'Countries'			 | countries      | `code`    |
- | 'Domains'			 | sub-national administration unit     | `domain`    |
+ | 'Domains'			 | sub-national administration unit     | `domain` and `language`   |
  | 'Counties'			 | counties within a Domain      | `domain`, `county`    |
  | 'Townships'			 | unit within a county      | `domain`, `county`, `code`    |
  | 'Censuses'			 | census enumeration      | `censusid`    |
@@ -80,17 +61,123 @@ The parameters which must be specified to identify a specific record depend upon
  | 'Pages'			 | pages within a division     | `censusid`, `district`, `subdistrict`, `division`, `page`    |
  | 'Census.....'		 | individuals lines within a page     | `censusid`, `district`, `subdistrict`, `division`, `page`, `line`    |
 
+If the request matches a single record, for example if the id parameter is specified, then the contents of that single record is presented as a JSON object:
 
+`getRecordJson.php?table=Domains&domain=CAON&language=en` returns
 
-For some tables if the lowest level identifier is omitted then the output will include all of the records at that level.
+```{
+	"domain":	"CAON",
+	"language":	"en",
+	"name":	"Ontario",
+	"resourcesurl":	"\/Ontario\/genOntario.php",
+	"partof":	null
+}```
 
+`getRecordJson.php?table=Countries&id=US` displays the record for the United States of America.
+
+```{
+	"code":	"US",
+	"name":	"United States of America",
+	"dialingcode":	1,
+	"currency":	"USD"
+}```
+
+If the request matches multiple records, but less than 100, all of the matching records are presented, identified by their unique key, and information about the table is also included.
 For example:
 
 `getRecordJson.php?table=Pictures&idtype=0&idir=5` displays all pictures associated with individual 5.
 
 `getRecordJson.php?table=Counties&domain=USMI` displays all counties in Michigan.
 
-`getRecordJson.php?table=Census1881&district=59&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
+```{
+
+"info": {	"table":	"Counties",
+		"name":	"Counties",
+		"prime":	["domain","code"],
+		"srvmg":	false,
+		"fldcount":	6,
+		"order":	"Name",
+		"classname":	"County",
+		"initrow":	{"domain":"CAON","code":null,"name":"","startyear":1852,"endyear":9999},
+		"query":	"SELECT * FROM Counties WHERE LOCATE('USMI', `domain`) > 0 ORDER BY Name",
+		"count":	83
+	},
+"0":
+    {
+	"domain":	"USMI",
+	"code":	"001",
+	"name":	"Alcona",
+	"startyear":	1852,
+	"endyear":	9999
+},
+"1":
+    {
+	"domain":	"USMI",
+	"code":	"003",
+	"name":	"Alger",
+	"startyear":	1852,
+	"endyear":	9999
+},
+...```
+
+`getRecordJson.php?table=Census1881&district=164&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
+
+```{
+
+"info": {		"table":	"Census1881",
+		"name":	"Census1881",
+		"prime":	["district","subdistrict","division","page","line"],
+		"srvmg":	false,
+		"fldcount":	7,
+		"order":	"district,subdistrict,division,page,line",
+		"classname":	"Census1881",
+		"initrow":	{"province":"","district":0,"subdistrict":0,"division":"","page":0,"line":0,"family":1,"surname":"","surnamesoundex":"","givennames":"","sex":"?","age":"","byear":null,"binyear":"","bplace":"Ontario","religion":"","origin":"","occupation":"","mstat":"","remarks":"","school":"","deaf":"","blind":"","insane":"","idir":0},
+		"query":	"SELECT * FROM Census1881 WHERE `district`=164 AND `subdistrict`='A' AND LOCATE(2, `division`) > 0 AND `page`=7 ORDER BY district,subdistrict,division,page,line",
+		"count":	25
+	},
+"0":
+    {
+	"province":	"ON",
+	"district":	164.0,
+	"subdistrict":	"A",
+	"division":	2,
+	"page":	7,
+	"line":	1,
+	"family":	27,
+	"surname":	"McMillan",
+	"surnamesoundex":	"M254",
+	"givennames":	"Catherine",
+	"sex":	"F",
+	"age":	46,
+	"byear":	1834,
+	"binyear":	"",
+	"bplace":	"Ontario",
+	"religion":	"Canada Presbyterian",
+	"origin":	"Scotch",
+	"occupation":	"",
+	"mstat":	"M",
+	"remarks":	"",
+	"school":	"",
+	"deaf":	"",
+	"blind":	"",
+	"insane":	"",
+	"idir":	0
+},
+"1":
+    {
+	"province":	"ON",
+	"district":	164.0,
+	"subdistrict":	"A",
+	"division":	2,
+	"page":	7,
+	"line":	2,
+	"family":	27,
+	"surname":	"McMillan",
+	"surnamesoundex":	"M254",
+	"givennames":	"Hugh",
+	"sex":	"M",
+	"age":	20,
+...```
 
 Next: [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php)
 
