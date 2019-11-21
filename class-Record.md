@@ -96,6 +96,6 @@ In the documentation of derived classes methods are only documented if the class
 * [static Record::$initRow](https://github.com/jcobban/Genealogy/wiki/Record::$initRow)
 * [static Record::$translate](https://github.com/jcobban/Genealogy/wiki/Record::$translate)
 * [static Record::$defaultOrder](https://github.com/jcobban/Genealogy/wiki/Record::$defaultOrder)
-* [debugPrepQuery($sqlCmd, $sqlParms)](https://github.com/jcobban/Genealogy/wiki/debugPrepQuery)
+* [debugPrepQuery($sqlCmd, $sqlParms, $escape)](https://github.com/jcobban/Genealogy/wiki/debugPrepQuery)
 
 Next: [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
