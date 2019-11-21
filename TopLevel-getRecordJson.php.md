@@ -31,20 +31,20 @@ The parameters which must be specified to identify a specific record depend upon
  | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged. See [class DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry).     | `idirleft` and `idirright`    |
  | 'Events'			 | facts or events. See [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event).      | `id`  or `ider`   |
  | 'Header'			 | general information about the database. See [class Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
- | 'Persons'			 | individuals in the family tree. [Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
- | 'Locations'			 | locations of facts or events. See [Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
- | 'Families'			 | connect two spouses in a relationship. See [Family](https://github.com/jcobban/Genealogy/wiki/class-Family).     | `id` or `idmr`    |
+ | 'Persons'			 | individuals in the family tree. See [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
+ | 'Locations'			 | locations of facts or events. See [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
+ | 'Families'			 | connect two spouses in a relationship. See [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family).     | `id` or `idmr`    |
  | 'PictureBases'		 |  records representing a folder on the Web which contains images.     | `id` or `idbp`    |
- | 'Pictures'			 | records representing images.  See [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).    | `id` or `idbr`    | | 'Surnames'			 | a family name. See [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
- | 'Names'			 | name by which a `Person` is known. See [Name](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idnx`    |
+ | 'Pictures'			 | records representing images.  See [Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture).    | `id` or `idbr`    | | 'Surnames'			 | a family name. See [class Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname).     | `surname`    |
+ | 'Names'			 | name by which a `Person` is known. See [class Name](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idnx`    |
  | 'Nicknames'			 | alternate spellings of given names for searching. See [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname).      | `nickname`    |
  | 'Sources'			 |  source documents. See [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source).      | `id` or `idsr`    |
  | 'Citations'			 | citations to source documents. See [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation).      | `id` or `idsx`    |
- | 'Temples'			 | LDS temples for sacraments      | `id` or `idtr`    |
+ | 'Temples'			 | LDS temples for sacraments. See [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple).      | `id` or `idtr`    |
  | 'RemovedPersons'		 | no longer used keys of Persons      | `id` or `idxi`    |
  | 'RemovedFamilies'		 | no longer used keys of Fammilies      | `id` or `idxm`    |
- | 'Users'			 | registered contributors     | `id` or `username`    |
- | 'Blogs'			 | messages      | `bl_index`    |
+ | 'Users'			 | registered contributors. See [class User](https://github.com/jcobban/Genealogy/wiki/class-User).     | `id` or `username`    |
+ | 'Blogs'			 | messages. See [class Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog).      | `bl_index`    |
  | 'MethodistBaptisms'		 | baptism transcriptions      | `id` or `idmb`    |
  | 'Births'			 | birth transcriptions      | `domain`, `year`, `regnum`    |
  | 'Deaths'			 | death transcriptions     | `domain`, `year`, `regnum`    |
