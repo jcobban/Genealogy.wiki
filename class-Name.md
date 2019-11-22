@@ -50,4 +50,7 @@ The field that provided a link to the associated record in the  Families (tblMR)
 * [$name->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Name::get)
 * [$name->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Name::set)
 * [$name->save($xml)](https://github.com/jcobban/Genealogy/wiki/Name::save)
+* [$name->getPerson()](https://github.com/jcobban/Genealogy/wiki/Name::getPerson)
+* [$name->getFamily()](https://github.com/jcobban/Genealogy/wiki/Name::getFamily)
+* [$name->getSurnameRec()](https://github.com/jcobban/Genealogy/wiki/Name::getSurnameRec)
 
