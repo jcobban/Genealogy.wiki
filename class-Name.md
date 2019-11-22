@@ -49,4 +49,5 @@ The field that provided a link to the associated record in the  Families (tblMR)
 * [$name->getName($options, $options2)](https://github.com/jcobban/Genealogy/wiki/Name::getName)
 * [$name->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Name::get)
 * [$name->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Name::set)
+* [$name->save($xml)](https://github.com/jcobban/Genealogy/wiki/Name::save)
 
