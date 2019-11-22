@@ -17,8 +17,7 @@ $parms may be:
 * `array('idir' => $idir, 'order' => positiveInt)` returns the specific existing alternate name of a Person.  
 * array('idir'	=> $idir, 'idmr' => $idmr) returns the married name entry for the particular Person as a spouse in the specified family.	
 
-In all of these variations $idir may be either an IDIR value or an instance of Person and $idmr may be either an IDMR value or an instance of Family
-
+In all of these variations $idir may be either an IDIR value or an instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) and $idmr may be either an IDMR value or an instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family).
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
