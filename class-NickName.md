@@ -16,6 +16,16 @@ This record presents the following fields:
 | 'givenname'   | "standard" spelling of the given name     |  |
 | 'gender'      | gender        |  |
 
+For example:
+
+| field | value |
+| ----- | ----- |
+| nickname  | adelbert |
+| prefix    | Ad,Ethel |
+| givenname | Ethelbert |
+| gender    | M |
+
+This table is managed through the page [/FamilyTree/Nicknames.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Nicknames-php).
 
 ### Table of Contents
 * [new NickName($parms)](https://github.com/jcobban/Genealogy/wiki/new-NickName)
