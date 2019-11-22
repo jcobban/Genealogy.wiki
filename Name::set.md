@@ -21,4 +21,4 @@ This is overloaded as follows:
 | 'deathd'   | ignored because this field is no longer in the record. |
  
 
-Next: [class NickName](https://github.com/jcobban/Genealogy/wiki/class-NickName)
+Next: [$name->save($xml)](https://github.com/jcobban/Genealogy/wiki/Name::save)
