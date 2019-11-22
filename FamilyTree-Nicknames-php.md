@@ -2,7 +2,7 @@ Up: [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Famil
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/FamilyTree/Nicknames.php)
 
-This script implements the interface for administering the table of alternate given names which is used to interpret the text in input fields which represent given names.  This script is invoked by `method='get'` for initial display of a portion of the table.  It is re-invoked by `method='post'` if the user makes adds or changes nickname records.
+This script implements the interface for administering the table of alternate given names which is used to interpret the text in input fields which represent given names.  This script is invoked by `method='get'` for initial display of a portion of the table.  It is re-invoked by `method='post'` if the user adds or changes [Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname) records.
 
 When invoked by `method='get'` it supports the following parameters.
 
