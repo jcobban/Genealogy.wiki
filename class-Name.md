@@ -38,7 +38,7 @@ This class defines the following constants which indicate the purpose to which t
 | Name::NAME_SURNAME_FIRST  | name_surname_first   | 2 |
 | Name::NAME_INCLUDE_LOCS   | name_include_locs    | 4 |
 
-The design of this table in the original implementation was not compliant with 2rd Normal Form for relational databases in that the information was replicated in the Persons (tblIR), and Families (tblMR) tables and the values needed to be synchronized across changes. The only values of GivenName and Surname for an individual that are now guaranteed to be maintained are those in this table.
+The design of this table in the original implementation was not compliant with 3rd Normal Form for relational databases in that the information was replicated in the Persons (tblIR), and Families (tblMR) tables and the values needed to be synchronized across changes. The only values of GivenName and Surname for an individual that are now guaranteed to be maintained are those in this table.
 
 Furthermore this table contained two unique keys for identifying the associated record in the Surnames (tblNR) table.  The redundant field IDNR is deprecated, is no longer guaranteed to be maintained, and is hidden from external view.
 
