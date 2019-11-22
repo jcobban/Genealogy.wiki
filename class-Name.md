@@ -22,9 +22,9 @@ This record presents the following fields:
 | '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or integer -1, 0, or positive.  The fieldname must be enclosed in backticks to prevent conflict with the `ORDER BY` clause.  This is also one reason why a more intuitive synonym is defined. | 'type'  |
 | 'marriednamecreatedby'| married name created by | 'createdby'  |
 | 'birthsd'             | birthsd               |   |
-| 'preferredaka'        | preferred aka         |   |
+| 'preferredaka'        | 1 if this is the preferred "also known as" name. |   |
 | 'akanote'             | notes                 | 'namenote', 'notes'  |
-| 'idmr'                | the unique numeric key of the associated instance of Family.  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'mariednamemaridid'  |
+| 'idmr'                | the unique numeric key of the associated instance of Family.  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'marriednamemaridid'  |
 | 'treename'            | treename              |   |
 
 ## Constants
