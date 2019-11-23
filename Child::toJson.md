@@ -46,5 +46,5 @@ For example:
 
 ```
 
-Next: [$child->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Child::toJson)
+Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
 
