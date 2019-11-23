@@ -24,7 +24,7 @@ This method is customized to interpret the following fields:
 | ``parsealnote``  | moved to Event |
 
 
-This returns the document as a string.
+This returns the document as a string.  If there is an LDS Sealed to Parents event for this child then it is displayed by calling `Event::toJson`.
 
 For example:
 
