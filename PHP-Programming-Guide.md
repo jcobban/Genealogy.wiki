@@ -15,13 +15,15 @@ In order that all of the pages on the Genealogy site have a similar appearance t
         {		    // act on specific parameters
             case 'lang':
     	    {
-    		$lang	= FtTemplate::valiateLang($value);
+    		$lang	= FtTemplate::validateLang($value);
     	        break;
     	    }               // language
             // check other parameters ... 
         }		    // act on specific parameters
     }			    // loop through all parameters
 ```
+Collecting the parameters in this way provides a number of advantages over referencing the elements of `$_GET` or `$_POST` directly.  For example this method ignores the case of the attribute identifier.
+
 Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template for the application.  If the language code is not supported by a matching template then a language specific message to that effect is presented when the page is displayed by the template engine.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated except to ignore values that are less than 2 characters long and make the language code portion of the value lower case.  
 
 All scripts invoke this common template by creating an instance of `class \Genealogy\FtTemplate`:
@@ -32,7 +34,7 @@ or
 ```php
  $template	        = new FtTemplate("PageName$option$lang.html");
 ```
-Where "PageName" is the name of the application specific template.  A common reason for inserting a $option into the requested file name is to choose a different layout for users who are authorized to update the information on the page.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application and support that applications implementation of localization.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
+Where "PageName" is the name of the application specific template.  A common reason for inserting a `$option` into the requested file name is to choose a different layout for users who are authorized to update the information on the page.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application and support that application's implementation of localization.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
 
 The language code is used by `class FtTemplate` to load a template `"tranTab$lang.html"` containing a number of localization translations.  In particular this localization template contains a table `'tranTab'` which contains translations of common phrases used by the Genealogy application into the target language.
 
@@ -44,17 +46,17 @@ The language code is used by `class FtTemplate` to load a template `"tranTab$lan
  $after                 = $t['after'];            // the word 'after' in the requested language
 ```
 
-The header section displayed for the site can be customized in the base template. The distributed version has three columns:
-1. The left column displays a menu button, commonly called a "hamburger" button, which looks like a stack of three thick lines.
+The header section displayed for the site can be customized in the base template "`page$lang.html`". The distributed version has multiple columns:
+1. The left column displays a main menu button, commonly called a "hamburger" button, which looks like a stack of three thick lines.
 2. The next column is reserved for advertising.
 3. If there is sufficient room then social media links are displayed.
 3. The right hand column displays the logo of the site.  
 
 ![Common Page Header Appearance](https://www.jamescobban.net/Images/PageHeaderNew.png)
 
-The main section is displayed using style `div.body`.  The page script fills this with page-specific content by identifying the application layout for the requested language through the filename passed to `new FtTemplate`.
+The main section of each page is displayed using style `div.body`.  The page script fills this with page-specific content by identifying the application layout for the requested language through the filename passed to `new FtTemplate`.
 
-`class \Genealogy\FtTemplate` attempts to locate the language specific version of the application layout template. If there is no language specific version this code selects the default English language version and apologizes for the lack of specific support using a message from the [Language]((https://github.com/jcobban/Genealogy/wiki/class-Language)) record for the requested language.   On November 22, 2018 there were 12 languages with language specific apology text.  The code works even if the requested language code is not defined by the ISO standard.  The content of the Languages table is managed by page [LanguagesEdit.php](https://www.jamescobban.net/Canada/LanguagesEdit.php) where the text of the language specific apology can be altered by authorized subscribers.
+`class \Genealogy\FtTemplate` attempts to locate the language specific version of the application layout template. If there is no language specific version this code selects the English language version and apologizes for the lack of specific support using a message from the [Language]((https://github.com/jcobban/Genealogy/wiki/class-Language)) record for the requested language.   On November 22, 2018 there were 12 languages with language specific apology text.  The code works even if the requested language code is not defined by the ISO standard.  The content of the Languages table is managed by page [LanguagesEdit.php](https://www.jamescobban.net/Canada/LanguagesEdit.php) where the text of the language specific apology can be altered by authorized subscribers.
 
 ![Apology for not supporting Polish](https://www.jamescobban.net/Images/PolishApology.png)
 
