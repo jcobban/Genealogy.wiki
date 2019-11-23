@@ -2,7 +2,7 @@
 
 Up: [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
 
-This method creates an [JavaScript Object Notation)](http://www.json.org/) document.  This document contains a row for each field in the associated database record whose key is the name of the field, and whose value is the textual value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated JSON document as a string.
+This method creates a [JavaScript Object Notation)](http://www.json.org/) document.  This document contains a row for each field in the associated database record whose key is the name of the field, and whose value is the textual value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated JSON document as a string.
 
 | parameter | description |
 | --------- | ----------- |
