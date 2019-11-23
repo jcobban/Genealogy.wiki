@@ -2,7 +2,7 @@
 
 Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 
-This factory method returns an instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) or `null`.  The `Event` contains information about the endowment sacrament of the Church of Latter Day Saints.  It has one optional parameter: 
+This factory method returns an instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) or `null`.  Formerly this information was kept in the `Person` record, but that violated 3rd Normal Form (3NF).  The `Event` contains information about the endowment sacrament of the Church of Latter Day Saints.  It has one optional parameter: 
 
 | parameter | description |
 | --------- | ----------- |
