@@ -10,4 +10,4 @@ This factory method returns an instance of [class Event](https://github.com/jcob
 
 
 
-Next: [$person->getInitiatoryEvent($create)](https://github.com/jcobban/Genealogy/wiki/Person::getEvent)
+Next: [$person->getInitiatoryEvent($create)](https://github.com/jcobban/Genealogy/wiki/Person::getInitiatoryEvent)
