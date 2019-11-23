@@ -11,4 +11,4 @@ print $name->getName(Name::NAME_INCLUDE_DATES);
 print "surname=" . $name->get('surname');
 ```
 
-Next: [$person->setPriName($fieldPerson)](https://github.com/jcobban/Genealogy/wiki/Person::setPriName)
+Next: [$person->getName($options)](https://github.com/jcobban/Genealogy/wiki/Person::getName)
