@@ -2,6 +2,16 @@
 
 Up: [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
 
-This method returns an instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) describing the  sealing of a child to his/her parents by the Church of Latter Day Saints.  If the sealed event has not been previously recorded, or is described in the obsolete implementation by fields within the record in table `tblCR`, then the `'ider'` field of this instance of Event is zero.  In this case if the contents of the Event are altered then `$event->save()` creates a new record in table `tblER` and sets the obsolete fields to their default values. 
+# $person->getEndowEvent($create)
+
+Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+
+This factory method returns an instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) or `null`.  Formerly this information was kept in the `Child` record, but that violated 3rd Normal Form (3NF).  The `Event` contains information about the sealed to parents sacrament of the Church of Latter Day Saints.  It has one optional parameter: 
+
+| parameter | description |
+| --------- | ----------- |
+| $create   | If this is `boolean true` this method returns an `Event` even if there is no recorded information about the LDS sealed to parents sacrament of the Person. If the parameter is omitted or is not `boolean true` the method returns `null` if there is no information about the event. |
+
+
 
 Next: [$child->clearEvent($type)](https://github.com/jcobban/Genealogy/wiki/Child::clearEvent)
