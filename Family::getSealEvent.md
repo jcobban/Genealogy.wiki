@@ -2,7 +2,7 @@
 
 Up: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
 
-This method obtains information about the LDS Sealed to Partner [Event](https://github.com/jcobban/Genealogy/wiki/class-Event).
+This factory method obtains information about the LDS Sealed to Partner [Event](https://github.com/jcobban/Genealogy/wiki/class-Event).
 
 This method has one parameter:
 
@@ -12,7 +12,7 @@ This method has one parameter:
 
 This returns an instance of `class Event` or `null` if there is no existing Sealed Event and the parameter is not true.
 
-The original database design did not conform to 3rd Normal Form in that information about a marriage event could be defined either fields in the instance of `class Family` or in an instance of `class Event` which referred to the instance of `class Family`.
+The original database design did not conform to 3rd Normal Form in that information about a marriage event could be defined either by multiple fields in the instance of `class Family` or in an instance of `class Event` which referred to the instance of `class Family`.
 
 
 Next: [$family->getMarEndEvent($create)](https://github.com/jcobban/Genealogy/wiki/Family::getMarEndEvent)
