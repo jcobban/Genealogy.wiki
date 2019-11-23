@@ -52,7 +52,6 @@ This class defines the following constants which indicate the purpose to which t
 * [new Person($parms)](https://github.com/jcobban/Genealogy/wiki/new-Person)
 * [Person::getPerson($idir)](https://github.com/jcobban/Genealogy/wiki/Person::getPerson)
 * [$person->getPriName()](https://github.com/jcobban/Genealogy/wiki/Person::getPriName)
-* [$person->setPriName($name)](https://github.com/jcobban/Genealogy/wiki/Person::setPriName)
 * [$person->getName($options)](https://github.com/jcobban/Genealogy/wiki/Person::getName)
 * [$person->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Person::get)
 * [$person->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Person::set)
