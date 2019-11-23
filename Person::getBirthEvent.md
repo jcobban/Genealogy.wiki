@@ -6,7 +6,7 @@ This factory method returns an instance of [class Event](https://github.com/jcob
 
 | parameter | description |
 | --------- | ----------- |
-| $create   | If this is `boolean true` this method returns an `Event` even if there is no recorded information about the birth of the Person. |
+| $create   | If this is `boolean true` this method returns an `Event` even if there is no recorded information about the birth of the Person.  If the parameter is omitted or is not `boolean true` the method returns `null` if there is no information about the event. |
 
 
 
