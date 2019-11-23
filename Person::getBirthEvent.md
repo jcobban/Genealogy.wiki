@@ -1,0 +1,13 @@
+# $person->getBirthEvent($create)
+
+Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+
+This factory method returns an instance of [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event) or `null`.  The `Event` contains information about the birth of the `Person`.  It has one optional parameter: 
+
+| parameter | description |
+| --------- | ----------- |
+| $create   | If this is `boolean true` this method returns an `Event` even if there is no recorded information about the birth of the Person. |
+
+
+
+Next: [$person->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Person::set)
