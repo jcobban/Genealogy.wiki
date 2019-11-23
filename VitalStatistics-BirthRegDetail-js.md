@@ -1,4 +1,4 @@
-Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/VitalStatistics-Implementation)
+Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-Implementation)
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/Canada/BirthRegDetail.js)
 
