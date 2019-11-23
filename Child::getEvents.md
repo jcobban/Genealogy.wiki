@@ -17,4 +17,4 @@ foreach($events as $ider => $event)
 }
 ```
 
-Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
+Next: [$child->toXml($top, $print)](https://github.com/jcobban/Genealogy/wiki/Child::toXml)
