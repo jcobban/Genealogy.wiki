@@ -10,4 +10,4 @@ This factory method returns an instance of [class Event](https://github.com/jcob
 
 
 
-Next: [$person->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Person::set)
+Next: [$person->getChristeningEvent($create)](https://github.com/jcobban/Genealogy/wiki/Person::getChristeningEvent)
