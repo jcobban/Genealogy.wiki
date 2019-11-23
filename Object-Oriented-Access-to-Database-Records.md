@@ -17,7 +17,7 @@ The family tree database functionality uses the following tables:
 | tblET | Event Type Names | Does not support i18n | 
 | tblHB | Bookmarks | | 
 | tblHL | History List | | 
-| tblHR | Database Specific Settings (Header) | [Header](https://github.com/jcobban/Genealogy/wiki/class-Header) | 
+| tblHR | Database Global Services | [FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree) | 
 | tblIR | Individuals | [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) | 
 | tblLR | Locations | [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) | 
 | tblMR | Marriages | [Family](https://github.com/jcobban/Genealogy/wiki/class-Family) | 
@@ -99,6 +99,7 @@ For these reasons this implementation has two features:
 2. Wherever the unique key of a class instance is passed as a parameter to a constructor and the invoking script already has an instance for that key it passes that instance in place of the key.  The invoked constructor then can simply save the reference and return it from a factory method. 
 
 ## Table of Contents
+* [class FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree)
 * [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
 * [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 * [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
@@ -134,7 +135,6 @@ For these reasons this implementation has two features:
 * [class FieldComment](https://github.com/jcobban/Genealogy/wiki/class-FieldComment)
 * [class GraveStone](https://github.com/jcobban/Genealogy/wiki/class-GraveStone)
 * [class Language](https://github.com/jcobban/Genealogy/wiki/class-Language)
-* [class LegacyHeader](https://github.com/jcobban/Genealogy/wiki/class-LegacyHeader)
 * [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
 * [class Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage)
 * [class MarriageParticipant](https://github.com/jcobban/Genealogy/wiki/class-MarriageParticipant)
