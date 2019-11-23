@@ -2,7 +2,7 @@
 
 Up: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
 
-This method is used to create a new instance of [`class Event`](https://github.com/jcobban/Genealogy/wiki/class-Event) associated with this instance of `Family`.
+This factory method is used to associate a new instance of [`class Event`](https://github.com/jcobban/Genealogy/wiki/class-Event) associated with this instance of `Family`.
 
 It has one optional parameter:
 
