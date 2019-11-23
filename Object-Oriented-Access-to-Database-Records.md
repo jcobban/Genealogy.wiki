@@ -85,6 +85,19 @@ Access to these tables by PHP web page generation scripts is normally through cl
 
 To represent sets of Records for the purpose of generating reports, updating multiple records, and deleting multiple records, the [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet) is defined.
 
+## Lessons Learned
+
+One of the lessons I learned while developing this project was that constructors introduce a number of risks.
+
+Firstly if the only way for a script to obtain class instances is through a constructor and the script invokes other scripts you will end up with multiple objects which all represent the same table record.  This is both inefficient, since the table record is read multiple times, and introduces potential problems since changes made to one copy of the instance are not reflected in the other copies.
+
+I learned to never invoke a constructor for a related class from within a constructor as this almost always led to an infinite recursion loop.  The issue is that many classes contain references to instances of other classes.  For example the class Person contains references to instances of Name, Family, Child, and Event.  But in turn each of those classes contain references back to instances of Person.
+
+For these reasons this implementation has two features:
+
+1. Whenever possible use a factory method to obtain an instance of a class.  The factory uses a constructor only if that is the only way to obtain the instance.  If there is already an instance which matches the signature then that existing instance is returned.
+2. Wherever the unique key of a class instance is passed as a parameter to a constructor and the invoking script already has an instance for that key it passes that instance in place of the key.  The invoked constructor then can simply save the reference and return it from a factory method. 
+
 ## Table of Contents
 * [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
 * [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
