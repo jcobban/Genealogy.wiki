@@ -14,7 +14,7 @@ This method is customized to interpret the following fields:
 
 | fieldname        | display as           |
 | ---------------- | -------------------- |
-| ``cpdadprivate`` | a flag field interpreted as a letter 'M' or 'F'. |
+| ``cpdadprivate`` | a flag field interpreted as a letter 'Y' or 'N' or as null. |
 | ``cpmomprivate`` | a flag field interpreted as a letter 'Y' or 'N' or as null. |
 | ``prefchild``    | a flag field interpreted as a letter 'Y' or 'N' or as null. |
 | ``parseald``     | moved to Event |
