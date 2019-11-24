@@ -68,6 +68,14 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new FamilyTree()](https://github.com/jcobban/Genealogy/wiki/new-FamilyTree)
+* [$tree->getPerson($idir)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getPerson)
+* [$tree->getLocation($idlr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getLocation)
+* [$tree->getFamily($idmr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getFamily)
+* [$tree->getEvent($ider)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getEvent)
+* [$tree->getTemple($idtr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getTemple)
+* [$tree->getAddress($idar)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getAddress)
+* [$tree->getSource($idsr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getSource)
+* [$tree->getCitation($idsx)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getCitation)
 * [$tree->get($item)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::get)
 * [foreach($tree as $item => $setting)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::foreach)
 
