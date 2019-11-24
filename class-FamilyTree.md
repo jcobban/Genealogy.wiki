@@ -3,7 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/FamilyTree.inc)
 
-This class represents the top level functionality of the Family Tree.  Only a single instance of this class is created in the common initialization code and assigned to the global variable `$tree`.  Its primary purpose is to provide a set of factory methods for obtaining existing instances of classes derived from class Record in such a way as to avoid creating duplicate instances.
+This class represents the top level functionality of the Family Tree.  Only a single instance of this class is created in the common initialization code and assigned to the global variable `$tree`.  Its primary purpose is to provide a set of factory methods for obtaining existing instances of classes derived from `class Record` in such a way as to avoid creating duplicate instances.
 
 It also provides access to the global settings table defined by Legacy Family Tree, although that table is not used by this application.  The contents are:
 
