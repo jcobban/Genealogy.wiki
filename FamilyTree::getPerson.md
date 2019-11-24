@@ -16,4 +16,4 @@ This has two advantages:
 2. If all parts of the application use `$tree->getPerson($idir)` then all parts of the application will be using the same copy of the object and all changes made by any part of the application will be reflected when the instance is saved.
 
 
-Next: [$tree->getLocation()](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getLocation)
+Next: [$tree->getLocation($idlr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getLocation)
