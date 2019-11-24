@@ -8,7 +8,7 @@ This is a factory method to get an instance of [class Person](https://github.com
 | --------- | ----------- |
 | $idir     | the value of field `'idir'` |
 
-This returns a shared instance of `class Person` which is identified by the value of `'idir'`.  This differs from `new Person(array('idir' => $idir))` in that if the current application process has previously created an instance of `class Person` for that value of `'idir'`, either by calling `$tree->getPerson($idir)` or by `new Person(array('idir' => $idir))` then `$tree->getPerson($idir)` returns that existing instance rather than creating a new instance.
+This returns a shared instance of `class Person` which is identified by the value of `'idir'`.  This differs from `new Person(array('idir' => $idir))` in that if the current application process has previously created an instance of `class Person` for that value of `'idir'`, either by calling `$tree->getPerson($idir) then `$tree->getPerson($idir)` returns that existing instance rather than creating a new instance.
 
 This has two advantages:
 
