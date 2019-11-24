@@ -1,0 +1,13 @@
+# $header->get($item)
+
+Up: [class FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree)
+
+This method returns the setting value associated with a particular item identifier.   It takes one parameter:
+
+| parameter | description |
+| --------- | ----------- |
+| $item     | the string identifier of the item whose setting value is to be returned. |
+
+
+Next: [foreach($tree as $item => $setting)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::foreach)
+
