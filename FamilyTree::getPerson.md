@@ -1,4 +1,4 @@
-# FamilyTree::getPerson($idir)
+# $tree->getPerson($idir)
 
 Up: [class FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree)
 
