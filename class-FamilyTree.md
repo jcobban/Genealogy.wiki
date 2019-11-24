@@ -68,7 +68,7 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new FamilyTree()](https://github.com/jcobban/Genealogy/wiki/new-FamilyTree)
-* [$tree->get($item)](https://github.com/jcobban/Genealogy/wiki/LegacyHeader::get)
+* [$tree->get($item)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::get)
 * [foreach($tree as $item => $setting)](https://github.com/jcobban/Genealogy/wiki/LegacyHeader::foreach)
 
 Next: [new FamilyTree()](https://github.com/jcobban/Genealogy/wiki/new-FamilyTree)
