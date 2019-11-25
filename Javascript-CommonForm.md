@@ -31,5 +31,18 @@ These methods are implemented in [CommonForm.js](https://github.com/jcobban/Gene
 * [function checkAge()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkAgee)
 * [function checkNumeric()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkNumeric)
 * [function checkURL()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkURL)
+* [function getNumeric(number)](https://github.com/jcobban/Genealogy/wiki/Javascript-getNumeric)
+* [function getSortDate(date)](https://github.com/jcobban/Genealogy/wiki/Javascript-getSortDate)
+* [function tableKeyDown(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-tableKeyDown)
+* [function numericKeyDown(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-numericKeyDown)
+* [function columnClick(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-columnClick)
+* [function columnWiden(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-columnWiden)
+* [function linkMouseOver(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-linkMouseOver)
+* [function linkMouseOut(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-linkMouseOut)
+
+
+
+
+
 
 Next: [function gotNicknames(obj)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotNicknames)
