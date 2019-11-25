@@ -7,6 +7,6 @@ This script implements the dynamic functionality of the page
 transcription of a population schedule.
 
 
-Next: [Person.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.php)
+Next: [CensusForm.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.php)
 
 
