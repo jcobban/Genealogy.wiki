@@ -2,7 +2,7 @@
 
 Up: [class District](https://github.com/jcobban/Genealogy/wiki/class-District)
 
-This factory method is used to obtain statistical information about the SubDistricts in this District.
+This method is used to obtain statistical information about the SubDistricts in this District.
 
 This returns an array each row of which is an associative array of statistics about an individual SubDistrict.  Each row contains the following fields: 
 
