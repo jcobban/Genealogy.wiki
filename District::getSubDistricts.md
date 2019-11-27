@@ -13,4 +13,4 @@ foreach($subDistricts as $subDistrict)
     ...
 }
 ```
-Next: [$district->getPrevDistrict()](https://github.com/jcobban/Genealogy/wiki/District::getPrevDistrict)
+Next: [$district->getPrevStatistics()](https://github.com/jcobban/Genealogy/wiki/District::getStatistics)
