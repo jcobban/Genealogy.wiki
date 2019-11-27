@@ -11,7 +11,7 @@ This returns an array each row of which is an associative array of statistics ab
 | ir            | sequential row number  |
 | sd_distid     | district id  |
 | sd_id         | sub-district id  |
-| sd_div        | division name  |
+| sd_div        | division id  |
 | sd_name       | sub-district name  |
 | sd_population	| population |
 | namecount     | number of rows with name filled in  |
