@@ -11,15 +11,15 @@ This record presents the following fields:
 
 | name              | description   | synonyms |
 | ----------------- | ------------- | -------- |
-| 'd_census'        | census        | 'census','censusid'       |
-| 'd_id'            | id            | 'id','distid','district'  |
-| 'd_name'          | name          | 'name'                    |
-| 'd_nom'           | nom           | 'nom'                     |
-| 'd_province'      | province      | 'province','prov','provcode' |
-| 'd_population'    | population    | 'population'              |
-| 'd_transcribed'   | transcribed   | 'transcribed'             |
+| 'd_census'        | census identifier      | 'census','censusid'       |
+| 'd_id'            | numeric identifier     | 'id','distid','district'  |
+| 'd_name'          | district name          | 'name'                    |
+| 'd_nom'           | nom de la district     | 'nom'                     |
+| 'd_province'      | province code          | 'province','prov','provcode' |
+| 'd_population'    | population of district | 'population'              |
+| 'd_transcribed'   | number of lines transcribed   | 'transcribed'             |
 | 'd_sdcount'       | count of sub-districts | 'sdcount'        |
-| 'd_fcount'        | count of frames | 'fcount'                |
+| 'd_fcount'        | count of image frames  | 'fcount'                |
 
 The last two fields are filled in by the constructor from information in the SubDistricts table.
 
