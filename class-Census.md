@@ -10,7 +10,7 @@ This record presents the following fields:
 | ----------- | ----------- | -------- |
 | 'censusid'  | the unique string identifier of the census. The last 4 characters are the official enumeration year and the prefix is usually the ISO country code, see [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country), or the domain id, see [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) , for the census.| 'id' or 'code' |
 | 'name'  | A descriptive name of the census.  For example “1881 Census of Canada”. | |
-| 'countrycode'  | The ISO country code of the country where the census was collected.  Synonyms are 'cc' or 'country'.  This is available even for censuses of individual states within the country. | |
+| 'countrycode'  | The ISO country code of the country where the census was collected.  This is available even for censuses of individual states within the country. | 'cc' or 'country'  |
 | 'province'  | A 2-character abbreviation for the state or province for censuses of individual states or provinces.  This is null for national censuses.  | 'state' |
 | 'year'  | Official year of the enumeration.  For example the 1851 census of Canada West was delayed by a year until 1852 so that it could be organized based upon the counties that only started to function in 1852. | |
 | 'linesperpage'  | The number of individuals (or families) normally recorded on each enumeration form for the population census. | |
