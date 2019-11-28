@@ -5,6 +5,7 @@ Up: [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Imp
 This script displays every field from a row of any census in tabular form.
 
 Parameters (passed by method=get):
+
 | Name          | Description   |
 | ------------- | ------------- |
 | Census        | 2 character country code plus 4 digit year      |
@@ -16,7 +17,9 @@ Parameters (passed by method=get):
 | Line		| line number within the page	|
 
 
-The parameter values should be such as to only return a single line from the census database.								
+The parameter values should be such as to only return a single line from the census database.	
+
+![Example of Census Details Display](https://www.jamescobban.net/Images/CensusDetailsExample.png)							
 
 Next: [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
 
