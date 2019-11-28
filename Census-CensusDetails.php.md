@@ -18,5 +18,5 @@ Parameters (passed by method=get):
 
 The parameter values should be such as to only return a single line from the census database.								
 
-Next: [PageUpdate.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
+Next: [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
 
