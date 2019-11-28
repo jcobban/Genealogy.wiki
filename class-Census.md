@@ -27,6 +27,8 @@ These records are maintained by the [Census Administration Page](https://www.jam
 ### Table of Contents
 * [new Census($parms)](https://github.com/jcobban/Genealogy/wiki/new-Census)
 * [$census->getName()](https://github.com/jcobban/Genealogy/wiki/Census::getName)
+* [$census->getCountry()](https://github.com/jcobban/Genealogy/wiki/Census::getCountry)
+* [$census->getDomain()](https://github.com/jcobban/Genealogy/wiki/Census::getDomain)
 * [$census->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Census::get)
 * [$census->getStats()](https://github.com/jcobban/Genealogy/wiki/Census::getStats)
 
