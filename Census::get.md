@@ -16,7 +16,7 @@ It overloads the base implementation as follows:
 | 'idsr'        | returns 1, the key of the empty Source, if the field is `null`. |
 | 'cc'          | returns ISO country code which is the value of ``partof`` if that is defined or else the first two characters of the census identifier. | 
 | 'countrycode' | returns ISO country code which is the value of ``partof`` if that is defined or else the first two characters of the census identifier. | 
-| 'province'    | for a census of an individual state, province, or colony within a federal state this returns the identifier portion of the census identifier.  Otherwise it returns `null`.  For example for the census 'CW1851' this is 'CW', for the census 'USMI1890' this is 'MI', for the census 'CA1881' this is null. |
+| 'province'    | for a census of an individual state, province, or colony within a federal state this returns the identifier portion of the census identifier.  Otherwise it returns `null`.  For example for the census 'CW1851' this is 'CW', for the census 'USMI1890' this is 'MI', for the census 'CA1881' this is null. See [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2). |
 | 'year'        | returns the enumeration year portion of the census identifier as an integer. |
 | 'table'       | returns the SQL table name that contains the transcription of this census. |
 
