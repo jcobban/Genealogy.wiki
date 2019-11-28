@@ -2,8 +2,8 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 
 The transcription and searching of census records is implemented using a set of scripts which access the database only through the object encapsulation services.
 
-* [CensusDetails.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusDetails-php)
-* [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm-js)
+* [CensusDetails.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusDetails.php)
+* [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
 * [CensusForm.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm-php)
 * [CensusFormPopupsEnglish.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusFormPopupsEnglish-php)
 * [CensusGetDistricts.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistricts-php)
