@@ -2,6 +2,6 @@
 
 Up: [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)
 
-This method returns the instance of [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country) identified by the country code portion of the domain identifier.
+This factory method returns the instance of [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country) identified by the country code portion of the domain identifier.
 
 Next: [class DomainSet](https://github.com/jcobban/Genealogy/wiki/class-DomainSet)
