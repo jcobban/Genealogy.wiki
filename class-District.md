@@ -32,6 +32,7 @@ The last two fields are filled in by the constructor from information in the Sub
 * [$district->getPrev()](https://github.com/jcobban/Genealogy/wiki/District::getPrev)
 * [$district->getNext()](https://github.com/jcobban/Genealogy/wiki/District::getNext)
 * [$district->getCensus()](https://github.com/jcobban/Genealogy/wiki/District::getCensus)
+* [$district->getDomain($lang)](https://github.com/jcobban/Genealogy/wiki/District::getDomain)
 * [$district->getSubDistricts()](https://github.com/jcobban/Genealogy/wiki/District::getSubDistricts)
 * [$district->getStatistics()](https://github.com/jcobban/Genealogy/wiki/District::getStatistics)
 * [$district->getPrevDistrict()](https://github.com/jcobban/Genealogy/wiki/District::getPrevDistrict)
