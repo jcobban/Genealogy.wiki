@@ -12,6 +12,7 @@ It returns an array of statistics where each row of the array is an associative 
 | 'namecount'	   | number of lines with given name    |
 | 'agecount'	   | number of lines with age		|
 | 'idircount'	   | number of lines with IDIR		|
+| 'pt_population'  | number of non-blank lines in original |
 | 'pt_transcriber' | name of transcriber		|
 | 'pt_proofreader' | name of proofreader		|
 
