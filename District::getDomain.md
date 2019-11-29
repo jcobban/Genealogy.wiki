@@ -6,7 +6,7 @@ This factory method returns the instance of [class Domain](https://github.com/jc
 
 | parameter | description  |
 | --------- | ------------ |
-| $lang     | a [BCP 47](https://tools.ietf.org/html/bcp47) localization identifier.  The default is 'en' for generic English. |
+| $lang     | a [BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) localization identifier.  The default is 'en' for generic English. |
 
 Next: [$district->getSubDistricts()](https://github.com/jcobban/Genealogy/wiki/District::getSubDistricts)
 
