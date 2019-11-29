@@ -15,4 +15,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
+Next: [$lineset->getDistrict()](https://github.com/jcobban/Genealogy/wiki/CensusSet::getDistrict)
