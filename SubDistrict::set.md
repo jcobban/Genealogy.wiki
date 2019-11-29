@@ -21,4 +21,4 @@ It overloads the base implementation as follows:
 
 This method returns the former value of the field. If the field normally contains a string but its value is `null` the method returns an empty string.  This method returns `null` if the field name does not correspond to any field in the record, and generates a warning message if debugging is enabled.
 
-Next: [$subdistrict->getDefaultImage($page)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getDefaultImage)
+Next: [$subdistrict->getCensus()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getCensus)
