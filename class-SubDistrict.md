@@ -36,8 +36,6 @@ The last three fields are obtained from the associated instance of [`class Distr
 * [new SubDistrict($parms)](https://github.com/jcobban/Genealogy/wiki/new-SubDistrict)
 * [$subdistrict->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::get)
 * [$subdistrict->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::set)
-* [$subdistrict->save($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::delete)
-* [$subdistrict->delete($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::save)
 * [$subdistrict->getDefaultImage($page)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getDefaultImage)
 * [$subdistrict->getPrevSearch()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPrevSearch)
 * [$subdistrict->getPrevSD()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPrevSD)
@@ -45,8 +43,12 @@ The last three fields are obtained from the associated instance of [`class Distr
 * [$subdistrict->getNextSearch()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getNextSearch)
 * [$subdistrict->getNextSD()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getNextSD)
 * [$subdistrict->getNextDiv()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getNextDiv)
-* [$subdistrict->getPages()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPages)
+* [$subdistrict->getCensus()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getCensus)
 * [$subdistrict->getDistrict()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getDistrict)
+* [$subdistrict->getPage()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPage)
+* [$subdistrict->getPages()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPages)
+* [$subdistrict->save($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::delete)
+* [$subdistrict->delete($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::save)
 
 
 Next: [new SubDistrict($parms)](https://github.com/jcobban/Genealogy/wiki/new-SubDistrict)
