@@ -18,4 +18,4 @@ It returns an array of statistics where each row of the array is an associative 
 
 This array contains a row for every page within the enumeration division, including rows for which 'namecount', 'agecount', and 'idircount' are all zero because no records are transcribed for that page.
 
-Next: [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
+Next: [$subdistrict->save($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::save)
