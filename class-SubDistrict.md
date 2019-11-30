@@ -27,9 +27,9 @@ This record presents the following fields:
 | 'sd_framect'		| frame count             | 'framect' |
 | 'sd_bypage'		| page increment          | 'bypage' |
 | 'sd_remarks'		| remarks                 | 'remarks' |
-| 'd_name'              | name                    |          |
-| 'd_nom'               | nom                     |          |
-| 'd_province'          | province                |          |
+| 'd_name'              | name of the District in English |          |
+| 'd_nom'               | name of the District in French  |          |
+| 'd_province'          | province code           |          |
 
 The last three fields are obtained from the associated instance of [`class District`](https://github.com/jcobban/Genealogy/wiki/class-District).
 ### Table of Contents
