@@ -4,7 +4,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/SubDistrict.inc)
 
-This class is derived from [`Record`](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the SubDistricts table (SubDistricts).  Each entry in this table contains the description of an enumeration SubDistrict in a Census of Canada.
+This class is derived from [`Record`](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the SubDistricts table (SubDistricts).  Each entry in this table contains the description of an enumeration division in a Census of Canada.
 
 ## Fields
 This record presents the following fields:
