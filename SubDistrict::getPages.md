@@ -11,4 +11,4 @@ foreach($pages as $pagenum => $page)
     ...
 }
 ```
-Next: [$subdistrict->addEvent($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::addEvent)
+Next: [$subdistrict->getStatistics()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getStatistics)
