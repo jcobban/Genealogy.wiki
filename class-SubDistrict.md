@@ -49,6 +49,7 @@ The last three fields are obtained from the associated instance of [`class Distr
 * [$subdistrict->getNextDiv()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getNextDiv)
 * [$subdistrict->getNextSubDist()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getNextSubDist)
 * [$subdistrict->getPages()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPages)
+* [$subdistrict->getStatistics()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getStatistics)
 * [$subdistrict->save($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::delete)
 * [$subdistrict->delete($xml)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::save)
 
