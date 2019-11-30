@@ -10,4 +10,4 @@ This method calculates the most probable image URL on the Library and Archives o
 
 This value is validated that it lies between the minimum and maximum page numbers for the `SubDistrict` and the case of the pre-Confederation censuses in which sometimes the page numbers increment by 2 each time so that the page number must be odd.  If the page number is invalid the method returns an empty string.
 
-Next: [$subdistrict->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::set)
+Next: [$subdistrict->getPage($page)](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPage)
