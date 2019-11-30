@@ -8,7 +8,7 @@ This factory method returns the instance of [class Page](https://github.com/jcob
 | --------- | ----------- |
 | `$page`   | the identifier of a page within this enumeration division which evaluates to an integer value. |
 
-If the value of `$page` is valid for this enumeration division this method returns an instance of class Page, otherwise it returns `null` and adds a warning message to the output.
+If the value of `$page` is valid for this enumeration division this method returns an instance of class `Page`, otherwise it returns `null` and adds a warning message to the output.
 
 Next: [$subdistrict->getPrevSearch()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPrevSearch)
 
