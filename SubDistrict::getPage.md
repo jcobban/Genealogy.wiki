@@ -10,5 +10,5 @@ This factory method returns the instance of [class Page](https://github.com/jcob
 
 If the value of `$page` is valid for this enumeration division this method returns an instance of class Page, otherwise it returns `null` and adds a warning message to the output.
 
-Next: [$subdistrict->getDistrict()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getDistrict)
+Next: [$subdistrict->getPrevSearch()](https://github.com/jcobban/Genealogy/wiki/SubDistrict::getPrevSearch)
 
