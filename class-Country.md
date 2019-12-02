@@ -11,7 +11,7 @@ This record presents the following fields:
 | -------------- | ------------- | -------- |
 | 'code'         | [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) code          | 'cc' |
 | 'name'         | name          | |
-| 'dialingcode'  | E.164 international dialing code | |
+| 'dialingcode'  | [E.164](https://en.wikipedia.org/wiki/List_of_country_calling_codes) international dialing code | |
 | 'currency'     | ISO 4217 currency code | |
 
 These records are maintained by [Country Table Update](https://www.jamescobban.net/Canada/CountriesEdit.php?lang=en).
