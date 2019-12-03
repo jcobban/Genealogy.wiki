@@ -15,7 +15,7 @@ This script displays a menu of services, if possible customized to the requested
 This page will typically have links invoking site services such as:
 
 * [Nominal Index of Individuals](https://github.com/jcobban/Genealogy/wiki/FamilyTree-nominalIndex.php)
-* [Administration Services](https://github.com/jcobban/Genealogy/wiki/TopLevel-genServices.php)
+* [Family Tree Administration Services](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Services.php)
 * [List of Supported Countries](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountriesEdit.php)
 * [Links to individual Countries](https://github.com/jcobban/Genealogy/wiki/TopLevel-genContry.php)
 * [Link to Video Tutorials](https://github.com/jcobban/Genealogy/wiki/TopLevel-videoTutorials.php)
