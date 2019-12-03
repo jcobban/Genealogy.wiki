@@ -26,6 +26,10 @@ When invoked by `method='post'` it supports the following parameters:
 | 'givenname...'    | the possibly altered value of the associated givenname field  |
 | 'gender...'       | 'm' if the given name applies only to males, 'f' if the given name applies only to females, or '' if it is not gender-specific |
 
+This script is usually accessed from the [top level administration services page](https://github.com/jcobban/Genealogy/wiki/TopLevel.Services.php).
+
+To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/Nicknames.php?lang=en).
+
 This script displays a dialog such as:
 
 ![Nicknames Dialog](https://www.jamescobban.net/Images/Nicknames.png)
