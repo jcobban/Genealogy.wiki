@@ -19,9 +19,15 @@ When invoked by `method='post'` it supports the following parameters:
 | 'nohelp'       | if present the User does not wish to see popup help       |
 | 'lang'         | the language selection         |
 
+This script is only available to users who are signed on.  For them it is accessible through the main menu.
+
+![Main Menu with Item to Manage Account](https://www.jamescobban.net/Images/MainMenuExample.png)
+
+For a casual visitor the main menu directs the user to the [Signon dialog](https://github.com/jcobban/Genealogy/wiki/TopLevel-Signon.php), as does attempting to manually invoke this page.
+
 This script displays a dialog such as:
 
-![Account Management Dialog](https://www.jamescobban.net/Images/AccountManagementNew.png)
+![Account Management Dialog](https://www.jamescobban.net/Images/AccountManagement2.png)
 
 Next: [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
 
