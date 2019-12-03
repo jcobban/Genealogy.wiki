@@ -12,7 +12,7 @@ When invoked by `method='get'` it supports the following parameter:
 
 This script displays a menu of services, if possible customized to the requested language. The static information is obtained from a template file `genealogy$lang.html` where  `$lang` is replaced by the IETF BCP 47 localization identifier.  For example the English version of the static information on this page is `genealogyen.html`. On 3 Dec 2019 there are versions for English, French, German, and Spanish.
 
-See the [example on the demonstration site](https://www/jamescobban.net/genealogy.php?lang=en)
+See the [example on the demonstration site](https://www.jamescobban.net/genealogy.php?lang=en)
 
 Next: [getRecordCommon.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordCommon.php)
 
