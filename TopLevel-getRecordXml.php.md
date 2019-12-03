@@ -94,4 +94,5 @@ For example:
 `getRecordXml.php?table=Counties&domain=USMI` displays all counties in Michigan.
 
 `getRecordXml.php?table=Census1881&district=59&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
-Next: [postBlogXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-postBlogXml.php)
+
+Next: [LanguagesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LanguagesEdit.php)
