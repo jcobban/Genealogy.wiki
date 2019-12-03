@@ -8,7 +8,7 @@ When invoked by `method='get'` it supports the following parameters.
 
 | parameter      | description  |
 | -------------- | ------------ |
-| 'idir'         | unique numeric identifier of the Person.   |
+| 'idir'         | unique numeric identifier of the Person, or   |
 | 'userref'      | unique user assigned reference to the Person    |
 | 'lang'         | the language selection         |
 
