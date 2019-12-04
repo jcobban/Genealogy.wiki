@@ -11,7 +11,7 @@ This class defines the following common substitutions:
 | name       | contains                                            |
 | ---------- | --------------------------------------------------- |
 | DEBUG      | 'Y' if debugging is activated, otherwise 'N'.  This is used to pass the debugging activation state of the current script to any scripts requested from this script.        |
-| LANG       | the ISO language code requested by the user including an optional country qualifier as defined by [UETF BCP 47](https://tools.ietf.org/html/bcp47) |
+| LANG       | the ISO language code requested by the user including an optional country qualifier as defined by [IETF BCP 47](https://tools.ietf.org/html/bcp47) |
 | ADURL      | the URL of an advertising page to display.  This is a randomly chosen page from the Advertisements directory. |
 | IECRAP     | special attributes that are required in some tags to support IE7 |
 | USERID     | the identifier of the current user |
