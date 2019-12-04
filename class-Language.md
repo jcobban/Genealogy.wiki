@@ -11,8 +11,8 @@ This record presents the following fields:
 | name              | description   | synonyms |
 | ----------------- | ------------- | -------- |
 | 'code639_1'       | ISO 639-1 two character language code| 'code'  |
-| 'name'            | name          |   |
-| 'nativename'      | nativename    |   |
+| 'name'            | name, the English exonym         |   |
+| 'nativename'      | native name or endonym   |   |
 | 'article'         | article       | 'the'  |
 | 'possessive'      | possessive    | 'of'  |
 | 'conjunction'     | conjunction   |   |
