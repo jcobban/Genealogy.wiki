@@ -21,5 +21,6 @@ The records in this table are managed by the [Surname Page](https://www.jamescob
 * [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
 * [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
 * [$surname->get($fieldSurname)](https://github.com/jcobban/Genealogy/wiki/Surname::get)
+* [$surname->save($xml)](https://github.com/jcobban/Genealogy/wiki/Surname::save)
 
 Next: [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
