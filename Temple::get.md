@@ -16,6 +16,7 @@ It overloads the base implementation as follows in order to make class Temple sy
 | 'longitude' | returns 0. | 
 | 'zoom'      | 12 |
 | 'preposition' | 'at' |
+| 'notes'     | '' |
 
 
 Next: [$temple->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Temple::set)
