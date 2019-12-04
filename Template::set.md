@@ -9,14 +9,14 @@ This method has three parameters:
 | parameter | description |
 | --------- | ----------- |
 | $marker   | the name of the insertion point.  Note that this must match exactly as to case with the point defined in the template. |
-| $value    | a string containing the text to insert in place of the marker. |
-| $doSubs   | this is an optional parameter.  Normally the text $value is inserted unaltered.  However if you know that the text contains insertion points set this to true to request that those insertion points be resolved to previously defined values.  In particular if you obtain a portion of the template from an instance of TemplateTag, which is likely to contain insertions, request that the substitutions are done before the value is saved. |
+| $value    | a string, or array of strings, or array of arrays of strings, or an object with members containing the text to insert in place of the marker. |
+| $doSubs   | this is an optional parameter.  Normally the text $value is inserted unaltered.  However if you know that the text contains insertion points set this to true to request that those insertion points be resolved to previously defined values.  In particular if you obtain a portion of the template from an instance of `TemplateTag`, which is likely to contain insertions, request that the substitutions are done before the value is saved. |
 
 For example:
 ```php
 $text	= $tag->innerHTML();
 $template->set('NAME', $text, true);
 ```
-The substitutions within `$text` are made at the time of the call, therefore ensure that all of the insertions used by the string are defined by calls to $template->set that precede this call. 
+The substitutions within `$text` are made at the time of the call, therefore ensure that all of the insertions used by the string are defined by calls to `$template->set` that precede this call. 
 
 Next: [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
