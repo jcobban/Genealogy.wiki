@@ -9,7 +9,7 @@ This record presents the following fields:
 
 | Temple           | description   | synonyms |
 | ---------------- | ------------- | -------- |
-| 'idtr'           | unique numeric key       |   |
+| 'idtr'           | unique numeric key.  This is deprecated.|   |
 | 'code'           | unique 6 character code       |   |
 | 'code2'          | 2 character code for some records       |   |
 | 'temple'         | name of the LDS temple       | 'name'  |
