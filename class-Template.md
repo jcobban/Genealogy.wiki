@@ -34,6 +34,47 @@ $template->set('OBJ',     $obj);
 
 If a dollar sign is not to be interpreted as the beginning of an insertion point but is followed by a character that would make it look like an insertion point, the dollar sign should be escaped: “\\$”.
 
+An example of the use of substitutions with subscripts is in the script [ReqUpdatePages.php](https://github.com/jcobban/Genealogy/wiki/Census-ReqUpdatePages.php).  The template includes a selection for Census:
+
+```HTML
+<select size="9" name="CensusSel" id="CensusSel">
+  <option value="" $SELECTED[0]>
+     Choose a Census:</option>
+ <option value="QC1831" $SELECTED[QC][1831]>
+     1831 Quebec</option>
+ <option value="CA1851" $SELECTED[CA][1851]>
+     1851/52 Canada</option>
+ <option value="CA1861" $SELECTED[CA][1861]>
+     1861 Canada</option>
+ <option value="CA1871" $SELECTED[CA][1871]>
+     1871 Canada </option>
+ <option value="CA1881" $SELECTED[CA][1881]>
+     1881 Canada </option>
+  ...
+  <option value="CA1921" $SELECTED[CA][1921]>
+     1921 Canada </option>
+</select> 
+```
+The objective is to include `selected="selected"` on the current option.  The application script defines:
+
+```PHP
+$selected	    = array(0	=> ' selected="selected"',
+		            'QC'	=> array(1831	=> ''),
+		            'CA'	=> array(1851	=> '',
+						 1861	=> '',
+						 1871	=> '',
+						 1881	=> '',
+						 ...   			 
+					         1921	=> '')
+						);
+...
+    // census has been identified
+    $selected[0]           = '';
+    $selected['CA',1881]   = 'selected="selected"';
+...
+$template->set('SELECTED',     $selected);
+```
+
 A specific example of the use of what appears to be an expression within a substitution is in the templates `'CensusResponse...html'`.  These scripts contain popups which are displayed when the mouse is held over the left and right arrows used for paging through the response.  These are customized based upon the type of request and the position within the response, so the template contains:
 
 ```HTML
