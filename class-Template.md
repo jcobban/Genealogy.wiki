@@ -19,7 +19,20 @@ Insertion points for text are identified using a notation based upon [Perl](http
 ```
 the insertion `{$censusYear}` is marked off with braces so that it is not interpreted as a request to insert the value of 'censusYearDetails'.
 
-If the character before or after the dollar sign is not a left brace “{“ then the name cannot start with a digit or a special character other than underscore, although it can start with any UNICODE character that is not part of ASCII.  For example "$15.25" is not interpreted as a request to insert the value of variable "15", and "${}" is not interpreted as a request to insert the value of variable "", but “$Ümłãůt” is interpreted as a request to insert the value assigned to 'Ümłãůt'.  To match PHP 7 the “name” can contain an unquoted subscript or a member name reference: for example “$array[1]”, “$array[name]”, or “$object->member”.  However a non-numeric subscript should not be enclosed in quotes: for example “$array['name']” is interpreted as  the insertion point '$array' followed by literal text “['name']” for consistency with PHP.  There is no validation of the contents of anything inside curly braces, for example "{$array*$index}" or “${end-$start}” are accepted by the template engine.  However all expressions, whether valid or not for PHP, are interpreted by the template engine as literal strings to search the set of substitution values.  “$array[1]” is replaced by the value assigned by `$template‑>set('array[1]', 'value')`, **not** the second element of the array assigned by `$template‑>set('array', array('1stvalue','2ndvalue'))`.  If a dollar sign is not to be interpreted as the beginning of an insertion point but is followed by a character that would make it look like an insertion point, the dollar sign should be escaped: “\\$”.
+If the character before or after the dollar sign is not a left brace “{“ then the name cannot start with a digit or a special character other than underscore, although it can start with any UNICODE character that is not part of ASCII.  For example "$15.25" is not interpreted as a request to insert the value of variable "15", and "${}" is not interpreted as a request to insert the value of variable "", but “$Ümłãůt” is interpreted as a request to insert the value assigned to 'Ümłãůt'.  To match PHP 7 the “name” can contain an unquoted subscript or a member name reference: for example “$array[1]”, “$array[name]”, or “$object->member”.  However a non-numeric subscript should not be enclosed in quotes: for example “$array['name']” is interpreted as  the insertion point '$array' followed by literal text “['name']” for consistency with PHP.  There is no validation of the contents of anything inside curly braces, for example "{$array*$index}" or “${end-$start}” are accepted by the template engine.  However all expressions which are not valid for PHP, are interpreted by the template engine as literal strings to search the set of substitution values.  However array and object member references are supported.  For example given:
+```
+$xmp          = array('1stvalue', '2ndvalue', 'CA' => 'CAvalue');
+$obj          = new MyObject;
+$obj->field   = 'fieldvalue';
+$template->set('XMP',     $xmp);
+$template->set('OBJ',     $obj);
+```
+
+*  `"$XMP[1]"` is replaced by `'2ndvalue'`
+*  `"$XMP[CA]"` is replaced by `'CAvalue'`. Note that there are **no** quotes in the template.
+*  `"$OBJ->field"` is replaced by `'fieldvalue'`
+
+If a dollar sign is not to be interpreted as the beginning of an insertion point but is followed by a character that would make it look like an insertion point, the dollar sign should be escaped: “\\$”.
 
 A specific example of the use of what appears to be an expression within a substitution is in the templates `'CensusResponse...html'`.  These scripts contain popups which are displayed when the mouse is held over the left and right arrows used for paging through the response.  These are customized based upon the type of request and the position within the response, so the template contains:
 
@@ -68,6 +81,15 @@ The application script can insert at each insertion point:
 ```php
  $template‑>set($insertionpointname, $string).
 ```
+2. An array substitution, where the element of the array is identified in the template.  This is specified by calling:
+```php
+ $template‑>set($insertionpointname, $array).
+```
+2. An object substitution, where the member of the object is identified in the template.  This is specified by calling:
+```php
+ $template‑>set($insertionpointname, $object).
+```
+
 By convention substitution points whose value is assigned by method `Template::set` or `Template::includeSub` are identified by all upper-case identifiers.  There are special insertion identifiers that the application should not specify:
 
 | name   | contains |
