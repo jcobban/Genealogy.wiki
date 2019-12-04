@@ -23,6 +23,7 @@ It overloads the base implementation as follows:
 | 'longitude'   | The new value is ignored. |
 | 'zoom'        | The new value is ignored. |
 | 'preposition' | The new value is ignored. |
+| 'notes'       | The new value is ignored. |
 
 
 Next: [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)
