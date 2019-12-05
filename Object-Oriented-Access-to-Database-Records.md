@@ -91,7 +91,7 @@ One of the lessons I learned while developing this project was that constructors
 
 Firstly if the only way for a script to obtain class instances is through a constructor and the script invokes other scripts you will end up with multiple objects which all represent the same table record.  This is both inefficient, since the table record is read multiple times, and introduces potential problems since changes made to one copy of the instance are not reflected in the other copies.
 
-I learned to never invoke a constructor for a related class from within a constructor as this almost always led to an infinite recursion loop.  The issue is that many classes contain references to instances of other classes.  For example the class Person contains references to instances of Name, Family, Child, and Event.  But in turn each of those classes contain references back to instances of Person.
+I learned to never invoke a constructor for a related class from within a constructor as this almost always led to an infinite recursion loop.  The issue is that many classes contain references to instances of other classes.  For example the class `Person` contains references to instances of `Name`, `Family`, `Child`, and `Event`.  But in turn each of those classes contain references back to instances of `Person`.
 
 For these reasons this implementation has two features:
 
