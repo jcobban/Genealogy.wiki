@@ -42,7 +42,7 @@ To these are added several tables for managing access by multiple users to a sha
 | Users     | Users authorized to update the family tree database | [User](https://github.com/jcobban/Genealogy/wiki/class-User) |
 | RecOwners | Track users who have the authority to update specific records in the database. | [RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner) |
 | Blogs     | Record blog entries applying to any table record | [Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog) |
-| SqlLog    | Log SQL updates to trace and permit backing out. | Record::log |
+| SqlLog    | Log SQL updates to trace and permit backing out. | [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log) |
 
 Another group of tables are added to manage transcriptions of original sources:
 
