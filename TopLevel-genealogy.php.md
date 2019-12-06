@@ -17,7 +17,7 @@ This page will typically have links invoking site services such as:
 * [Nominal Index of Individuals](https://github.com/jcobban/Genealogy/wiki/FamilyTree-nominalIndex.php)
 * [Family Tree Administration Services](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Services.php)
 * [List of Supported Countries](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountriesEdit.php)
-* [Links to individual Countries](https://github.com/jcobban/Genealogy/wiki/TopLevel-genContry.php)
+* [Links to individual Countries](https://github.com/jcobban/Genealogy/wiki/TopLevel-genCountry.php)
 * [Link to Video Tutorials](https://github.com/jcobban/Genealogy/wiki/TopLevel-videoTutorials.php)
 * [User Guides](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.php)
 
