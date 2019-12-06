@@ -2,7 +2,7 @@
 
 Up: [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
 
-This method returns the name of the event from the current record. The returned value is:
+This method returns the name of the event from the current record.  This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName). The returned value is:
 ```php
 $recname        = $this->getAssociatedRecord()->getName();
 $etText         = self::$eventText[$this->row['idet']];
