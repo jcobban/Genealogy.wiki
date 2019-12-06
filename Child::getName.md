@@ -2,7 +2,7 @@
 
 Up: [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
 
-This method returns the descriptive name of the Child from the current record. This consists of the name of the Child plus the name of the parents.  For example `"Bill Smith child of John Smith and Mary Jones"` or `"Bill Smith (1880—1935) child of John Smith (1845—1915) and Mary Jones (1848—1932)"` or `"Bill Smith (1880—1935) enfant de John Smith (1845—1915) et Mary Jones (1848—1932)"`.
+This method returns the descriptive name of the Child from the current record. This exists to extend [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName). This consists of the name of the Child plus the name of the parents.  For example `"Bill Smith child of John Smith and Mary Jones"` or `"Bill Smith (1880—1935) child of John Smith (1845—1915) and Mary Jones (1848—1932)"` or `"Bill Smith (1880—1935) enfant de John Smith (1845—1915) et Mary Jones (1848—1932)"`.
 
 This method accepts one parameter:
 
