@@ -21,7 +21,5 @@ This record presents the following fields:
 * [$countryName->getCountry()](https://github.com/jcobban/Genealogy/wiki/CountryName::getCountry)
 * [$countryName->getLanguage()](https://github.com/jcobban/Genealogy/wiki/CountryName::getLanguage)
 * [$countryName->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/CountryName::get)
-* [$countryName->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/CountryName::set)
-* [$countryName->delete($xml)](https://github.com/jcobban/Genealogy/wiki/CountryName::save)
 
 Next: [new CountryName($parms)](https://github.com/jcobban/Genealogy/wiki/new-CountryName)
