@@ -2,7 +2,7 @@
 
 Up: [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
 
-The `getName` method takes one optional parameter: 
+Obtain the name of the country.  This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName).  The `getName` method takes one optional parameter: 
 
 | parameter | description |
 | --------- | ----------- |
