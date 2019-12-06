@@ -13,7 +13,7 @@ When invoked by `method='get'` it supports the following parameters:
 
 This script displays a dialog such as:
 
-![Country page for USA](https://www.jamescobban.net/Images/CountryPageUSA.png)
+![Country page for USA](https://www.jamescobban.net/Images/CountryPageUSA2.png)
 
 The page includes a combination of static and dynamic information.  The static information is obtained from a template file `genCountry$cc$lang.html` where `$cc` is replaced by the ISO 3166-1 country code and `$lang` is replaced by the IETF BCP 47 localization identifier.  For example the English version of the static part of the country page for the USA is `genCountryUSen.html`.
 
