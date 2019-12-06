@@ -2,7 +2,7 @@
 
 Up: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
 
-This method returns the name of the Family from the current record. This has one parameter:
+This method returns the name of the Family from the current record.  This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName). This has one parameter:
 
 | parameter | description |
 | --------- | ----------- |
