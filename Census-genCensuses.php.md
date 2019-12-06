@@ -9,7 +9,7 @@ Parameters (passed by method=get):
 | Name          | Description   |
 | ------------- | ------------- |
 | cc       	| ISO 3166-1 2-character country code.  If this is omitted the information for Canada, code 'CA', is displayed. |
-| lang		| IETF BCP 47 localization identifier including the language	|
+| lang		| IETF BCP 47 localization identifier including the language.  The default is English, code 'en'.	|
 
 The information displayed and how it is displayed is controlled  by a template which is selected based upon the two parameters and whether or not the user is signed on as a user who has permission to update the Censuses or is a casual visitor who can only search the database.  An example is the display for an authorized user to the US censuses.
 
