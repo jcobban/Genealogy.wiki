@@ -2,7 +2,7 @@
 
 Up: [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)
 
-This method returns the descriptive name of the `Address`. This method exists for symmetry with other records.
+This method returns the descriptive name of the `Address`.  This exists to extend [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName).
 
 If a parameter is specified it is an instance of [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag) or an associative array used to translate strings into the user's preferred language.
 
