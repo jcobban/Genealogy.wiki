@@ -2,7 +2,7 @@
 
 Up: [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
 
-This method returns the name of the individual from the current record.   There is one parameter:
+This method returns the name of the individual from the current record.   This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName).  There is one parameter:
 
 | parameter | description |
 | --------- | ----------- |
