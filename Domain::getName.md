@@ -2,7 +2,7 @@
 
 Up: [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)
 
-This method returns the name of the `Domain` from the current record.  It has one optional parameter:
+This method returns the name of the `Domain` from the current record.  This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName).  It has one optional parameter:
 
 | parameter | description |
 | --------- | ----------- |
