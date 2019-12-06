@@ -16,4 +16,4 @@ If there is no matching record in the database `$domain->isExisting()` returns f
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$domain->getName()](https://github.com/jcobban/Genealogy/wiki/Domain::getName)
+Next: [$domain->getDomain()](https://github.com/jcobban/Genealogy/wiki/Domain::getDomain)
