@@ -1,6 +1,8 @@
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
-The Top Level scripts implement common functions which are not specific to an application.  In particular this includes the scripts for managing subscribed contributors.
+The Top Level scripts implement common functions which are not specific to an application.  In particular this includes the scripts for managing subscribed contributors.  The entry point to the site is implemented by [genealogy.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genealogy.php).
+
+The scripts in alphabetical order are:
 
 * [Account.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.js)
 * [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
