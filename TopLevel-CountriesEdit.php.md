@@ -2,7 +2,7 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/CountriesEdit.php)
 
-This script displays a portion of the table of Countries.  This provides a path to the genealogical information maintained about all Countries.  
+This script displays a portion of the table of Countries.  This provides a path to the genealogical information maintained about all Countries.  You generally get to this page from the top level page [genealogy.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genealogy.php).
 
 When invoked by `method='get'` it supports the following parameter:
 
@@ -17,11 +17,11 @@ Each row of the display contains information from an instance of [class Country]
 
 ![Example of Countries Display with Pattern](https://www.jamescobban.net/Images/CountriesEditDisplayWithPattern.png)
 
-This is the version of the page displayed to casual visitors.  It permits viewing, but not modifying, the information about the country.  There are three buttons for each Country:
+This is a version of the page displayed to casual visitors.  It permits viewing, but not modifying, the information about the country.  There are three buttons for each Country:
 
-1. `Names` displays a list of translations of the name of the Country into other supported languages.
-2. `States` displays a list of the top level administrative units below the country level.  For example US states or Canadian provinces.
-3. The third button displays the main entry page for genealogical information about the Country.
+1. `Names` displays a list of translations of the name of the Country into other supported languages.  This is implemented by [CountryNamesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountryNamesEdit.php).
+2. `States` displays a list of the top level administrative units below the country level.  For example US states or Canadian provinces.  This is implemented by [DomainsEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-DomainsEdit.php).
+3. The third button displays the main entry page for genealogical information about the Country.  This is implemented by [genCountry.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genCountry.php).
 
 Next: [getRecordCommon.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordCommon.php)
 
