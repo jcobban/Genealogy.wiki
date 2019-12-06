@@ -1,6 +1,8 @@
 Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
 
-The transcription and searching of census records is implemented using a set of scripts which access the database only through the object encapsulation services.
+The transcription and searching of census records is implemented using a set of scripts which access the database only through the object encapsulation services.  The scripts are organized in a hierarchy for administering, transcribing, and proofreading censuses.  The top of the hierarchy is [genCensuses.php](https://github.com/jcobban/Genealogy/wiki/Census-genCensuses.php).
+
+The scripts in alphabetical order are:
 
 * [CensusDetails.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusDetails.php)
 * [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
