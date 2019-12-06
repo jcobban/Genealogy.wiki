@@ -2,7 +2,7 @@ Up: [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Imp
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/database/genCensuses.php)
 
-This script displays the top level of the hierarchy of information about Censuses for a particular country.
+This script displays the top level of the hierarchy of information about Censuses for a particular country. You get to this page from [genCountry.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genCountry.php) which is the page which displays a summary of available resources for a particular country.
 
 Parameters (passed by method=get):
 
