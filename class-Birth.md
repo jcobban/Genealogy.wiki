@@ -51,6 +51,8 @@ This record presents the following fields:
 ### Table of Contents
 * [new Birth($parms)](https://github.com/jcobban/Genealogy/wiki/new-Birth)
 * [$birth->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Birth::set)
+* [$birth->save($xml)](https://github.com/jcobban/Genealogy/wiki/Birth::save)
+
 
 Next: [new Birth($parms)](https://github.com/jcobban/Genealogy/wiki/new-Birth)
 
