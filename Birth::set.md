@@ -27,4 +27,4 @@ This is overloaded as follows:
 | 'b_originalpage'   | If supplied value is not numeric, set to 0. |
 | 'b_originalitem'   | If supplied value is not numeric, set to 0. |
 
-Next: [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+Next: [$birth->save($xml)](https://github.com/jcobban/Genealogy/wiki/Birth::save)
