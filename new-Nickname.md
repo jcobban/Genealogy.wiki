@@ -1,8 +1,8 @@
-# new NickName($parms)
+# new Nickname($parms)
 
-Up: [class NickName](https://github.com/jcobban/Genealogy/wiki/class-NickName)
+Up: [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname)
 
-The constructor for an instance of NickName takes one parameter: 
+The constructor for an instance of Nickname takes one parameter: 
 
 | parameter | description |
 | --------- | ----------- |
@@ -15,4 +15,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$nickName->getName($options)](https://github.com/jcobban/Genealogy/wiki/NickName::getName)
+Next: [$nickname->getName($options)](https://github.com/jcobban/Genealogy/wiki/Nickname::getName)
