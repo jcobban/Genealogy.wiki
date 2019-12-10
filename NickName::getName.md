@@ -1,6 +1,6 @@
 # $nickname->getName($options)
 
-Up: [class NickName](https://github.com/jcobban/Genealogy/wiki/class-NickName)
+Up: [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname)
 
 This method returns the 'nickname' field of the current record.    This extends [Record::getName](https://github.com/jcobban/Genealogy/wiki/Record::getName).  The parameter is ignored.
 
