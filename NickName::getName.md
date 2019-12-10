@@ -1,4 +1,4 @@
-# $nickName->getName($options)
+# $nickname->getName($options)
 
 Up: [class NickName](https://github.com/jcobban/Genealogy/wiki/class-NickName)
 
