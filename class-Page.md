@@ -2,7 +2,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Page.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Page  table (Pages).  Each entry in this table contains the description of a Page within a Census.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Page  table (Pages).  Each entry in this table contains the description of a Page within a Census enumeration division as represented by an instance of [SubDistrict](https://github.com/jcobban/Genealogy/wiki/class-SubDistrict).
 
 ## Fields
 This record presents the following fields:
