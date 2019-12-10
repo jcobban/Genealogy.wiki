@@ -9,19 +9,19 @@ This record presents the following fields:
 
 | Page           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'pt_census'       | census        | 'census', 'censusid' |
-| 'pt_distid'       | distid        | 'distid', 'did', 'district' |
-| 'pt_sdid'         | sdid          | 'sdid', 'id', 'sd', 'subdistrict' |
-| 'pt_div'          | div           | 'div', 'division' |
-| 'pt_sched'        | sched         | 'sched', 'schedule' |
-| 'pt_page'         | page          | 'page' |
+| 'pt_census'       | census identifier       | 'census', 'censusid' |
+| 'pt_distid'       | district id        | 'distid', 'did', 'district' |
+| 'pt_sdid'         | subdistrict id          | 'sdid', 'id', 'sd', 'subdistrict' |
+| 'pt_div'          | division id           | 'div', 'division' |
+| 'pt_sched'        | schedule         | 'sched', 'schedule' |
+| 'pt_page'         | page number   | 'page' |
 | 'pt_population'   | population    | 'population' |
-| 'pt_image'        | image         | 'image' |
-| 'pt_transcriber'  | transcriber   | 'transcriber' |
-| 'pt_proofreader'  | proofreader   | 'proofreader' |
+| 'pt_image'        | image URL     | 'image' |
+| 'pt_transcriber'  | transcriber's user name   | 'transcriber' |
+| 'pt_proofreader'  | proofreader's user name   | 'proofreader' |
 
 
 ### Table of Contents
 * [new Page($parms)](https://github.com/jcobban/Genealogy/wiki/new-Page)
 
-Next: [new Page($parms)](https://github.com/jcobban/Genealogy/wiki/new-Page)
+Next: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
