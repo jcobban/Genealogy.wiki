@@ -29,6 +29,7 @@ This table is managed through the page [/FamilyTree/Nicknames.php](https://githu
 
 ### Table of Contents
 * [new NickName($parms)](https://github.com/jcobban/Genealogy/wiki/new-NickName)
-* [$nickName->getName()](https://github.com/jcobban/Genealogy/wiki/NickName::getName)
+* [$nickName->getName($options)](https://github.com/jcobban/Genealogy/wiki/NickName::getName)
+* [$nickName->getPrefix()](https://github.com/jcobban/Genealogy/wiki/NickName::getPrefix)
 
-Next: [new NickName($parms)](https://github.com/jcobban/Genealogy/wiki/new-NickName)
+Next: [class Ocfa](https://github.com/jcobban/Genealogy/wiki/class-Ocfa)
