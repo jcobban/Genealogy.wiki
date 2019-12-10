@@ -22,4 +22,4 @@ This record presents the following fields:
 ### Table of Contents
 * [new Ocfa($parms)](https://github.com/jcobban/Genealogy/wiki/new-Ocfa)
 
-Next: [new Ocfa($parms)](https://github.com/jcobban/Genealogy/wiki/new-Ocfa)
+Next: [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page)
