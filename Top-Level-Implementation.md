@@ -21,6 +21,8 @@ The scripts in alphabetical order are:
 * [CountryNamesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountryNamesEdit.php)
 * [deleteBlogXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-deleteBlogXml.php)
 * [deleteUserXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-deleteUserXml.php)
+* [DisplayImage.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-DisplayImage.js)
+* [DisplayImage.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-DisplayImage.php)
 * [displayPage.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.js)
 * [displayPage.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.php)
 * [DomainsEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-DomainsEdit.js)
