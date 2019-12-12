@@ -15,5 +15,5 @@ When invoked by `method='get'` the parameters are:
 
 Note that although there are no links within the site that take you to the actual template files that there is nothing to prevent a user from manually entering the URL of one of these template files.  However it is not useful to bypass the use of `displayPage.php` because that causes important features, such as the main menu button, to be missing.  Bypassing `displayPage.php` is discouraged, for example, by the site interpreting a request to view the contents of a directory that contains static template documents, for example `/Articles` or `/templates`, by redirecting to a page which invokes either `displayPage.php` or [ViewTemplate.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-ViewTemplate.php) for each of the templates.
  
-Next: [forgotPassword.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-forgotPassword.php)
+Next: [DomainsEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-DomainsEdit.js)
 
