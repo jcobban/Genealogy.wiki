@@ -21,7 +21,6 @@ The transcription and search of vital statistics records is implemented using a 
 * [CountiesEdit.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-php)
 * [CountiesListJson.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesListJson-php)
 * [CountiesListXml.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesListXml-php)
-
 * [CountyMarriageEditQuery.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountyMarriageEditQuery-js)
 * [CountyMarriageEditQuery.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountyMarriageEditQuery-php)
 * [CountyMarriageReportEdit.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountyMarriageReportEdit-js)
@@ -44,8 +43,6 @@ The transcription and search of vital statistics records is implemented using a 
 * [DeathRegUpdate.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DeathRegUpdate-php)
 * [DeathRegYearStats.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DeathRegYearStats-js)
 * [DeathRegYearStats.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DeathRegYearStats-php)
-* [DisplayImage.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DisplayImage-js)
-* [DisplayImage.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DisplayImage-php)
 * [DistrictMarriageEditQuery.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DistrictMarriageEditQuery-php)
 * [DistrictMarriageVolumeSummary.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DistrictMarriageVolumeSummary-php)
 * [DistrictMarriagesEdit.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-DistrictMarriagesEdit-php)
