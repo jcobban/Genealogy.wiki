@@ -21,5 +21,5 @@ Note the left and right arrows on the header.  These permit moving backwards and
 However it is not always possible to invoke this dialog to view images of original documents because many of the sites which provide access to those images require that you use their viewer. 
 
  
-Next: [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
+Next: [displayPage.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.js)
 
