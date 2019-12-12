@@ -1,4 +1,4 @@
-Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/TopLevel-Implementation)
+Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/Canada/DisplayImage.js)
 
