@@ -6,7 +6,7 @@ This script displays a user-friendly view  of the contents of a template file.  
 
 The page is split in half. The left half displays how the browser interprets the HTML of the template but with none of the substitutions that would be made by the associated application, and with all "hidden" divisions, including the various help pop-ups, displayed.  That is each element of the template is displayed as it will appear to the end user, except that substitution points, where information is inserted from the server, appear as either a dollar sign followed by the name of the substitution point, for example `$PAGE`, or as the name of the substitution point enclosed in double curly braces, for example `{{PAGE}}`.  In addition all of the popup dialogs, which are normally hidden until invoked by user action, are displayed.
 
-Note that the `TRACE` insertion point is displayed according to the CSS class "warning" which defaults to <span class="text-orange">dark yellow</span> text, while the `MSG` insertion point is displayed according to the CSS class "error" which defaults to <span class="text-red'>red text</span>.
+Note that the `TRACE` insertion point is displayed according to the CSS class "warning" which defaults to <span class="text-orange">dark yellow</span> text, while the `MSG` insertion point is displayed according to the CSS class "error" which defaults to <span class="text-red">red text</span>.
 
 The right half displays the raw HTML with color-coding of HTML elements. For example tag names are in purple, constants are in blue, and comments are in green.
 
