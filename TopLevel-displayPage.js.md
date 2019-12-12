@@ -5,6 +5,6 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 This script implements the dynamic functionality of the page displayPage.php
 
 
-Next: [displayPage.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
+Next: [displayPage.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-displayPage.php)
 
 
