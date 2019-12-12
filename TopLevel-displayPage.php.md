@@ -4,6 +4,8 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 This script displays a page of static information.  For example it is used to display the documents contained in the /Articles directory.  It displays the contents of the `<body>` section of the template document inside the standard site presentation as defined by the page templates.
 
+If the static document contains hyper-links to information about people in the family tree then holding the mouse over one of those links, or touching them on a touch-sensitive device, displays a pop-up containing information about that person.
+
 When invoked by `method='get'` the parameters are:
 
 | parameter      | description  |
