@@ -13,8 +13,8 @@ This is overloaded as follows:
 
 | field name | action |
 | ---------- | ------ |
-| 'm_surnamesoundex'   | Cannot be altered, its value is set by the SQL server when the field `'m_surname'` is altered. |
-| 'm_byear'   | Cannot be altered, its value is set by the class when the field `'m_age'` is altered. |
+| 'surnamesoundex'   | Cannot be altered, its value is set by the SQL server when the field `'surname'` is altered. |
+| 'byear'   | Cannot be altered, its value is set by the class when the field `'age'` is altered. |
 
 
 Next: [$marriageParticipant->save()](https://github.com/jcobban/Genealogy/wiki/MarriageParticipant::save)
