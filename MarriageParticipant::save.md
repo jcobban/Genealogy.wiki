@@ -1,6 +1,6 @@
 # $marriageParticipant->save($xml)
 
-Up: [class MarriageParticipant](https://github.com/jcobban/Genealogy/wiki/class-Participant)
+Up: [class MarriageParticipant](https://github.com/jcobban/Genealogy/wiki/class-MarriageParticipant)
 
 This method updates the record contents in the database server.  If previously detected errors have been accumulated in `$this‑>msg` this method suppresses the update, generates a warning that includes the text of the messages to explain why the record was not updated, and returns 0.  If `$marriageParticipant‑>isExisting()` is false this inserts a new record into the table.  If `$marriageParticipant->isExisting()` is true  the existing database record  is updated.
 
