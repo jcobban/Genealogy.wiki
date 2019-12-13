@@ -11,25 +11,26 @@ This record presents the following fields:
 
 | name                  | description                 | synonyms |
 | --------------------- | --------------------------- | -------- |
-| 'm_regdomain'         | identifier of registration [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)               | 'regdomain', 'domain'  |
-| 'm_regyear'           | registration year           | 'regyear', 'year'  |
-| 'm_regnum'            | unique number identifying registration within registration year and domain            | 'regnum', 'num', 'number'  |
-| 'm_msvol'             | Microfilm reel number       | 'msvol', 'reel'  |
-| 'm_regcounty'         | registration county         | 'regcounty', 'county'  |
-| 'm_regtownship'       | registration township       | 'regtownship', 'township'  |
-| 'm_date'              | marriage date               | 'date'  |
-| 'm_calcdate'          | numeric date for sorting    | 'calcdate'  |
-| 'm_place'             | marriage place              | 'place'  |
-| 'm_licensetype'       | license, banns, or other document type code       | 'licensetype'  |
-| 'm_remarks'           | remarks                     | 'remarks'  |
-| 'm_changedby'         | changed by                  | 'changedby'  |
-| 'm_changedate'        | changed date                | 'changedate'  |
-| 'm_image'             | URL of image of original document | 'image'  |
-| 'm_registrar'         | registrar         | 'registrar'  |
-| 'm_regdate'           | regdate           | 'regdate'  |
-| 'm_originalvolume'    | originalvolume    | 'originalvolume'  |
-| 'm_originalpage'      | originalpage      | 'originalpage'  |
-| 'm_originalitem'      | originalitem      | 'originalitem'  |
+| 'regdomain'         | identifier of registration [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)               | 'domain'  |
+| 'regyear'           | registration year           | 'year'  |
+| 'regnum'            | unique number identifying registration within registration year and domain            | 'num', 'number'  |
+| 'msvol'             | Microfilm reel number       | 'reel'  |
+| 'regcounty'         | registration county         | 'county'  |
+| 'regtownship'       | registration township       | 'township'  |
+| 'date'              | marriage date               |  |
+| 'calcdate'          | numeric date for sorting    |   |
+| 'place'             | marriage place              |   |
+| 'licensetype'       | license, banns, or other document type code       |  |
+| 'remarks'           | remarks                     |   |
+| 'changedby'         | changed by                  |   |
+| 'changedate'        | changed date                |   |
+| 'image'             | URL of image of original document | |
+| 'registrar'         | registrar         |   |
+| 'regdate'           | regdate           |   |
+| 'originalvolume'    | originalvolume    |   |
+| 'originalpage'      | originalpage      |   |
+| 'originalitem'      | originalitem      |   |
+
 
 ### Table of Contents
 * [new Marriage($parms)](https://github.com/jcobban/Genealogy/wiki/new-Marriage)
