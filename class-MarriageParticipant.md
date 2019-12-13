@@ -4,7 +4,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/MarriageParticipand.inc)
 
-This class is derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Marriage Participants table (MarriageIndi).  Each entry in this table contains the transcription of information about the bride, groom, or officiant from a Marriage registration entry, Marriage certificate, Banns certificate, or Marriage License.  Each of the instances of `class MarriageParticipant` are associated with an instance of [class Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage) by shared values of ``m_regdomain``, ``m_regyear``, and ``m_regnum``, and distinguished by the value of ``m_role``.
+This class is derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Marriage Participants table (MarriageIndi).  Each entry in this table contains the transcription of information about the bride, groom, or officiant from a Marriage registration entry, Marriage certificate, Banns certificate, or Marriage License.  Each of the instances of `class MarriageParticipant` are associated with an instance of [class Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage) by shared values of `regdomain`, `regyear`, and `regnum`, and distinguished by the value of `role`.
 
 ## Fields
 This record presents the following fields:
