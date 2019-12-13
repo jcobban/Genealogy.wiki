@@ -11,26 +11,28 @@ This record presents the following fields:
 
 | name                  | description           | synonyms |
 | --------------------- | --------------------- | -------- |
-| 'm_regdomain'         | identifier of registration [class Domain](https://github.com/jcobban/Genealogy/Genealogy/wiki/class-Domain)   | 'regdomain', 'domain'  |
-| 'm_regyear'           | registration year     | 'regyear', 'year'  |
-| 'm_regnum'            | unique number within the domain and registration year | 'regnum', 'num', 'number'  |
-| 'm_role'              | single character identifying the role the participant played in the marriage | 'role'  |
-| 'm_surname'	    	| surname	    	| 'surname' |
-| 'm_surnamesoundex'	| soundex code for surname | 'surnamesoundex' |
-| 'm_givennames'	| given names		| 'givennames' |
-| 'm_age'		| age		    	| 'age' |
-| 'm_byear'	    	| birth year	    	| 'byear' |
-| 'm_residence'		| residence		| 'residence' |
-| 'm_birthplace'        | birth place		| 'birthplace' |
-| 'm_marstat'	    	| marital status	| 'marstat' |
-| 'm_occupation'	| occupation		| 'occupation' |
-| 'm_fathername'        | father's name		| 'fathername' |
-| 'm_mothername'	| mother's name		| 'mothername' |
-| 'm_religion'		| religion		| 'religion' |
-| 'm_witnessname'	| witness name		| 'witnessname' |
-| 'm_witnessres'	| witness residence	| 'witnessres' |
-| 'm_remarks'	    	| remarks	    	| 'remarks' |
-| 'm_idir'	    	| reference to instance of [`class Person`](https://github.com/jcobban/Genealogy/wiki/class-Person)	    	| 'idir' |
+| 'regdomain'         | identifier of registration [class Domain](https://github.com/jcobban/Genealogy/Genealogy/wiki/class-Domain)   | 'domain'  |
+| 'regyear'           | registration year     | 'year'  |
+| 'regnum'            | unique number within the domain and registration year | 'num', 'number'  |
+| 'role'              | single character identifying the role the participant played in the marriage |   |
+| 'surname'	    	| surname	    	|  |
+| 'surnamesoundex'	| soundex code for surname |  |
+| 'givennames'	| given names		|  |
+| 'age'		| age		    	|  |
+| 'byear'	    	| birth year	    	| ' |
+| 'residence'		| residence		|  |
+| 'birthplace'        | birth place		|  |
+| 'marstat'	    	| marital status	|  |
+| 'occupation'	| occupation		|  |
+| 'fathername'        | father's name		|  |
+| 'mothername'	| mother's name		|  |
+| 'religion'		| religion		|  |
+| 'witnessname'	| witness name		|  |
+| 'witnessres'	| witness residence	|  |
+| 'remarks'	    	| remarks	    	|  |
+| 'idir'	    	| reference to instance of [`class Person`](https://github.com/jcobban/Genealogy/wiki/class-Person)	    	|  |
+
+
 
 
 ### Table of Contents
