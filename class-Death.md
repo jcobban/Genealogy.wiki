@@ -9,56 +9,57 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'd_regdomain'      | Domain               | 'regdomain', 'domain' |
-| 'd_regyear'        | registration year    | 'regyear' |
-| 'd_regnum'         | registration num     | 'regnum' |
-| 'd_regcounty'      | registration county  | 'regcounty','county' |
-| 'd_regtownship'    | registration township | 'regtownship','township' |
-| 'd_msvol'          | msvol                | 'msvol' |
-| 'd_surname'        | surname              | 'surname' |
-| 'd_surnamesoundex' | surname soundex      | 'surnamesoundex' |
-| 'd_givennames'     | given names          | 'givennames' |
-| 'd_sex'            | sex                  | 'sex' |
-| 'd_place'          | place                | 'place' |
-| 'd_date'           | date                 | 'date' |
-| 'd_calcdate'       | calc date            | 'calcdate' |
-| 'd_age'            | age                  | 'age' |
-| 'd_birthdate'      | birth date           | 'birthdate' |
-| 'd_calcbirth'      | calc birth           | 'calcbirth' |
-| 'd_occupation'     | occupation           | 'occupation' |
-| 'd_marstat'        | marital status       | 'marstat' |
-| 'd_birthplace'     | birth place          | 'birthplace' |
-| 'd_resplace'       | residence place      | 'resplace' |
-| 'd_resont'         | residence in Ontario | 'resont' |
-| 'd_rescan'         | residence in Canada  | 'rescan' |
-| 'd_cause'          | cause                | 'cause' |
-| 'd_duration'       | duration             | 'duration' |
-| 'd_phys'           | attendant's          | 'phys','physician','attendant' |
-| 'd_physaddr'       | attendant's addr     | 'physaddr' |
-| 'd_informant'      | informant            | 'informant' |
-| 'd_infrel'         | informant rel        | 'infrel' |
-| 'd_infocc'         | informant occ        | 'infocc' |
-| 'd_infres'         | informant residence  | 'infres' |
-| 'd_religion'       | religion             | 'religion' |
-| 'd_fathername'     | father's name        | 'fathername' |
-| 'd_fatherbplce'    | father's birth place | 'fatherbplce' |
-| 'd_mothername'     | mother's name        | 'mothername' |
-| 'd_motherbplce'    | mother's birth place | 'motherbplce' |
-| 'd_husbandname'    | husband's name       | 'husbandname' |
-| 'd_remarks'        | remarks              | 'remarks' |
-| 'd_burplace'       | burial place         | 'burplace' |
-| 'd_burdate'        | burial date          | 'burdate' |
-| 'd_undertkr'       | undertaker           | 'undertkr' |
-| 'd_undertkraddr'   | undertaker addr      | 'undertkraddr' |
-| 'd_regdate'        | registration date    | 'regdate' |
-| 'd_registrar'      | registrar            | 'registrar' |
-| 'd_recordedby'     | recorded by          | 'recordedby' |
-| 'd_image'          | image                | 'image' |
-| 'd_idir'           | idir                 | 'idir' |
-| 'd_originalvolume' | original hard-copy volume | 'originalvolume' |
-| 'd_originalpage'   | original page        | 'originalpage' |
-| 'd_originalitem'   | original item        | 'originalitem' |
-| 'd_changedby'      | changed by           | 'changedby' |
+| 'regdomain'      | Domain               |  'domain' |
+| 'regyear'        | registration year    |  |
+| 'regnum'         | registration num     | |
+| 'regcounty'      | registration county  | 'county' |
+| 'regtownship'    | registration township | 'township' |
+| 'msvol'          | msvol                |  |
+| 'surname'        | surname              |  |
+| 'surnamesoundex' | surname soundex      |  |
+| 'givennames'     | given names          |  |
+| 'sex'            | sex                  |  |
+| 'place'          | place                |  |
+| 'date'           | date                 |  |
+| 'calcdate'       | calc date            |  |
+| 'age'            | age                  |  |
+| 'birthdate'      | birth date           |  |
+| 'calcbirth'      | calc birth           |  |
+| 'occupation'     | occupation           |  |
+| 'marstat'        | marital status       |  |
+| 'birthplace'     | birth place          |  |
+| 'resplace'       | residence place      |  |
+| 'resont'         | residence in Ontario |  |
+| 'rescan'         | residence in Canada  |  |
+| 'cause'          | cause                |  |
+| 'duration'       | duration             |  |
+| 'phys'           | attendant's          | 'physician','attendant' |
+| 'physaddr'       | attendant's addr     |  |
+| 'informant'      | informant            |  |
+| 'infrel'         | informant rel        |  |
+| 'infocc'         | informant occ        |  |
+| 'infres'         | informant residence  |  |
+| 'religion'       | religion             |  |
+| 'fathername'     | father's name        |  |
+| 'fatherbplce'    | father's birth place |  |
+| 'mothername'     | mother's name        |  |
+| 'motherbplce'    | mother's birth place |  |
+| 'husbandname'    | husband's name       |  |
+| 'remarks'        | remarks              |  |
+| 'burplace'       | burial place         |  |
+| 'burdate'        | burial date          |  |
+| 'undertkr'       | undertaker           |  |
+| 'undertkraddr'   | undertaker addr      |  |
+| 'regdate'        | registration date    |  |
+| 'registrar'      | registrar            |  |
+| 'recordedby'     | recorded by          |  |
+| 'image'          | image                |  |
+| 'idir'           | idir                 |  |
+| 'originalvolume' | original hard-copy volume |  |
+| 'originalpage'   | original page        |  |
+| 'originalitem'   | original item        |  |
+| 'changedby'      | changed by           |  |
+
 
 
 ### Table of Contents
