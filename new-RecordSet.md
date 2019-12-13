@@ -7,14 +7,29 @@ This constructor creates a new instance of RecordSet.   The parameters for this 
 |  parameter  | description |
 | ----------- | ----------- |
 | $tableName  | A string containing the name of the table containing the records that are to be manipulated by this instance.  This is one of:  an internal SQL table name or one of the synonyms defined in class Record, or a comma-separated list of table names which are to be searched in a UNION, or  a table name followed by a JOIN expression in which all of the table names may be either internal names or synonyms. |
-| $parameters | An associative array of fieldname => value pairs to define the subset of the	 records in the table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses.  Use '`offset`', '`limit`', '`groupby`', and '`order`' to reference fields with those names just as you would in an SQL statement. The parameter can also be an array of instances of the class implied by $tableName to be converted into a RecordSet, including an empty array, in which case the array is converted to a RecordSet. If this parameter is omitted, or null, the object contains every record in the table in the default order for the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters. |
+| $parameters | An associative array of `'fieldname' => value` pairs to define the subset of the records in the table that are represented by this instance.   The parameter can also be an array of instances of the class implied by $tableName to be converted into a RecordSet, including an empty array, in which case the array is converted to a RecordSet. If this parameter is omitted, or `null`, the resulting object represents every record in the table in the default order for the table.  If the table contains a large number of records you will not be able to iterate over them. |
 | $fields   | If a UNION of tables is specified then all of the tables would have to implement the exact same set of fields with at least compatible data types.  If this is not the case then this parameter is used to specify the real names of the fields that are to be included in the set.  This field is also used with a JOIN of tables as otherwise the response would contain all of the fields in all of the tables. |
 
-If an unrecoverable problem occurs in this constructor, the constructor throws an Exception but the only situations where this would happen indicate a logic error in the application, for example a failure to establish a connection to the database server or a bug in creating the SQL statement.  Most errors are reported by adding text onto the warnings report displayed by calling the global function showtrace(), or including the insertion point $TRACE in a template, and ignoring the invalid parameter.
+Special identifiers that may be used in the second parameter are:
+
+| name        | function |
+| ----------- | -------- |
+| 'offset'    | to set the contents of the OFFSET clause |
+| 'limit'     | to set the contents of the LIMIT clause |
+| 'groupby'   | to set the contents of the GROUP BY clause |
+| 'order'     | to set the contents of the ORDER BY clause |
+| 'loosesurname' | if set to `'Y'`, `'y'`, or `boolean true` causes the `'surname'` field to be compared using a looser algorithm, as discussed in [$recordset->getSurnameChk($table, $value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk).  |
+| '`offset`'  | to reference a field with the name "offset" |
+| '`limit`'   | to reference a field with the name "limie" |
+| '`groupby`' | to reference a field with the name "groupby" |
+| '`order`'   | to reference a field with the name "order" |
+| integer     | the parameter value is an associative array of `'fieldname' => value` pairs which are combined by operator OR |
+
+If an unrecoverable problem occurs in this constructor, the constructor throws an Exception but the only situations where this would happen indicate a logic error in the application, for example a failure to establish a connection to the database server or a bug in creating the SQL statement.  Most errors are reported by adding text onto the warnings report displayed by calling the global function `showtrace()`, or including the insertion point `$TRACE` in a template, and ignoring the invalid parameter.
 
 Examples:
 ```php
-$smiths	        = new RecordSet('Names', array('surname' => 'Smith'));
+$smiths	        = new RecordSet('Names', array('surname' => 'Smith','limit' => 20, 'offset' => 0));
 $domains	= new RecordSet('Domains');	// all Domains
 $entries	= new RecordSet('tblDM ' .
 		    'JOIN tblIR AS 'Left' ON IdirLeft='Left'.Idir '.
@@ -51,7 +66,7 @@ unset($conv[18]);					// remove from set
 $children	= new RecordSet('Children' .
 	' INNER JOIN Persons ON Children.IDIR=Persons.IDIR',
 				array('idmr' 	=> $idmr,
-					 'order'	=> 'tblIR.BirthSD');			
+				      'order'	=> 'tblIR.BirthSD');			
 ```
 
 Next: [$recordset->getInformation()](https://github.com/jcobban/Genealogy/wiki/RecordSet::getInformation)
