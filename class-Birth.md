@@ -8,43 +8,43 @@ This record presents the following fields:
 
 | name           | description   | synonyms |
 | -------------- | ------------- | -------- |
-| 'b_regdomain'         | domain                | 'regdomain', 'domain' |
-| 'b_regyear'           | registration year     | 'regyear', 'year' |
-| 'b_regnum'            | registration num      | 'regnum', 'num' |
-| 'b_regcounty'         | registration county   | 'regcounty', 'county' |
-| 'b_regtownship'       | registration township | 'regtownship', 'township' |
-| 'b_msvol'             | Ontario Archives microfilm reel   | 'msvol' |
-| 'b_surname'           | surname               | 'surname' |
-| 'b_surnamesoundex'    | surname soundex       | 'surnamesoundex' |
-| 'b_givennames'        | given names           | 'givennames' |
-| 'b_sex'               | sex                   | 'sex' |
-| 'b_birthplace'        | birth place           | 'birthplace' |
-| 'b_birthdate'         | birth date            | 'birthdate' |
-| 'b_calcbirth'         | calc birth            | 'calcbirth' |
-| 'b_parentsmarried'    | parents married       | 'parentsmarried' |
-| 'b_fathername'        | father's name         | 'fathername' |
-| 'b_fatheroccupation'  | father's occupation   | 'fatheroccupation' |
-| 'b_fatheroccplace'    | father's occplace     | 'fatheroccplace' |
-| 'b_mothername'        | mother's name         | 'mothername' |
-| 'b_motheroccupation'  | mother's occupation   | 'motheroccupation' |
-| 'b_motheroccplace'    | mother's occplace     | 'motheroccplace' |
-| 'b_formerhusband'     | former husband        | 'formerhusband' |
-| 'b_marriageplace'     | marriage place        | 'marriageplace' |
-| 'b_marriagedate'      | marriage date         | 'marriagedate' |
-| 'b_accoucheur'        | accoucheur            | 'accoucheur' |
-| 'b_informant'         | informant             | 'informant' |
-| 'b_informantres'      | informant res         | 'informantres' |
-| 'b_informantrel'      | informant rel         | 'informantrel' |
-| 'b_regdate'           | registration date     | 'regdate' |
-| 'b_registrar'         | registrar             | 'registrar' |
-| 'b_remarks'           | remarks               | 'remarks' |
-| 'b_image'             | image                 | 'image' |
-| 'b_originalvolume'    | original volume       | 'originalvolume', 'volume' |
-| 'b_originalpage'      | original page         | 'originalpage', 'page' |
-| 'b_originalitem'      | original item         | 'originalitem', 'item' |
-| 'b_idir'              | idir                  | 'idir' |
-| 'b_changedby'         | changed by            | 'changedby' |
-| 'b_changedate'        | changed date          | 'changedate' |
+| 'regdomain'         | domain                |  'domain' |
+| 'regyear'           | registration year     |  'year' |
+| 'regnum'            | registration num      |  'num' |
+| 'regcounty'         | registration county   |  'county' |
+| 'regtownship'       | registration township | , 'township' |
+| 'msvol'             | Ontario Archives microfilm reel   |  |
+| 'surname'           | surname               | |
+| 'surnamesoundex'    | surname soundex       |  |
+| 'givennames'        | given names           | |
+| 'sex'               | sex                   | |
+| 'birthplace'        | birth place           |  |
+| 'birthdate'         | birth date            |  |
+| 'calcbirth'         | calc birth            |  |
+| 'parentsmarried'    | parents married       |  |
+| 'fathername'        | father's name         |  |
+| 'fatheroccupation'  | father's occupation   |  |
+| 'fatheroccplace'    | father's occplace     | |
+| 'mothername'        | mother's name         | |
+| 'motheroccupation'  | mother's occupation   |  |
+| 'motheroccplace'    | mother's occplace     |  |
+| 'formerhusband'     | former husband        |  |
+| 'marriageplace'     | marriage place        |  |
+| 'marriagedate'      | marriage date         | |
+| 'accoucheur'        | accoucheur            |  |
+| 'informant'         | informant             |  |
+| 'informantres'      | informant res         |  |
+| 'informantrel'      | informant rel         |  |
+| 'regdate'           | registration date     |  |
+| 'registrar'         | registrar             | |
+| 'remarks'           | remarks               |  |
+| 'image'             | image                 | |
+| 'originalvolume'    | original volume       | 'volume' |
+| 'originalpage'      | original page         |  'page' |
+| 'originalitem'      | original item         |  'item' |
+| 'idir'              | idir                  |  |
+| 'changedby'         | changed by            |  |
+| 'changedate'        | changed date          |  |
 
 
 
