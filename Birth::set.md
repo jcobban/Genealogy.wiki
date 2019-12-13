@@ -13,18 +13,18 @@ This is overloaded as follows:
 
 | field name | action |
 | ---------- | ------ |
-| 'b_regdomain'      | throw exception. Cannot be changed. |
-| 'b_regyear'        | throw exception. Cannot be changed. |
-| 'b_regnum'         | throw exception. Cannot be changed. |
-| 'b_surnamesoundex' | throw exception. Cannot be changed. |
-| 'b_changedby'      | throw exception. Cannot be changed. |
-| 'b_changedate'     | throw exception. Cannot be changed. |
-| 'b_calcbirth'      | throw exception. Cannot be changed. |
-| 'b_birthdate'      | computes 'b_calcbirth'              |
-| 'b_msvol'          | If supplied value is not numeric, set to 0. |
-| 'b_idir'           | If supplied value is not numeric, set to 0. |
-| 'b_originalvolume' | If supplied value is not numeric, set to 0. |
-| 'b_originalpage'   | If supplied value is not numeric, set to 0. |
-| 'b_originalitem'   | If supplied value is not numeric, set to 0. |
+| 'regdomain'      | throw exception. Cannot be changed. |
+| 'regyear'        | throw exception. Cannot be changed. |
+| 'regnum'         | throw exception. Cannot be changed. |
+| 'surnamesoundex' | throw exception. Cannot be changed. |
+| 'changedby'      | throw exception. Cannot be changed. |
+| 'changedate'     | throw exception. Cannot be changed. |
+| 'calcbirth'      | throw exception. Cannot be changed. |
+| 'birthdate'      | computes 'b_calcbirth'              |
+| 'msvol'          | If supplied value is not numeric, set to 0. |
+| 'idir'           | If supplied value is not numeric, set to 0. |
+| 'originalvolume' | If supplied value is not numeric, set to 0. |
+| 'originalpage'   | If supplied value is not numeric, set to 0. |
+| 'originalitem'   | If supplied value is not numeric, set to 0. |
 
 Next: [$birth->save($xml)](https://github.com/jcobban/Genealogy/wiki/Birth::save)
