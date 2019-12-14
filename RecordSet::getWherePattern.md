@@ -26,4 +26,4 @@ Also note that the SQL uses the original implementation of regular expressions, 
 
 This returns a string containing a fragment of an SQL expression that can be substituted into a MySQL WHERE clause
 
-Next: [$recordset->getSurnameChk($value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk)
+Next: [$recordset->getSurnameChk($table,$value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk)
