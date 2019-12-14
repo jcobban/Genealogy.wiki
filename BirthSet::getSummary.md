@@ -8,12 +8,12 @@ This returns an array with one record per year.each row of which is an array con
 | index | contents |
 | ----- | -------- |
 | 0	| year of registrations |
-| 2	| number of marriage registrations transcribed |
+| 1	| number of marriage registrations transcribed |
 | 2	| number of marriage registrations linked to tree |
 
 Example:
 ```php
-  $marriages	= new MarriageSet(array('domain' => 'CAON'));
+  $marriages	    = new MarriageSet(array('domain' => 'CAON'));
   $result	    = $marriages->getSummary();
 ```	 
 Next: [$marriageset->getStatistics()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getStatistics)
