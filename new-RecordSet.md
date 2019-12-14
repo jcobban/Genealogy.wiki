@@ -20,8 +20,8 @@ Special identifiers that may be used in the second parameter are:
 | `'order'`     | to set the contents of the ORDER BY clause |
 | `'loosesurname'` | if set to `'Y'`, `'y'`, or `boolean true` causes the `'surname'` field to be compared using a looser algorithm, as discussed in [$recordset->getSurnameChk($table, $value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk).  |
 | ``'`offset`'`` or `'"offset"'` | to reference a field with the name "offset" |
-| ``'`limit`'`` or `'"limit"'`   | to reference a field with the name "limie" |
-| ``'`groupby`'`` or `'"order"'` | to reference a field with the name "groupby" |
+| ``'`limit`'`` or `'"limit"'`   | to reference a field with the name "limit" |
+| ``'`groupby`'`` or `'"groupby"'` | to reference a field with the name "groupby" |
 | ``'`order`'`` or `'"order"`'   | to reference a field with the name "order" |
 | integer     | the parameter value is an associative array of `'fieldname' => value` pairs which are combined by operator OR |
 
