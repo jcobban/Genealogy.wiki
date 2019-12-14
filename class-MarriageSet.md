@@ -8,5 +8,8 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 
 ### Table of Contents
 * [new MarriageSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-MarriageSet)
+* [$marriageSet->getSummary()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getSummary)
+* [$marriageSet->getStatistics()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getStatistics)
+* [$marriageSet->getCountyStatistics()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getCountyStatistics)
 
-Next: [new MarriageSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-MarriageSet)
+Next: [class MethodistBaptism](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptism)
