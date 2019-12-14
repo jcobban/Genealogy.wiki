@@ -26,4 +26,4 @@ In addition to the fields in the `Marriage` and `MarriagIndi` records there are 
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class MethodistBaptism](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptism)
+Next: [$marriageset->getSummary()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getSummary)
