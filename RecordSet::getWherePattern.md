@@ -23,4 +23,7 @@ Note the "as if performed using the MySQL REGEXP operator".  Since support for c
 
 Also note that the SQL uses the original implementation of regular expressions, not the PERL-compatible regular expressions implemented by most programming languages.
 
+
+This returns a string containing a fragment of an SQL expression that can be substituted into a MySQL WHERE clause
+
 Next: [$recordset->getSurnameChk($value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk)
