@@ -13,4 +13,6 @@ The parameters for this method are:
 | $table    | The table being searched. Note that if this specifies 'Names', or its internal version 'tblNX', the search is actually done using the fields in the associated instance of [class Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname). |
 | $value    | The string value used for the comparison. | 
 
+This returns a string containing a fragment of an SQL expression that can be substituted into a MySQL WHERE clause
+
 Next: [$recordset->rewind()](https://github.com/jcobban/Genealogy/wiki/RecordSet::rewind)
