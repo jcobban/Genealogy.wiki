@@ -1,19 +1,20 @@
-# $birthSet->getSummary()
+# $marriageSet->getSummary()
 
-Up: [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
+Up: [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
 
-Get year by year statistics for birth registrations.
+Get year by year statistics for marriage registrations.
 This returns an array with one record per year.each row of which is an array containing the following values:	
 
 | index | contents |
 | ----- | -------- |
 | 0	| year of registrations |
-| 1	| number of birth registrations transcribed |
-| 2	| number of birth registrations linked to tree |
+| 2	| number of marriage registrations transcribed |
+| 2	| number of marriage registrations linked to tree |
 
 Example:
 ```php
-$births	= new BirthSet(array('domain' => 'CAON'));
-$result	= $births->getSummary();
+  $marriages	= new MarriageSet(array('domain' => 'CAON'));
+  $result	    = $marriages->getSummary();
 ```	 
-Next: [$set->getStatistics()](https://github.com/jcobban/Genealogy/wiki/BirthSet::getStatistics)
+Next: [$marriageset->getStatistics()](https://github.com/jcobban/Genealogy/wiki/MarriageSet::getStatistics)
+
