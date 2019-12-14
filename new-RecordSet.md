@@ -12,17 +12,17 @@ This constructor creates a new instance of RecordSet.   The parameters for this 
 
 Special identifiers that may be used in the second parameter are:
 
-| name        | function |
-| ----------- | -------- |
+| name          | function |
+| ------------- | -------- |
 | `'offset'`    | to set the contents of the OFFSET clause |
 | `'limit'`     | to set the contents of the LIMIT clause |
 | `'groupby'`   | to set the contents of the GROUP BY clause |
 | `'order'`     | to set the contents of the ORDER BY clause |
 | `'loosesurname'` | if set to `'Y'`, `'y'`, or `boolean true` causes the `'surname'` field to be compared using a looser algorithm, as discussed in [$recordset->getSurnameChk($table, $value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk).  |
-| ``'`offset`'`` or `'"offset"'` | to reference a field with the name "offset" |
-| ``'`limit`'`` or `'"limit"'`   | to reference a field with the name "limit" |
-| ``'`groupby`'`` or `'"groupby"'` | to reference a field with the name "groupby" |
-| ``'`order`'`` or `'"order"`'   | to reference a field with the name "order" |
+| `'"offset"'`  | to reference a field with the name "offset" |
+| `'"limit"'`   | to reference a field with the name "limit" |
+| `'"groupby"'` | to reference a field with the name "groupby" |
+| `'"order"'`   | to reference a field with the name "order" |
 | integer     | the parameter value is an associative array of `'fieldname' => value` pairs which are combined by operator OR |
 
 If an unrecoverable problem occurs in this constructor, the constructor throws an Exception but the only situations where this would happen indicate a logic error in the application, for example a failure to establish a connection to the database server or a bug in creating the SQL statement.  Most errors are reported by adding text onto the warnings report displayed by calling the global function `showtrace()`, or including the insertion point `$TRACE` in a template, and ignoring the invalid parameter.
