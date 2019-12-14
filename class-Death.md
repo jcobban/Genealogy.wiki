@@ -70,4 +70,4 @@ This record presents the following fields:
 * [$death->save($xml)](https://github.com/jcobban/Genealogy/wiki/Death::delete)
 * [$death->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Death::save)
 
-Next: [new Death($parms)](https://github.com/jcobban/Genealogy/wiki/new-Death)
+Next: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
