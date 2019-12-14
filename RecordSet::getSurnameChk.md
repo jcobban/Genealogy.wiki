@@ -16,6 +16,7 @@ The parameters for this method are:
 This returns a string containing a fragment of an SQL expression that can be substituted into a MySQL WHERE clause.  For example:
 
 `$recordset->getSurnameChk('Person','Smith')` returns "`tblIR.Surname REGEXP '^sm[eiy]*th?`"
+
 `$recordset->getSurnameChk('Names','Newman')` returns "`(tblNR.SoundsLike=LEFT(SOUNDEX('Newman')) OR tblNR.SoundsLike=LEFT(SOUNDEX('Newmans')))`"
 
 Next: [$recordset->rewind()](https://github.com/jcobban/Genealogy/wiki/RecordSet::rewind)
