@@ -17,8 +17,8 @@ Note the "as if performed using the MySQL REGEXP operator".  Since support for c
 * getWherePattern('fldname', 'value$') generates "`RIGHT(fldname,5)='value'`", that is a match if 'value' appears at the end of the value of fldname.  The length is the length of the $value parameter.
 * getWherePattern('fldname', '^value$') generates "`fldname='value'`", that is equality, bearing in mind that by default all string comparisons in SQL are case-insensitive.
 * getWherePattern('fldname', 'LIKE value') generates "`fldname LIKE 'value'`".  See the documentation for SQL LIKE.  For clarity the value parameter can be specified as a quoted string, for example, "`LIKE 'value'`".  In that case it is necessary to escape characters that cannot be contained in a quoted string, in particular the apostrophe character "'".  That is you can specify:
-** `getWherePattern('surname', "LIKE O'Re%")` or
-** `getWherePattern('surname', "LIKE 'O\'Re%'")`
+* `getWherePattern('surname', "LIKE O'Re%")` or
+* `getWherePattern('surname', "LIKE 'O\'Re%'")`
 * `getWherePattern('fldname', "!value")` generates the SQL expression "`\`fldname\`!='$value'`" to select all instances where fldname does not match the value.
 
 Also note that the SQL uses the original implementation of regular expressions, not the PERL-compatible regular expressions implemented by most programming languages.
