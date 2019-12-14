@@ -125,6 +125,7 @@ For these reasons this implementation has two features:
 * [class CountyMarriageSet](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageSet)
 * [class CountySet](https://github.com/jcobban/Genealogy/wiki/class-CountySet)
 * [class Death](https://github.com/jcobban/Genealogy/wiki/class-Death)
+* [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
 * [class District](https://github.com/jcobban/Genealogy/wiki/class-District)
 * [class Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain)
 * [class DomainSet](https://github.com/jcobban/Genealogy/wiki/class-DomainSet)
