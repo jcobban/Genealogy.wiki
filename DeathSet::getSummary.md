@@ -1,6 +1,6 @@
 # $deathSet->getSummary()
 
-Up: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
+Up: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
 
 Get year by year statistics for death registrations.
 This returns an array with one record per year.each row of which is an array containing the following values:	
