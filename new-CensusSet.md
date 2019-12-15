@@ -13,7 +13,7 @@ $parms may be:
 * an associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance.  The	 parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. 
 * an array of instances of the [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census)
  to be converted into a `RecordSet`. 
-* If this parameter is omitted, or is `null`, the object contains every record in the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters.
+* If this parameter is omitted, or is `null`, the object  is empty.  That is `$set->count()` is zero.
 
 The field names that may be specified in the associative array format are:
 
