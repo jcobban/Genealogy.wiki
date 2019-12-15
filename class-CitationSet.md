@@ -6,5 +6,4 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 ### Table of Contents
 * [new CitationSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-CitationSet)
 
-Next: [new CitationSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-CitationSet)
-
+Next: [class Concession](https://github.com/jcobban/Genealogy/wiki/class-Concession)
