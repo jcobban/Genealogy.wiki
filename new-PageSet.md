@@ -9,10 +9,24 @@ The constructor for an instance of PageSet takes one parameter:
 | --------- | ----------- |
 | $parms    | identifies the database records to be associated with this instance.  This is an associative array. |
 
-$parms may be:
-* An associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. The parameter can also be an array of instances of the class Census to be converted into a RecordSet. If this parameter is omitted, or null, the object contains every record in the table in the default order for the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters.
+`$parms` may be:
+* an associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance. 
+* an array of instances of the [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page) to be converted into a `RecordSet`. 
+* If this parameter is omitted, or is `null`, the object  is empty.  That is `$set->count()` is zero.
 
-The following examples show to ways to obtain a PageSet containing all of the instances of Page in a particular enumeration division represented by class SubDistrict:
+
+The field names that may be specified in the associative array format include:
+
+| field name | description |
+| ----------- | ----------- | 
+| 'limit'     | maximum number of entries to return |
+| 'offset'    | offset for retrieving part of the response set |
+| 'orderby'   | value of the ORDER BY clause to override the default from `class DontMergeEntry` |
+| 'groupby'   | value of the GROUP BY clause |
+
+
+
+The following examples show two ways to obtain a PageSet containing all of the instances of Page in a particular enumeration division represented by class SubDistrict:
 ```php
 $set	 = new PageSet(array('census'	=> 'CA1891',
 			     'distid'	=> 89,	
