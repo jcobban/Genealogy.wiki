@@ -7,7 +7,7 @@ This constructor creates a new instance of RecordSet.   The parameters for this 
 |  parameter  | description |
 | ----------- | ----------- |
 | $tableName  | A string containing the name of the table containing the records that are to be manipulated by this instance.  This is one of:  an internal SQL table name or one of the synonyms defined in class Record, or a comma-separated list of table names which are to be searched in a UNION, or  a table name followed by a JOIN expression in which all of the table names may be either internal names or synonyms. |
-| $parameters | An associative array of `'fieldname' => value` pairs to define the subset of the records in the table that are represented by this instance.   The parameter can also be an array of instances of the class implied by $tableName to be converted into a RecordSet, including an empty array, in which case the array is converted to a RecordSet. If this parameter is omitted, or `null`, the resulting object represents every record in the table in the default order for the table.  If the table contains a large number of records you will not be able to iterate over them. |
+| $parameters | An associative array of `'fieldname' => value` pairs to define the subset of the records in the table that are represented by this instance.   The parameter can also be an array of instances of the class implied by `$tableName` to be converted into a `RecordSet` If this parameter is omitted, or `null` the resulting object is an empty `RecordSet`. |
 | $fields   | If a UNION of tables is specified then all of the tables would have to implement the exact same set of fields with at least compatible data types.  If this is not the case then this parameter is used to specify the real names of the fields that are to be included in the set.  This field is also used with a JOIN of tables as otherwise the response would contain all of the fields in all of the tables. |
 
 Special identifiers that may be used in the second parameter are:
@@ -30,7 +30,18 @@ If an unrecoverable problem occurs in this constructor, the constructor throws a
 Examples:
 ```php
 $smiths	        = new RecordSet('Names', array('surname' => 'Smith','limit' => 20, 'offset' => 0));
-$domains	= new RecordSet('Domains');	// all Domains
+$domains	= new RecordSet('Domains');	// empty set of Domains
+$offset         = 0;
+do {
+    $domains	= new RecordSet('Domains',
+                                array('limit' => 20,
+                                      'offset' => $offset));	// set of all Domains 20 at a time
+    foreach ($domains as $id => $domain)
+    {
+        ...
+    }
+    $offset     += 20;
+} while(count($domains) == 20);
 $entries	= new RecordSet('tblDM ' .
 		    'JOIN tblIR AS 'Left' ON IdirLeft='Left'.Idir '.
 		    'JOIN tblIR AS 'Right' ON IdirRight='Right'.Idir',
