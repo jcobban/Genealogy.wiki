@@ -7,9 +7,12 @@ The constructor for an instance of UserSet takes one parameter:
 
 | parameter | description |
 | --------- | ----------- |
-| $parms    | identifies the database records to be associated with this instance.  This is an associative array. |
+| $parms    | identifies the database records to be associated with this instance.  This is an array. |
 
-$parms is an associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. The parameter can also be an array of instances of the class User to be converted into a RecordSet. If this parameter is omitted, or null, the object contains every record in the table in the default order for the table.  However if the table contains a large number of records you will not be permitted to iterate over them if you have not taken the precaution of passing the 'offset' and 'limit' parameters.
+`$parms` may be: 
+* an associative array of `fieldname => value pairs` to define the subset of the records in the SQL table that are represented by this instance. 
+* an array of instances of the [class User](https://github.com/jcobban/Genealogy/wiki/class-User) to be converted into a `RecordSet`. 
+* If this parameter is omitted, or is `null`, the object  is empty.  That is `$set->count()` is zero.
 
 The fieldnames which may be specified in this associative array are as follows:
 
