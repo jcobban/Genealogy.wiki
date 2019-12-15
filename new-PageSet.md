@@ -2,7 +2,7 @@
 
 Up: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
 
-The constructor for an instance of PageSet takes one parameter: 
+The constructor for an instance of `PageSet` takes one parameter: 
 
 
 | parameter | description |
