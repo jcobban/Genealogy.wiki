@@ -8,4 +8,4 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 ### Table of Contents
 * [new PageSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-PageSet)
 
-Next: [new PageSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-PageSet)
+Next: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
