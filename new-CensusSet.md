@@ -1,4 +1,4 @@
-# new CensusLineSet($parms)
+# new CensusSet($parms)
 
 Up: [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
 
