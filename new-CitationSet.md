@@ -15,21 +15,14 @@ $parms may be:
  to be converted into a `RecordSet`. 
 * If this parameter is omitted, or is `null`, the object  is empty.  That is `$set->count()` is zero.
 
-The field names that may be specified in the associative array format are:
+The field names that may be specified in the associative array format include:
 
 | field name | description | synonyms |
 | ----------- | ----------- | -------- |
-| 'censusid'  | a single string or an array of strings | 'id', 'code' |
-| 'cc'        | an ISO 3166-1 two character country code | 'countrycode' |
-| 'year'      | the enumeration year | |
-| 'name'      | string pattern to match to census names | |
-| 'linesperpage' | number of lines per page in original input form | |
-| 'province'  | province or state code within the country | 'state' |
-| 'collective' | null, 0, or 1 | |
-| 'partof'    | null or ISO 3166-1 two character country code | |
-| 'provinces' | null or exact match string | 'states' |
 | 'limit'     | maximum number of entries to return |
 | 'offset'    | offset for retrieving part of the response set |
+| 'orderby'   | value of the ORDER BY clause to override the default from `class Citation` |
+| 'groupby'   | value of the GROUP BY clause |
 
 For example:
 
