@@ -8,4 +8,4 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 ### Table of Contents
 * [new UserSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-UserSet)
 
-Next: [new UserSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-UserSet)
+Next: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
