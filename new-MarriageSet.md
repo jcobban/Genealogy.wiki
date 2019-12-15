@@ -2,17 +2,17 @@
 
 Up: [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
 
-The constructor for an instance of MarriageSet takes one parameter: 
+The constructor for an instance of `MarriageSet` takes one parameter: 
 
 
 | parameter | description |
 | --------- | ----------- |
-| $parms    | identifies the database records to be associated with this instance.  This is an associative array. |
+| $parms    | identifies the database records to be associated with this instance.  This is an array. |
 
 `$parms` may be:
-* An associative array of `fieldname => value` pairs to define the subset of the	 records in the SQL table that are represented by this instance.  The parameters 'offset', 'limit', 'groupby',and 'order' are reserved to set the OFFSET, LIMIT, GROUP BY and ORDER BY clauses. 
-* The parameter can also be an array of instances of the `class Marriag`e to be converted into a `RecordSet`. 
-* If this parameter is omitted, or `null`, the object c  is empty.  That is `$set->count()` is zero.
+* An associative array of `fieldname => value` pairs to define the subset of the records in the SQL table that are represented by this instance.
+* The parameter can also be an array of instances of the `class Marriage` to be converted into a `RecordSet`. 
+* If this parameter is omitted, or `null`, the object is empty.  That is `$set->count()` is zero.
 
 In addition to the fields in the `Marriage` and `MarriagIndi` records there are additional field names:
 
@@ -26,8 +26,6 @@ In addition to the fields in the `Marriage` and `MarriagIndi` records there are 
 | 'offset'    | offset for retrieving part of the response set |
 | 'orderby'   | value of the ORDER BY clause to override the default from `class DontMergeEntry` |
 | 'groupby'   | value of the GROUP BY clause |
-
-
 
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
