@@ -22,6 +22,6 @@ $ocfas		= new OcfaSet($getParms);
 ```
 returns the set of instances of class Ocfa which match the specified county name.
 
-Next: [$ocfaSet->getSummary()](https://github.com/jcobban/Genealogy/wiki/OcfaSet::getSummary)
+Next: [$ocfaSet->getStatistics()](https://github.com/jcobban/Genealogy/wiki/OcfaSet::getStatistics)
 
 
