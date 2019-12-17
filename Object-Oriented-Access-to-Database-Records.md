@@ -144,6 +144,7 @@ For these reasons this implementation has two features:
 * [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
 * [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname)
 * [class Ocfa](https://github.com/jcobban/Genealogy/wiki/class-Ocfa)
+* [class OcfaSet](https://github.com/jcobban/Genealogy/wiki/class-OcfaSet)
 * [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page)
 * [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
 * [class Participant](https://github.com/jcobban/Genealogy/wiki/class-Participant)
