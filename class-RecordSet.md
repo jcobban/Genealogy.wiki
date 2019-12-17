@@ -15,6 +15,7 @@ This is a base class that implements common functionality for accessing a set of
 * [class DomainSet](https://github.com/jcobban/Genealogy/wiki/class-DomainSet)
 * [class DontMergeEntrySet](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntrySet)
 * [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
+* [class OcfaSet](https://github.com/jcobban/Genealogy/wiki/class-OcfaSet)
 * [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
 * [class PersonSet](https://github.com/jcobban/Genealogy/wiki/class-PersonSet)
 * [class SubDistrictSet](https://github.com/jcobban/Genealogy/wiki/class-SubDistrictSet)
