@@ -8,7 +8,7 @@ The `class TemplateTag` implements the methods of the [interface ArrayAccess](ht
 | --------- | ----------- |
 | $key      | a string which is used to search the children of this tag for a match on either the data-key attribute or the position under this tag |
 
-For example the shared translate template `'TranTabfr.html'`, which contains translations to French, contains the following tables, among others:
+For example the shared translate template `'TranTabfr.html'`, which encapsulates translations to French, includes the following tables, among others:
 
 ```html
     <div id="LMonths">
