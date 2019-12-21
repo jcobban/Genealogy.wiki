@@ -43,6 +43,7 @@ To these are added several tables for managing access by multiple users to a sha
 | RecOwners | Track users who have the authority to update specific records in the database. | [RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner) |
 | Blogs     | Record blog entries applying to any table record | [Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog) |
 | SqlLog    | Log SQL updates to trace and permit backing out. | [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log) |
+| Advertisers     | Information about advertisers on the site | [Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser) |
 
 Another group of tables are added to manage transcriptions of original sources:
 
@@ -105,6 +106,7 @@ For these reasons this implementation has two features:
 * [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
 * [class RecordSet](https://github.com/jcobban/Genealogy/wiki/class-RecordSet)
 * [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)
+* [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser)
 * [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
 * [class BirthSet](https://github.com/jcobban/Genealogy/wiki/class-BirthSet)
 * [class Blog](https://github.com/jcobban/Genealogy/wiki/class-Blog)
