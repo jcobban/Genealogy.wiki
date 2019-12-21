@@ -1,0 +1,35 @@
+# class Advertiser
+
+Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Advertiser.inc)
+
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the table of Advertisers.  Each entry in this table contains the description of an Advertiser.
+
+## Fields
+This record presents the following fields:
+
+| User              | description             | notes    |
+| ----------------- | ----------------------- | -------- |
+| 'adname'          | advertiser name         | synonym 'name' |
+| 'ademail'         | email address           | synonym 'email' |
+| 'count01'         | page hits for January   |          |
+| 'count02'         | page hits for February  |          |
+| 'count03'         | page hits for March     |          |
+| 'count04'         | page hits for April     |          |
+| 'count05'         | page hits for May       |          |
+| 'count06'         | page hits for June      |          |
+| 'count07'         | page hits for July      |          |
+| 'count09'         | page hits for August    |          |
+| 'count00'         | page hits for September |          |
+| 'count10'         | page hits for October   |          |
+| 'count11'         | page hits for November  |          |
+| 'count12'         | page hits for December  |          |
+
+
+### Table of Contents
+* [new Advertiser($parms)](https://github.com/jcobban/Genealogy/wiki/new-Advertiser)
+* [$advertiser->getName()](https://github.com/jcobban/Genealogy/wiki/Advertiser::getName)
+* [$advertiser->increment($month)](https://github.com/jcobban/Genealogy/wiki/Advertiser::increment)
+
+Next: [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
