@@ -1,0 +1,7 @@
+# $advertiser->increment($month)
+
+Up: [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser)
+
+This method increments the access counter for the specified month by 1.  If the value of the parameter is not between 1 and 12 the request is ignored.
+
+Next: [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
