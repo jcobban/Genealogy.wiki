@@ -55,4 +55,4 @@ This class defines the following constants which are used in the `'kind'` field 
 * [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
 * [$address->mergeAddresses($from)](https://github.com/jcobban/Genealogy/wiki/Address::mergeAddresses)
 
-Next: [new Address($parms)](https://github.com/jcobban/Genealogy/wiki/new-Address)
+Next: [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser)
