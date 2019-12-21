@@ -10,4 +10,4 @@ This merges any references in the family tree to any of the Address records iden
 
 The instances of Address identified by $from are deleted.
 
-Next: [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth)
+Next: [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser)
