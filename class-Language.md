@@ -28,4 +28,4 @@ This record presents the following fields:
 * [$language->getCountry()](https://github.com/jcobban/Genealogy/wiki/Language::getCountry)
 * [$language->getSorry()](https://github.com/jcobban/Genealogy/wiki/Language::getSorry)
 
-Next: [new Language($parms)](https://github.com/jcobban/Genealogy/wiki/new-Language)
+Next: [class LegacyHeader](https://github.com/jcobban/Genealogy/wiki/class-LegacyHeader)
