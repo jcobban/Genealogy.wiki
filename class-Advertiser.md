@@ -25,6 +25,7 @@ This record presents the following fields:
 | 'count10'         | page hits for October   |          |
 | 'count11'         | page hits for November  |          |
 | 'count12'         | page hits for December  |          |
+| 'row'             | numeric identifier      |          |
 
 
 ### Table of Contents
