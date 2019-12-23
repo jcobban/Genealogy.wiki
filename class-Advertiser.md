@@ -30,16 +30,16 @@ This record presents the following fields:
 Most records in this class have a non-empty advertiser name, but a special entry also exists which has an empty advertiser name.  It is used to maintain a global counter, in the 'count01' column, used to select the next advertisement to display.
 
 ```
-        $getparms               = array('adname' => '[a-zA-Z0-9]+');
-        $advertisers            = new RecordSet('Advertisers',
-                                                $getparms);
-        $info                   = $advertisers->getInformation();
-        $count                  = $info['count'];
-        $counterRec             = new Advertiser(array('adname' => ''));
-        $counterRec->increment('01');
-        $index	                = ($counterRec['count01'] % $count) + 1;
-        $advertiser             = new Advertiser(array('row' => $index));
-        $adname                 = $advertiser['adname'];
+  $getparms               = array('adname' => '[a-zA-Z0-9]+');
+  $advertisers            = new RecordSet('Advertisers',
+                                          $getparms);
+  $info                   = $advertisers->getInformation();
+  $count                  = $info['count'];
+  $counterRec             = new Advertiser(array('adname' => ''));
+  $counterRec->increment('01');
+  $index	          = ($counterRec['count01'] % $count) + 1;
+  $advertiser             = new Advertiser(array('row' => $index));
+  $adname                 = $advertiser['adname'];
 ```
  
 ### Table of Contents
