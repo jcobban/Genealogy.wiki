@@ -4,7 +4,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/User.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the User  table (Users).  Each entry in this table contains the description of a User.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the User  table (Users).  Each entry in this table contains the description of a registered `User` of the site.
 
 ## Fields
 This record presents the following fields:
@@ -38,6 +38,7 @@ This class defines the following constants which control whether specific servic
 * [$user->getName()](https://github.com/jcobban/Genealogy/wiki/User::getName)
 * [$user->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/User::set)
 * [$user->setPassword($value)](https://github.com/jcobban/Genealogy/wiki/User::setPassword)
+* [$user->chkPassword($value)](https://github.com/jcobban/Genealogy/wiki/User::chkPassword)
 * [$user->save($xml)](https://github.com/jcobban/Genealogy/wiki/User::save)
 
 Next: [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
