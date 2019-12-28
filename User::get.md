@@ -14,9 +14,10 @@ It overloads the base implementation as follows:
 | ----------- | ----------- |
 | 'id'        | The id field is managed by the database server.  If the current record does not exist in the database `$user->get('id')` inserts the record in order to request the server to assign a value. |
 | 'usemail'   | returns a non-zero value if the corresponding bit in `'options'` is non-zero, otherwise zero. |
+| 'password'  | always returns `null`. There is no way to get the plain text of the password. |
 
 
-This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
+This method returns the current value of the field. This method returns `null` if the field name does not correspond to any field in the record, and generates a warning message.
 
 
 Next: [$user->getId()](https://github.com/jcobban/Genealogy/wiki/User::getId)
