@@ -88,6 +88,16 @@ To represent sets of Records for the purpose of generating reports, updating mul
 
 ## Lessons Learned
 
+### Multiple Parameters
+
+If a function has multiple parameters then there is a possibility that the invoking code will invoke the function with the parameters in the wrong order. This is a corollary to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law) which in its oldest attested form is "If an aircraft part can be installed incorrectly, someone will install it that way".
+
+One way to reduce the number of parameters to a function is where one of the parameters is a reference to an object.  An object combines information with behavior and is generally anything more complicated than a simple number; for example an array, a string, or a structure combined multiple attributes. Unlike C++ and other languages which added object-oriented programming (OOP) constructs to an existing language, the volunteers in charge of the definition of PHP have chosen to not add object-oriented behavior to the built-in string and array types.
+
+However where implementing an object-oriented method would still leave multiple parameters another way to reduce those multiple parameters to a single parameter is to use keyword parameters. That is to replace the multiple parameters with an associative array parameter.  In particular some of the older class definitions in this application originally had multiple parameters to the constructor because they implemented objects whose unique key consisted of multiple identifiers, that is generally a hierarchy of identifiers.  All such classes have been changed to accept a single associative array identifying the parameters by name, but for backwards compatibility the old multiple parameter format is still accepted but is converted internally to an associative array.
+
+### Constructors are Blunt Instruments
+
 One of the lessons I learned while developing this project was that constructors introduce a number of risks.
 
 Firstly if the only way for a script to obtain class instances is through a constructor and the script invokes other scripts you will end up with multiple objects which all represent the same table record.  This is both inefficient, since the table record is read multiple times, and introduces potential problems since changes made to one copy of the instance are not reflected in the other copies.
