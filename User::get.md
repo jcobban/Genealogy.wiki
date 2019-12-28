@@ -12,7 +12,7 @@ It overloads the base implementation as follows:
 
 | field name  | description |
 | ----------- | ----------- |
-| 'id'        | The id field is managed by the database server.  If the current record does not exist in the database `$user->get('id')` inserts the record in order to request the server to assign a value. |
+| 'id'        | The `id` field is managed by the database server.  If the current record does not exist in the database this returns `null`. Use of this field is deprecated because both 'username' and 'email' are external unique keys.  |
 | 'usemail'   | returns a non-zero value if the corresponding bit in `'options'` is non-zero, otherwise zero. |
 | 'password'  | always returns `null`. There is no way to get the plain text of the password. |
 
