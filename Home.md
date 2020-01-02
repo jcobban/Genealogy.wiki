@@ -1,5 +1,5 @@
 # Summary
-The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.
+The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.  This includes the ability to collaborate on documenting the service through this Wiki, and the ability to collaborate on the implementation through GitHub.
 
 This code is the implementation of the site [genealogy.jamescobban.net](https://www.jamescobban.net/genealogy.php).
 
