@@ -12,19 +12,19 @@ This record presents the following fields:
 | name                  | description           | synonyms |
 | --------------------- | --------------------- | -------- |
 | 'idnx'                | unique numeric identifier | 'id'  |
-| 'idir'                | reference to instance of Person |   |
-| 'surname'             | surname               |   |
+| 'idir'                | reference to instance of [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) |   |
+| 'surname'             | surname.  This is the key of the associated instance of [Surname](https://github.com/jcobban/Genealogy/wiki/class-Surname)  |   |
 | 'soundslike'          | SOUNDEX code for the surname |   |
-| 'givenname'           | givenname             |   |
+| 'givenname'           | given names             |   |
 | 'prefix'              | text which appears before name |   |
-| 'title'               | text which appears after name |   |
+| 'title'               | text which appears after name | 'suffix'  |
 | 'userref'             | user defined reference |   |
 | '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or integer -1, 0, or positive.  The fieldname must be enclosed in backticks to prevent conflict with the `ORDER BY` clause.  This is also one reason why a more intuitive synonym is defined. | 'type'  |
-| 'marriednamecreatedby'| married name created by | 'createdby'  |
-| 'birthsd'             | birthsd               |   |
+| 'marriednamecreatedby'| married name created by: 0  = not a married name, 1  = rule generated married name, 2  = user created married name	 | 'createdby'  |
+| 'birthsd'             | not used by this implementation  |   |
 | 'preferredaka'        | 1 if this is the preferred "also known as" name. |   |
 | 'akanote'             | notes                 | 'namenote', 'notes'  |
-| 'idmr'                | the unique numeric key of the associated instance of Family.  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'marriednamemaridid'  |
+| 'idmr'                | the unique numeric key of the associated instance of [Family](https://github.com/jcobban/Genealogy/wiki/class-Family) .  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'marriednamemaridid'  |
 | 'treename'            | tree name to permit implementing alternate views of the family tree for independent research projects.  |   |
 
 ## Constants
