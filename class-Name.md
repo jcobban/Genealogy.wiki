@@ -54,3 +54,6 @@ The field that provided a link to the associated record in the  Families (tblMR)
 * [$name->getFamily()](https://github.com/jcobban/Genealogy/wiki/Name::getFamily)
 * [$name->getSurnameRec()](https://github.com/jcobban/Genealogy/wiki/Name::getSurnameRec)
 
+
+Next: [class NickName](https://github.com/jcobban/Genealogy/wiki/class-NickName)
+
