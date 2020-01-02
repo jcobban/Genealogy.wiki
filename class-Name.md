@@ -14,7 +14,7 @@ This record presents the following fields:
 | 'idnx'                | unique numeric identifier | 'id'  |
 | 'idir'                | reference to instance of Person |   |
 | 'surname'             | surname               |   |
-| 'soundslike'          | soundslike            |   |
+| 'soundslike'          | SOUNDEX code for the surname |   |
 | 'givenname'           | givenname             |   |
 | 'prefix'              | text which appears before name |   |
 | 'title'               | text which appears after name |   |
@@ -25,7 +25,7 @@ This record presents the following fields:
 | 'preferredaka'        | 1 if this is the preferred "also known as" name. |   |
 | 'akanote'             | notes                 | 'namenote', 'notes'  |
 | 'idmr'                | the unique numeric key of the associated instance of Family.  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'marriednamemaridid'  |
-| 'treename'            | treename              |   |
+| 'treename'            | tree name to permit implementing alternate views of the family tree for independent research projects.  |   |
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
