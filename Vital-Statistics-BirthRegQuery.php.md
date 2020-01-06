@@ -4,6 +4,8 @@ Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/
 
 This script is used to search the table of transcriptions of a birth certificates or registrations.
 
+![Birth Registration Query](https://www.jamescobban.net/Images/BirthRegQuery.png)
+
 The title includes the name of the province or state whose birth registrations are to be searched. This cannot be altered through this dialog. It is determined by the page from which you requested this dialog.
 
 | Name          | Description   |
