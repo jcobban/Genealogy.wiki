@@ -1,6 +1,6 @@
 Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
 
-[Source Code](https://github.com/jcobban/Genealogy/blob/master/CountriesEdit.php)
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/Canada/CountriesEdit.php)
 
 This script displays a portion of the table of Countries.  This provides a path to the genealogical information maintained about all Countries.  You generally get to this page from the top level page [genealogy.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genealogy.php).
 
