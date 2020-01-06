@@ -34,6 +34,7 @@ The scripts in alphabetical order are:
 * [getRecordCommon.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordCommon.php)
 * [getRecordJson.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordJson.php)
 * [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php)
+* [LanguagesEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-LanguagesEdit.js)
 * [LanguagesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LanguagesEdit.php)
 * [LocationDialogs.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LocationDialogs.php)
 * [LocationDialogsXML.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LocationDialogsXML.php)
