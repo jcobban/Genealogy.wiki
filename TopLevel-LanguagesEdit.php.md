@@ -1,4 +1,4 @@
-Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-Implementation)
+Up: [Top Level Scripts](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/Canada/LanguagesEdit.php)
 
