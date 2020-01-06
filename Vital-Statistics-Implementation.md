@@ -3,7 +3,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 The transcription and search of vital statistics records is implemented using a set of scripts which access the database only through the object encapsulation services.
 
 * [BirthRegDetail.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail.js)
-* [BirthRegDetail.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail-php)
+* [BirthRegDetail.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail.php)
 * [BirthRegQuery.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegQuery-js)
 * [BirthRegQuery.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegQuery.php)
 * [BirthRegResponse.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegResponse-js)
