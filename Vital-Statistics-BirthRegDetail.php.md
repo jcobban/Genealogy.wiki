@@ -4,6 +4,8 @@ Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/
 
 This script is used to present a detailed view of the transcription of a single birth certificate or registration.
 
+![Birth Registration Detail View](https://www.jamescobban.net/Images/BirthRegDetail.png)
+
 ### Navigation: 
 There are three navigation buttons at the top of the page:
 
@@ -85,7 +87,7 @@ This field is used to record any comments by the registrar or clerk. You may use
 ### Image
 This field is used to specify the uniform record location (URL) that displays the image of the original registration.
 
-Clicking on Update commits the changes you have made to the database. The page also supports the keyboard short-cuts Ctrl-S and Alt-U.
+Clicking on Update commits the changes you have made to the database. The page also supports the keyboard short-cuts Ctrl-S and Alt-U.  If you have identified that this birth record belongs to an existing person in the family tree then the birth date from this record overrides the existing birth date, if it is not already a specific day, a citation to this registration is added to the person's birth event, and a citation is added to the person's name.
 
 Clicking on Clear Form resets the values of some fields to their defaults. The page also supports the keyboard short-cut Alt-C.
  
