@@ -13,27 +13,20 @@ This record presents the following fields:
 | 'idmb'            | idmb          |   |
 | 'volume'          | volume        |   |
 | 'page'            | page          |   |
-| 'district'        | district      |   |
-| 'area'            | area          |   |
-| 'givenname'       | givenname     |   |
+| 'district'        | district or county    |   |
+| 'area'            | area or township         |   |
+| 'givenname'       | given names     |   |
 | 'surname'         | surname       |   |
-| 'father'          | father        |   |
-| 'mother'          | mother        |   |
-| 'residence'       | residence     |   |
+| 'father'          | father's name        |   |
+| 'mother'          | mother's name        |   |
+| 'residence'       | residence of parents    |   |
 | 'birthplace'      | birth place    |   |
 | 'birthdate'       | birth date     |   |
 | 'baptismdate'     | baptism date   |   |
 | 'baptismplace'    | baptism place  |   |
-| 'minister'        | minister      |   |
-| 'idir'            | idir          |   |
+| 'minister'        | minister's name      |   |
+| 'idir'            | link to family tree          |   |
 
-
-
-## Constants
-This class defines the following constants which indicate the purpose to which the record is put:
-
-| constant                  | description          | value |
-| ------------------------- | -------------------- | ----- |
 
 ### Table of Contents
 * [new MethodistBaptism($parms)](https://github.com/jcobban/Genealogy/wiki/new-MethodistBaptism)
