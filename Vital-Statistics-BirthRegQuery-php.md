@@ -8,7 +8,7 @@ The title includes the name of the province or state whose birth registrations a
 
 | Name          | Description   |
 | ------------- | ------------- |
-| Identification | Permits searching for birth registrations by specifying the year of registration and the number assigned by the provincial or state Registrar when the records were indexed and microfilmed in the 1950s. Specifying the registration year and number limits responses to the records with registration number between the specified value, and that number plus the value of Count minus one. |
+| Identification | Permits searching for birth registrations by specifying the year of registration and the number assigned by the provincial or state Registrar when the records were indexed and microfilmed in the 1950s. Specifying the registration year and number limits response to the records with registration number between the specified value, and that number plus the value specified for Limit minus one. |
 | Limit | Permits specifying the maximum number of matching entries to display at a time. The default is 20 at a time.
 | Registration: County |  If specified limits the response to births registered in the specified county.
 | Registration: Township | If specified limits the response to births registered in the specified city, town, or township. For some counties this item is presented as a selection list.
