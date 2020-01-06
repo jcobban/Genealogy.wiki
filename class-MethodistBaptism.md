@@ -3,7 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/MethodistBaptism.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the MethodistBaptism  table (MethodistBaptisms).  Each entry in this table contains the transcription of a Methodist Baptism.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the MethodistBaptism  table (MethodistBaptisms).  Each entry in this table contains the transcription of a Wesleyan Methodist Baptism.
 
 ## Fields
 This record presents the following fields:
