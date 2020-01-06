@@ -15,7 +15,7 @@ The scripts in alphabetical order are:
 * [confirmUserXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-confirmUserXml.php)
 * [contactAuthor.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-contactAuthor.js)
 * [contactAuthor.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-contactAuthor.php)
-* [CountriesEdit.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountriesEdit.js)
+* [CountriesEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountriesEdit.js)
 * [CountriesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountriesEdit.php)
 * [CountryNamesEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountryNamesEdit.js)
 * [CountryNamesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountryNamesEdit.php)
