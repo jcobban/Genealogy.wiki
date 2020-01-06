@@ -7,16 +7,18 @@ This script is used to present a detailed view of the transcription of a single 
 ![Birth Registration Detail View](https://www.jamescobban.net/Images/BirthRegDetail.png)
 
 ### Navigation: 
-There are three navigation buttons at the top of the page:
+There are four navigation buttons at the top of the page:
 
 Clicking on "Previous" displays the registration with the next lower registration number within the current year. You may also use the keyboard shortcut Alt-P.
 
 Clicking on "Next" displays the registration with the next higher registration number within the current year. You may also use the keyboard shortcut Alt-N.
 
+Clicking on "Skip 5" displays the registration with registration number 5 higher than the current registration.
+
 Clicking on "New Query" displays the Birth Registration Query dialog. You may also use the keyboard shortcut Alt-Q. 
 
 ### Identification: 
-This row of the display identifies the specific registration by specifying the year of registration and the number assigned by the Ontario Registrar when the records were indexed.
+This row of the display identifies the specific registration by specifying the year of registration and the number assigned by the Ontario Registrar when the records were indexed. Not all birth registrations were assigned a registration number, so the second row of this section is used to identify the volume, page number, and item within the page from the original hard-copy registers.
 
 ### Registration: County: 
 This is a selection listing all of the counties and districts in Ontario. For an existing record the county specified in that record is selected. For a new record the county specified in the existing record with the highest registration number less than the current record is selected. This is because registrations from a particular county, or district, always have contiguous registration numbers.
