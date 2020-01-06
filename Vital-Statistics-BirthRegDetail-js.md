@@ -6,6 +6,6 @@ This script implements the dynamic functionality of the page
 `BirthRegDetail.php`.
 
 
-Next: [Person.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail.php)
+Next: [BirthRegDetail.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail.php)
 
 
