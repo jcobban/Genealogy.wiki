@@ -5,7 +5,7 @@ The transcription and search of vital statistics records is implemented using a 
 * [BirthRegDetail.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail-js)
 * [BirthRegDetail.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegDetail-php)
 * [BirthRegQuery.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegQuery-js)
-* [BirthRegQuery.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegQuery-php)
+* [BirthRegQuery.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegQuery.php)
 * [BirthRegResponse.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegResponse-js)
 * [BirthRegResponse.php](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegResponse-php)
 * [BirthRegStats.js](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-BirthRegStats-js)
