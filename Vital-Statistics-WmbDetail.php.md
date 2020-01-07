@@ -36,7 +36,7 @@ The place where the child was born.
 
 
 ### Link:
-If this registration has been cited in the family tree as documentation for a birth, then a hyperlink is provided to the family tree page for the child. Otherwise if possible a selection list of entries in the family tree that resemble this baptism are displayed so you can choose one. Choosing an entry adds a citation to this birth registration onto the child's record in the family tree and may update the date and place of birth if the information in this record is more reliable that the current values.
+If this registration has been cited in the family tree as documentation for a birth, then a hyperlink is provided to the family tree page for the child. Otherwise if possible a selection list of entries in the family tree that resemble this baptism are displayed so you can choose one. Choosing an entry adds citations to this baptism registration onto the child's record in the family tree and may update the date and place of birth if the information in this record is more reliable that the current values.
 
 ### Baptism Date:
 The date of baptism. This is always presented in dd mmm yyyy format if the field is validly initialized, although the date is often recorded internally as all-numeric yyyy-mm-dd.
