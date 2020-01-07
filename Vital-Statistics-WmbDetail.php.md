@@ -4,6 +4,8 @@ Up: [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/
 
 This script is used to present a detailed view of the transcription of a single Wesleyan Methodist Baptism registration.
 
+![Wesleyan Methodist Baptism Detail](https://www.jamescobban.net/Images/WmbDetail.png)
+
 ### Navigation: 
 There are three navigation buttons at the top of the page:
 
