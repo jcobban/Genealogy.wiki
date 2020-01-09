@@ -1,6 +1,6 @@
 # $event->get($fieldname)
 
-Up: [class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-Event)
+Up: [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
 
 
 This gets the current value of the identified field.   It has one parameter: 
