@@ -19,11 +19,11 @@ This record presents the following fields:
 | 'eventd'          | date in internal representation            |  'date'    |
 | 'eventsd'         | date for sorting: yyyymmdd          |    |
 | 'idlrevent'       | index to instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) or [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)         |  'location'   |
-| 'notes'           | information about the event that is unrelated to the location.  Note that in the Legacy Family Tree product this was called 'Desc' but that is a reserved word in SQL, so the column is renamed. |  'desc'   |
+| 'notes'           | secondary information about the event.  Note that in the Legacy Family Tree product this was called 'Desc' but that is a reserved word in SQL, so the column is renamed. |  'desc'   |
 | 'gedtag'          | gedtag  string          |     |
 | 'eventexclude'    | event exclude flag    |     |
 | 'idar'            | index to instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)              |     |
-| 'description'     | description text      |     |
+| 'description'     | This field contains information that is an integral part of the Event.  For example for an occupation event it contains the job title.    |     |
 | 'sentenceoverride'| sentence override |     |
 | 'qstag'           | qstag is not used            |     |
 | 'rgexclude'       | rgexclude is not used        |     |
