@@ -7,4 +7,4 @@ This gets the current value of the 'description' field. It is equivalent to `$ev
 
 
 
-Next: [$event->setDescription($$desc)](https://github.com/jcobban/Genealogy/wiki/Event::setDescription)
+Next: [$event->setDescription($desc)](https://github.com/jcobban/Genealogy/wiki/Event::setDescription)
