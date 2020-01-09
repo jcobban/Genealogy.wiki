@@ -2,7 +2,8 @@
 
 Up: [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)
 
-This method returns an instance of Person associated with the Event.  The instance depends upon the value of 'idtype':
+This method returns an instance of [Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
+ associated with the Event.  The instance depends upon the value of 'idtype':
 
 | ID Type      | returns |
 | ------------ | ------- |
