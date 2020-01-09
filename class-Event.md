@@ -96,7 +96,7 @@ This class defines the following constants which indicate the purpose to which t
 | Event::ET_RESIDENCE           | residence			| 54     |
 | Event::ET_RETIREMENT          | retirement			| 55     |
 | Event::ET_SCHOOL              | school			| 56     |
-| Event::ET_SOCIAL_SECURITY_NUMBER| social_security_number	| 57     |
+| Event::ET_SOCIAL_SECURITY_NUMBER| social security number (SSN) or equivalent for other country | 57     |
 | Event::ET_WILL                | will				| 58     |
 | Event::ET_MEDICAL_CONDITION   | medical_condition		| 59     |
 | Event::ET_MILITARY            | military			| 60     |
@@ -138,4 +138,4 @@ This class defines the following constants which indicate the purpose to which t
 * [$event->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toXml)
 * [$event->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Event::toJson)
 
-Next: [new Event($newCitations)](https://github.com/jcobban/Genealogy/wiki/new-Event)
+Next: [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family)
