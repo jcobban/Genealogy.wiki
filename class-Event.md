@@ -11,25 +11,25 @@ This record presents the following fields:
 
 | name              | description       | synonyms |
 | ----------------- | ----------------- | -------- |
-| 'ider'            | ider primary key  |  'id'   |
-| 'idir'            | idir              |     |
-| 'idtype'          | idtype            |     |
-| 'idet'            | idet              |     |
-| 'order'           | order             |     |
-| 'eventd'          | eventd            |  'date'    |
-| 'eventsd'         | eventsd           |    |
-| 'idlrevent'       | idlrevent         |  'location'   |
-| 'desc'            | desc              |  'notes'   |
-| 'gedtag'          | gedtag            |     |
-| 'eventexclude'    | event exclude     |     |
-| 'idar'            | idar              |     |
-| 'description'     | description       |     |
+| 'ider'            | ider unique identifier  |  'id'   |
+| 'idir'            | index to associated instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) or [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) or [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child) depending upon the value of 'idtype'.              |     |
+| 'idtype'          | idtype: see the constants below           |     |
+| 'idet'            | idet: see the constants below              |     |
+| 'order'           | order of presentation. Note that Order is a reserved word in SQL which makes this name difficult to use.            |     |
+| 'eventd'          | date in internal representation            |  'date'    |
+| 'eventsd'         | date for sorting: yyyymmdd          |    |
+| 'idlrevent'       | index to instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) or [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)         |  'location'   |
+| 'notes'           | information about the event that is unrelated to the location.  Note that in the Legacy Family Tree product this was called 'Desc' but that is a reserved word in SQL, so the column is renamed. |  'desc'   |
+| 'gedtag'          | gedtag  string          |     |
+| 'eventexclude'    | event exclude flag    |     |
+| 'idar'            | index to instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)              |     |
+| 'description'     | description text      |     |
 | 'sentenceoverride'| sentence override |     |
-| 'qstag'           | qstag             |     |
-| 'rgexclude'       | rgexclude         |     |
-| 'kind'            | kind              |     |
-| 'ldstempleready'  | lds temple ready  |     |
-| 'preferred'       | preferred         |     |
+| 'qstag'           | qstag is not used            |     |
+| 'rgexclude'       | rgexclude is not used        |     |
+| 'kind'            | kind, if 0 'idlrevent' identifies a `Location`, if 1 'idlrevent' identifies a `Temple`              |     |
+| 'ldstempleready'  | LDS temple ready flag  |     |
+| 'preferred'       | preferred instance of Event within a particular IDET value        |     |
 
 
 ## Constants
@@ -44,13 +44,13 @@ This class defines the following constants which indicate the purpose to which t
 | Event::ET_ADOPTION            | adoption			|  2     |
 | Event::ET_BIRTH               | birth			    	|  3     |
 | Event::ET_BURIAL              | burial			|  4     |
-| Event::ET_CHRISTENING         | christening			|  5     |
+| Event::ET_CHRISTENING         | christening, that is Christian baptism |  5     |
 | Event::ET_DEATH               | death			    	|  6     |
 | Event::ET_ANNULMENT           | annulment			|  7     |
 | Event::ET_LDS_BAPTISM         | LDS baptism			|  8     |
-| Event::ET_BARMITZVAH          | barmitzvah			|  9     |
-| Event::ET_BASMITZVAH          | basmitzvah			| 10     |
-| Event::ET_BLESSING            | blessing			| 11     |
+| Event::ET_BARMITZVAH          | bar mitzvah			|  9     |
+| Event::ET_BASMITZVAH          | bas mitzvah			| 10     |
+| Event::ET_BLESSING            | LDS blessing			| 11     |
 | Event::ET_CENSUS              | census			| 12     |
 | Event::ET_CIRCUMCISION        | circumcision			| 13     |
 | Event::ET_CITIZENSHIP         | citizenship			| 14     |
@@ -101,7 +101,7 @@ This class defines the following constants which indicate the purpose to which t
 | Event::ET_MEDICAL_CONDITION   | medical_condition		| 59     |
 | Event::ET_MILITARY            | military			| 60     |
 | Event::ET_PHOTO               | photo				| 61     |
-| Event::ET_SOC_SEC_NUM         | soc_sec_num			| 62     |
+| Event::ET_SOC_SEC_NUM         | social security number (SSN) or equivalent for other country	| 62     |
 | Event::ET_OCCUPATION_1        | occupation_1			| 63     |
 | Event::ET_NATIONALITY         | nationality			| 64     |
 | Event::ET_FAMILY_GROUP        | family_group			| 65     |
@@ -115,9 +115,9 @@ This class defines the following constants which indicate the purpose to which t
 | Event::ET_MARRIAGE_REGISTRATION| marriage_registration	| 73     |
 | Event::ET_LDS_ENDOWED         | LDS endowed			| 74     |
 | Event::ET_LDS_INITIATORY      | LDS initiatory		| 75     |
-| Event::ET_LDS_SEALED          | LDS sealed			| 76     |
+| Event::ET_LDS_SEALED          | LDS couple sealed to each other | 76     |
 | Event::ET_MARRIAGE_END        | marriage_end			| 77     |
-| Event::ET_LDS_PAR_SEALED      | LDS par_sealed		| 78     |
+| Event::ET_LDS_PAR_SEALED      | LDS child sealed to parents	| 78     |
 
 ### Table of Contents
 * [new Event($parms)](https://github.com/jcobban/Genealogy/wiki/new-Event)
@@ -127,6 +127,10 @@ This class defines the following constants which indicate the purpose to which t
 * [$event->getAssociatedRecord()](https://github.com/jcobban/Genealogy/wiki/Event::getAssociatedRecord)
 * [$event->getPerson()](https://github.com/jcobban/Genealogy/wiki/Event::getPerson)
 * [$event->setAssociatedRecord($record)](https://github.com/jcobban/Genealogy/wiki/Event::setAssociatedRecord)
+* [$event->getNotes()](https://github.com/jcobban/Genealogy/wiki/Event::getNotes)
+* [$event->setNotes($notes)](https://github.com/jcobban/Genealogy/wiki/Event::setNotes)
+* [$event->getDescription()](https://github.com/jcobban/Genealogy/wiki/Event::getDescription)
+* [$event->setDescription($desc)](https://github.com/jcobban/Genealogy/wiki/Event::setDescription)
 * [$event->getCitId()](https://github.com/jcobban/Genealogy/wiki/Event::getCitId)
 * [$event->getCitType()](https://github.com/jcobban/Genealogy/wiki/Event::getCitType)
 * [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::getCitations)
