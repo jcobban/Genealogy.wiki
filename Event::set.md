@@ -18,4 +18,4 @@ It overloads the base implementation as follows:
 | 'idlrevent' | support string location name or instance of [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) or instance of [Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple) as well as the unique integer key of the associated record. |
 
 
-Next: [$event->getCitations()](https://github.com/jcobban/Genealogy/wiki/Event::getCitations)
+Next: [$event->getAssociatedRecord()](https://github.com/jcobban/Genealogy/wiki/Event::getAssociatedRecord)
