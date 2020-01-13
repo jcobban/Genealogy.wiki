@@ -49,5 +49,5 @@ For any other issue click on the "Contact Administrator" button.
 This dialog also displays any messages that have been sent to you from other users of the site.
 
  
-Next: [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
+Next: [Advertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.php)
 
