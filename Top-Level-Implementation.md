@@ -6,6 +6,7 @@ The scripts in alphabetical order are:
 
 * [Account.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.js)
 * [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
+* [Advertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.php)
 * [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
 * [BlogPost.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.php)
 * [Blogs.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Blogs.js)
@@ -36,6 +37,7 @@ The scripts in alphabetical order are:
 * [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php)
 * [LanguagesEdit.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-LanguagesEdit.js)
 * [LanguagesEdit.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LanguagesEdit.php)
+* [ListOfAdvertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-ListOfAdvertisers.php)
 * [LocationDialogs.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LocationDialogs.php)
 * [LocationDialogsXML.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LocationDialogsXML.php)
 * [postBlogXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-postBlogXml.php)
