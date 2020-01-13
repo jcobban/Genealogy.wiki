@@ -10,6 +10,7 @@ When invoked by `method='get'`  it supports the following parameters:
 | -------------- | ------------ |
 | 'lang'         | the language selection         |
 
+![Display List of Advertisers](https://www.jamescobban.net/Images/ListOfAdvertisers.png)
 
 Related to this is the script [Advertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.php) which is used by an administrator to manage the accounts of each `Advertiser`.
 
