@@ -8,7 +8,7 @@ When invoked by `method='get'`  it supports the following parameters:
 
 | parameter      | description  |
 | -------------- | ------------ |
-| 'name'         | a regular expression pattern to select which Advertisers to inclue       |
+| 'name'         | a regular expression pattern to select which Advertisers to include.       |
 | 'offset'       | the starting offset within the matching Advertisers. Default 0.     |
 | 'limit'        | the maximum number of matching Advertisers to display at a time.  Default 20.  |
 | 'lang'         | the language selection         |
