@@ -6,6 +6,7 @@ The scripts in alphabetical order are:
 
 * [Account.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.js)
 * [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
+* [Advertisers.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.js)
 * [Advertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.php)
 * [BlogPost.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.js)
 * [BlogPost.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-BlogPost.php)
