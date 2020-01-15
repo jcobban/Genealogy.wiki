@@ -42,6 +42,7 @@ The table design used by Legacy Family Tree has a number of issues which have re
 3. There are columns in several tables whose name duplicates a SQL reserved word, for example `order` and `desc`.
 4. There are columns whose name does not properly describe the contents of the column.
 5. The table names did not describe the contents.  For example without examining the implementation logic one could not know that the table `tblIR` contained the core information about a person in the family tree.  It is good design practice for the name of a table to be a plural noun, in this case `Persons`, and the encapsulating class to be the singular noun, in this case `Person`.
+6. Legacy Family Tree is designed to be used by a single person on a single computer.  Therefore it supports only a single interface language at a time.  A server-based implementation cannot use that paradigm.  All tables which contain presentation language text are therefore deprecated, and the internationalization (i18n) support is moved to the browser.
 
 The class implementation permits the application code to access the database using either the logical structure conformant to good design or the interface implied by the Legacy Family Tree design to permit migration.
 
