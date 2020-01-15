@@ -35,6 +35,16 @@ The family tree database functionality uses the following tables:
 
 The design of these tables is ultimately derived from the tables maintained by the [Legacy Family Tree](https://legacyfamilytree.com/)© software package from Millenium.  The Microsoft Windows® version of that database is implemented using a Microsoft Access© (JET) file, a format which supports personal access by one user at a time and uses 16-bit little-endian characters (UCS-2LE) which will be misinterpreted on a computer such as a Motorola microprocessor or an IBM System Z processor that uses big-endian integers, and which are inefficient for representing Western European text.  A number of the smaller tables are loaded entirely into memory by the Legacy Family Tree software package for performance,which is not an option available to a web server.  In any event these tables do not support internationalization so their contents are moved to [template](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide) files.  For the web server implementation this database structure is mapped to tables implemented on a MySQL server using UTF-8 text to support multiple languages with the addition of a number of additional indexes to improve performance with large tables and to avoid the need to load tables into memory. A web server cannot gain efficiency by loading tables into memory because the functionality may be spread across multiple independent processors for performance.  However the web-server caches frequently issued queries which achieves the same performance increase.
 
+The table design used by Legacy Family Tree has a number of issues which have required extensive modification.
+
+1. The design is not compliant to 3rd Normal Form.  In particular the same item of information is present in multiple tables, which must all be synchronized by application logic.  For example the names of individuals were maintained in the `Person`, `Family`, and `Name` records.  Although there is a distinct `Event` record many common events were represented by fields within other records so that the same information could be defined in multiple places.
+2. Many tables used non-standard auto-increment primary keys even where there was a field in the table which has a unique value for each row.
+3. There are columns in several tables whose name duplicates a SQL reserved word, for example `order` and `desc`.
+4. There are columns whose name does not properly describe the contents of the column.
+5. The table names did not describe the contents.  For example without examining the implementation logic one could not know that the table `tblIR` contained the core information about a person in the family tree.  It is good design practice for the name of a table to be a plural noun, in this case `Persons`, and the encapsulating class to be the singular noun, in this case `Person`.
+
+The class implementation permits the application code to access the database using either the logical structure conformant to good design or the interface implied by the Legacy Family Tree design to permit migration.
+
 To these are added several tables for managing access by multiple users to a shared resource.
 
 |   Table   |  Description | Class |
