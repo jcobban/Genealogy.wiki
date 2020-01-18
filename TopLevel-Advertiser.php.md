@@ -2,7 +2,7 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/Advertiser.php)
 
-This script implements the interface used by each `Advertiser` to manage their account.  Each `Advertiser` is represented by an instance of [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser).  This script is invoked by `method='get'` for initial display, in particular from the User [Account.php](https://github.com/jcobban/Genealogy/wiki/Top-Level-Account.php).  It is re-invoked by `method='post'` if the user makes changes to the `Advertiser` information.
+This script implements the interface used by each `Advertiser` to manage their account.  Each `Advertiser` is represented by an instance of [class Advertiser](https://github.com/jcobban/Genealogy/wiki/class-Advertiser).  This script is invoked by `method='get'` for initial display, in particular from the User [Account.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php).  It is re-invoked by `method='post'` if the user makes changes to the `Advertiser` information.
 
 When invoked by `method='get'`  it supports the following parameters:
 
