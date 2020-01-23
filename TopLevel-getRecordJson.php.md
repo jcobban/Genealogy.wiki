@@ -30,7 +30,7 @@ The parameters which must be specified to identify a specific record depend upon
  | 'Children'			 | records representing the relationship between a `Child` and a `Family`. See [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child).     | `id`  or `idcr`   |
  | 'DontMergeEntries'		 | pairs of `Person`s who are not to be accidentally merged. See [class DontMergeEntry](https://github.com/jcobban/Genealogy/wiki/class-DontMergeEntry).     | `idirleft` and `idirright`    |
  | 'Events'			 | facts or events. See [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event).      | `id`  or `ider`   |
- | 'Header'			 | general information about the database. See [class Header](https://github.com/jcobban/Genealogy/wiki/class-Header).      | no parameters required |
+ | 'Header'			 | general information about the database. See [class FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree).      | no parameters required |
  | 'Persons'			 | individuals in the family tree. See [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person).      | `id`  or `idir`   |
  | 'Locations'			 | locations of facts or events. See [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location).     | `id` or `idlr`    |
  | 'Families'			 | connect two spouses in a relationship. See [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family).     | `id` or `idmr`    |
