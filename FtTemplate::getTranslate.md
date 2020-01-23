@@ -35,4 +35,4 @@ deleted -> gelöscht
 Oct -> Okt
 ```
 
-Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
+Next: [$template‑>getFormatter()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::getFormatter)
