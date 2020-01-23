@@ -45,8 +45,9 @@ The language code is used by `class FtTemplate` to load a template `"tranTab$lan
  ...
  $after                 = $t['after'];            // the word 'after' in the requested language
 ```
+If the script displays numbers in the template then it should use the locale specific instance of [class NumberFormatter](https://www.php.net/manual/en/numberformatter.format.php) which is obtained from `$formatter = $template->getFormatter();`.
 
-The header section displayed for the site can be customized in the base template "`page$lang.html`". The distributed version has multiple columns:
+The header section of each page displayed for the site can be customized in the base template "`page$lang.html`". The distributed version for the header layout has multiple columns:
 1. The left column displays a main menu button, commonly called a "hamburger" button, which looks like a stack of three thick lines.
 2. The next column is reserved for advertising.
 3. If there is sufficient room then social media links are displayed.
