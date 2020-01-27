@@ -10,4 +10,4 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 * [$baptismSet->getVolumeStatistics()](https://github.com/jcobban/Genealogy/wiki/MethodistBaptismSet::getVolumeStatistics)
 * [$baptismSet->getPageStatistics()](https://github.com/jcobban/Genealogy/wiki/MethodistBaptismSet::getPageStatistics)
 
-Next: [new BirthSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-BirthSet)
+Next: [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
