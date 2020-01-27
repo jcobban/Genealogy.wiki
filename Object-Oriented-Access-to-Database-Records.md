@@ -164,6 +164,7 @@ For these reasons this implementation has two features:
 * [class MarriageParticipant](https://github.com/jcobban/Genealogy/wiki/class-MarriageParticipant)
 * [class MarriageSet](https://github.com/jcobban/Genealogy/wiki/class-MarriageSet)
 * [class MethodistBaptism](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptism)
+* [class MethodistBaptismSet](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptismSet)
 * [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
 * [class Nickname](https://github.com/jcobban/Genealogy/wiki/class-Nickname)
 * [class Ocfa](https://github.com/jcobban/Genealogy/wiki/class-Ocfa)
