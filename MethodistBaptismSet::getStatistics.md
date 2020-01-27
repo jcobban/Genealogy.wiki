@@ -10,6 +10,7 @@ $baptisms	= new MethodistBaptismSet(array('pattern' => $pattern);
 $result         = $baptisms->getStatistics();
 ```
 Returns an array each row of which is an associative array containing the following fields for each District in the set:
+
 | key | value |
 | --- | ----- |
 | district | district name |
