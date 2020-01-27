@@ -6,10 +6,10 @@ This method has no parameters.  The set of baptisms that it reports statistics f
 
 Examples:
 ```php
-$baptisms	= new MethodistBaptismSet(array('pattern' => $pattern);
+$baptisms	= new MethodistBaptismSet(array('district' => $pattern));
 $result         = $baptisms->getStatistics();
 ```
-Returns an array each row of which is an associative array containing the following fields for each District in the set:
+Returns an array each row of which is an associative array containing the following fields for each District in the set.  If no parameter was specified to the constructor it returns information on all Districts:
 
 | key | value |
 | --- | ----- |
