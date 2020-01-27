@@ -18,6 +18,6 @@ Returns an array each row of which is an associative array containing the follow
 | done	   | number of transcribed baptisms in the volume |
 | linkcount | number of baptisms linked to the family tree |
 	
-Next: [$baptismSet->getPageeStatistics()](https://github.com/jcobban/Genealogy/wiki/MethodistBaptismSet::getPageStatistics)
+Next: [$baptismSet->getPageStatistics()](https://github.com/jcobban/Genealogy/wiki/MethodistBaptismSet::getPageStatistics)
 
 
