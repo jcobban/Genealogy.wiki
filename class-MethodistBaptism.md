@@ -31,4 +31,4 @@ This record presents the following fields:
 ### Table of Contents
 * [new MethodistBaptism($parms)](https://github.com/jcobban/Genealogy/wiki/new-MethodistBaptism)
 
-Next: [Name](https://github.com/jcobban/Genealogy/wiki/class-Name)
+Next: [class MethodistBaptismSet](https://github.com/jcobban/Genealogy/wiki/class-MethodistBaptismSet)
