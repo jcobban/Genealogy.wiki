@@ -6,7 +6,7 @@ This method returns an array containing all of the distinct values of a particul
 
 | parameter | description |
 | --------- | ----------- |
-| $field    | A string containing the name of a column in the table represented by the RecordSet.  This value ignores the case of the text.  This can either be an actual field name or one of the alternate field names supported by the class. |
+| $field    | A string containing the name of a column in the table represented by the `RecordSet`.  This value ignores the case of the text.  This can either be an actual field name or one of the alternate field names supported by the class. |
 
 Examples:
 ```php
