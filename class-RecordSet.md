@@ -37,6 +37,8 @@ This is a base class that implements common functionality for accessing a set of
 * [$recordSet->getWhereInt($fldname, $value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getWhereInt)
 * [$recordSet->getWherePattern($fldname, $value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getWherePattern)
 * [$recordSet->getSurnameChk($table,$value)](https://github.com/jcobban/Genealogy/wiki/RecordSet::getSurnameChk)
+* [$recordSet->push($index, $record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::push)
+* [$recordSet->insert($record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::insert)
 * [$recordSet->rewind()](https://github.com/jcobban/Genealogy/wiki/RecordSet::rewind)
 * [$recordSet->next()](https://github.com/jcobban/Genealogy/wiki/RecordSet::next)
 * [$recordSet->table](https://github.com/jcobban/Genealogy/wiki/RecordSet::table)
