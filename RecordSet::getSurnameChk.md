@@ -19,4 +19,4 @@ This returns a string containing a fragment of an SQL expression that can be sub
 
 `$recordset->getSurnameChk('Names','Newman')` returns "`(tblNR.SoundsLike=LEFT(SOUNDEX('Newman')) OR tblNR.SoundsLike=LEFT(SOUNDEX('Newmans')))`"
 
-Next: [$recordset->rewind()](https://github.com/jcobban/Genealogy/wiki/RecordSet::rewind)
+Next: [$recordset->push($index, $record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::push)
