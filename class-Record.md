@@ -76,6 +76,7 @@ In the documentation of derived classes methods are only documented if the class
 * [$record->save($xml)](https://github.com/jcobban/Genealogy/wiki/Record::save)
 * [$record->changed()](https://github.com/jcobban/Genealogy/wiki/Record::changed)
 * [$record->delete($xml)](https://github.com/jcobban/Genealogy/wiki/Record::delete)
+* [$record->compare($other)](https://github.com/jcobban/Genealogy/wiki/Record::compare)
 * [$record->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toXml)
 * [$record->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toJson)
 * [$record->constDebug($className, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::constDebug)
