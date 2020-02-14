@@ -16,12 +16,12 @@ For each county there is a row in the table containing:
 * The year the county ceased to operate as an administrative entity.  For example Carleton county ceased to exist when it was subsumed into the City of Ottawa.
 * A `Delete` button to delete the county.
 * A `Townships` button to open the  dialog for editing the list of lower level administrative units within the county, such as towns and townships.
-* A Location button to open a dialog for creating or modifying the instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) which described the county.
+* A `Location` button to open a dialog for creating or modifying the instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) which described the county.
 
 At the bottom of the page there are two buttons:
 
-* The Update Database button applies the changes you have entered on this page into the database.  Note that pressing the Enter key while editing any input field also performs this function.  
-* The Add New County button adds a new row at the bottom of the table, permitting you to add a county. 
+* The `Update Database` button applies the changes you have entered on this page into the database.  Note that pressing the Enter key while editing any input field also performs this function.  
+* The `Add New County` button adds a new row at the bottom of the table, permitting you to add a county. 
 
 Observe that the only way to change the three-character code identifying a county is to add a new county and then delete the old county.
 
