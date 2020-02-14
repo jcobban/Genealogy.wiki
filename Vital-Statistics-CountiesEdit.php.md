@@ -14,9 +14,9 @@ For each county there is a row in the table containing:
 * The full name of the county.
 * The year the county came into existence as an administrative entity.  For Ontario this is almost always 1852.  Prior to that some counties existed on the map, but had no administrative organization.
 * The year the county ceased to operate as an administrative entity.  For example Carleton county ceased to exist when it was subsumed into the City of Ottawa.
-* A `Delete` button to delete the county.
-* A `Townships` button to open the  dialog for editing the list of lower level administrative units within the county, such as towns and townships.
-* A `Location` button to open a dialog for creating or modifying the instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) which described the county.
+* A `Delete` button to delete the county. Note that clicking on this button marks the county for deletion and hides the row. You must click on the `Update Database` button to apply the changes.
+* A `Townships` button to open the [dialog for editing the list of lower level administrative units within the county](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-TownshipsEdit.php), such as towns and townships.  
+* A `Location` button to open a [dialog for creating or modifying](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Location.php) the instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) which described the county.
 
 At the bottom of the page there are two buttons:
 
