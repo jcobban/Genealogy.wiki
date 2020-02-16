@@ -16,7 +16,7 @@ To see an example of this page in action go to the [demonstration site](https://
 
 The title of the page contains the name of the Temple, which is typically the city where the Temple is located.
 
-![Appearance of the Temple Dialog](https://www.ontariogenealogy.net/Images/Temple.png)
+![Appearance of the Temple Dialog](https://ontariogenealogy.online/Images/Temple.png)
 
 The body of the page is a form with fields for each of the supported attributes of the Temple. If the current user is a registered contributor the values of these fields may be changed.
 
