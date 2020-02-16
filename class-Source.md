@@ -8,7 +8,7 @@ This record presents the following fields:
 
 | field name             | description             | synonyms |
 | ---------------------- | ----------------------- | --------- |
-| 'idsr'                 | unique numeric identifier, deprecated    | |
+| 'idsr'                 | unique numeric identifier, internal use only    | |
 | 'srcname'              | unique name                  | 'name' |
 | 'srctitle'             | title shown in citations     | 'title' |
 | 'idst'                 | source type, see constants below | 'type' |
