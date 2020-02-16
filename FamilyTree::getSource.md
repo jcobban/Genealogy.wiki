@@ -16,4 +16,4 @@ This has two advantages:
 2. If all parts of the application use `$tree->getSource($idsr)` then all parts of the application will be using the same copy of the object and all changes made by any part of the application will be reflected when the instance is saved.
 
 
-Next: [$tree->getFamily($idmr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getFamily)
+Next: [$tree->getCitation($idsx)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getCitation)
