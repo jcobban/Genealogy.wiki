@@ -69,6 +69,7 @@ This class defines the following constants which indicate the type of Source doc
 
 ### Table of Contents
 * [new Source($parms)](https://github.com/jcobban/Genealogy/wiki/new-Source)
+* [$source->getName()](https://github.com/jcobban/Genealogy/wiki/Source::getName)
 * [$source->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Source::get)
 * [$source->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Source::set)
 
