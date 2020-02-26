@@ -45,7 +45,7 @@ An application specific template contains some or all of the following pieces:
  ...
     </div>
 ```
-* a section which contains the locale-specific layout of popup modal dialogs.  Each dialog is contained in a `<form>`.  For example:
+* a section which contains the locale-specific layout of popup modal dialogs.  Each dialog is contained in a `<form>`.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`:
 ```
     <div id="templates" class="hidden">
       <!-- template for confirming the deletion of a citation-->
