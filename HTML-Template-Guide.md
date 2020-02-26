@@ -1,7 +1,97 @@
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
-Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page.  A template is a file using HTML5 syntax. Aside from the "page" and "dialog" templates, which define the common portions of a page and therefore are a complete HTML document, including the DOCTYPE comment, the `<html>` tag, the `<head>` tag, and the `<body>` tag, most templates only contain the portion of the document that is inserted into the `<main>` tag.  When the application specific template is inserted into the base page tag:
+Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page.  A template is a file using HTML5 syntax. Aside from the "page" and "dialog" templates, which define the common portions of a page and therefore are a complete HTML document, including the DOCTYPE comment, the `<html>` tag, the `<head>` tag, and the `<body>` tag, most templates only contain the portion of the document that is inserted into the `<main>` tag.  
+
+An application specific template contains some or all of the following pieces:
+
+* information about the pages which form the hierarchy of applications above the current page.  This is contained in a `<div class="hidden" id="breadcrumbs">`.  For example:
+```
+  <div class="hidden" id="breadcrumbs">
+    <a href="/genealogy.php">
+		Genealogy
+    </a>:
+    <a href="/Canada/CountriesEdit.php?lang=$LANG">
+	    List of Supported Countries
+    </a>:
+    <a href="/genCountry.php?cc=$CC&lang=$LANG">
+	    $COUNTRYNAME
+    </a>:
+  </div>
+```
+* the portion of the template that defines the locale-specific presentation of information by the application.  This is contained inside a `<div class="body">`.  For example:
+```
+ <div class="body">
+    <h1>
+      <span class="right">
+	<a href="/Canada/CountiesEditHelpen.html" target="help">? Help</a>
+      </span>
+      $DOMAINNAME: County Table Update
+    </h1>
+    $MSG
+    $TRACE
+...
+  </div>
+```
+* the locale-specific text of error messages displayed to the user.  For example:
+```
+    <div class="hidden">
+      <span id="badPassword">
+        Password must match the current password on the account. 
+      </span>
+      <span id="badEmail">
+        Invalid email address.  
+      </span>
+ ...
+    </div>
+```
+* a section which contains the locale-specific layout of popup modal dialogs.  Each dialog is contained in a `<form>`.  For example:
+```
+    <div id="templates" class="hidden">
+      <!-- template for confirming the deletion of a citation-->
+      <form name="RegDel$template" id="RegDel$template">
+        <p class="message">
+            Are you sure you want to delete this registration?
+        </p>
+        <p>
+          <button type="button" id="confirmDelete$regnum">
+      	    OK
+          </button>
+          <input type="hidden" id="regdomain$template" name="regdomain$template"
+      	        value="$regdomain">
+          <input type="hidden" id="regyear$template" name="regyear$template"
+      	        value="$regyear">
+          <input type="hidden" id="formname$template" name="formname$template"
+      	        value="$formname">
+          &nbsp;
+          <button type="button" id="cancelDelete$regnum">
+      	    Cancel
+          </button>
+        </p>
+      </form>
+    </div>
+```
+* the portion that provides the locale-specific text and layout of popup dialogs which describe the content and behavior of form elements such as input fields and buttons.  For example:
+```
+    <!-- The remainder of the page consists of context specific help text.
+    -->
+    <div class="balloon" id="HelpCode">
+      This field contains a 3-character abbreviation for the county which
+      is used to refer to this record.
+      Except when adding a new county this is a read-only field.
+    </div>
+```
+* the specification of the scripts which implement the dynamic functionality of the page.  These are loaded after the bulk of the page layout has been read so that they do not delay the display of the page.  For example:
+```
+    <script src="/jscripts/CommonForm.js" type="text/javascript">
+    </script>
+    <script src="/jscripts/util.js" type="text/javascript">
+    </script>
+    <script src="/Canada/CountiesEdit.js" type="text/javascript">
+    </script>
+```
+
+When the application specific template is inserted into the base page tag:
 * The text content of the `<h1>` tag, with substitutions filled in, is used to set the contents of the `<title>` tag in the `<head>` section.
 * The contents of the site tree hierarchy in the page are copied from the  `<div id="breadcrumbs" class="hidden">` tag into the division which is displayed when the user clicks on the menu button.  This is usually the first HTML text in an application specific template and looks like:
 ```html
