@@ -1,6 +1,6 @@
 # function gotTempleJSON(response)
 
-Up: [Temple Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Temple-Services)
+Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
 The function `gotTempleJSON` handles the Javascript Object Notation (JSON) response from invocation of the script [`/Family/getTempleJSON.php`](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getTempleJSON-php) to a search of the database for matching instances of [`class Temple`](https://github.com/jcobban/Genealogy/wiki/class-Temple) requested by function `templeChanged`. The parameter `response` is a Javascript object.  The function modifies the input field or displays a dialog based upon the response.
 
