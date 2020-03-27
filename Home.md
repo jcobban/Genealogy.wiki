@@ -1,8 +1,8 @@
 ## Table of Contents:
 
-... [Summary](#summary) 
+   [Summary](#summary) 
 
-... [Overview](#overview)
+   [Overview](#overview)
 
 * [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
 
