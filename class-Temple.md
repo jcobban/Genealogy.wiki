@@ -24,7 +24,7 @@ The records in this table are managed by the [LDS Temples page](https://www.jame
 * [$temple->getNotes()](https://github.com/jcobban/Genealogy/wiki/Temple::getNotes)
 * [$temple->getZoom()](https://github.com/jcobban/Genealogy/wiki/Temple::getZoom)
 * [$temple->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Temple::getPreposition)
-* [$temple->get($fieldTemple)](https://github.com/jcobban/Genealogy/wiki/Temple::get)
-* [$temple->set($fieldTemple, $value)](https://github.com/jcobban/Genealogy/wiki/Temple::set)
+* [$temple->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Temple::get)
+* [$temple->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Temple::set)
 
 Next: [new Temple($parms)](https://github.com/jcobban/Genealogy/wiki/new-Temple)
