@@ -16,7 +16,7 @@ This record presents the following fields:
 | 'templestart'    | start year       |   |
 | 'templeend'      | end year       |   |
 
-The records in this table are managed by the [LDS Temples page](https://www.jamescobban.net/FamilyTree/Temples.php?lang=en).
+The records in this table are managed by the [LDS Temples page](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Temples.php).
 
 ### Table of Contents
 * [new Temple($parms)](https://github.com/jcobban/Genealogy/wiki/new-Temple)
