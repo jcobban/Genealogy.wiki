@@ -76,6 +76,7 @@ The Family Tree is implemented using a set of scripts which access the database 
 * [getPersonSvg.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getPersonSvg.php)
 * [getPersonXml.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getPersonXml.php)
 * [getSourcesXml.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getSourcesXml.php)
+* [getTempleJSON.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getTempleJSON.php)
 * [grantIndivid.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-grantIndivid.js)
 * [grantIndivid.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-grantIndivid.php)
 * [grantUser.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-grantUser.js)
