@@ -1,9 +1,24 @@
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
+# Table of Contents:
+* This page
+   * Overview of Programming
+* [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
+* [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
+* [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
+* [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
+* [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+* [Top Level Scripts Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
+* [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Family-Tree-Implementation)
+* [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Implementation)
+* [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-Implementation)
+
+## Overview of Programming
+
 This section of the documentation describes how to write a PHP script to display an application specific page.
 
-The classes that implement the behavior of the Genealogy application are in namespace Genealogy. So each script in the application identifies that it is in the Genealogy application by specifying `namespace Genealogy;`. While PHP handles references to functions that are globally defined, in particular the built-in functions of PHP, references to classes defined in any other namespace must be qualified.  For example if the script uses or handles Exceptions then there must be a `use \Exception;` statement at the beginning of the script.  The classes that are not specific to the Genealogy application are in other namespaces.  In particular the Template engine is in `namespace Templating`.  Most scripts only access the Template engine through the application specific `class \Genealogy\FtTemplate` but those scripts that access `class \Templating\Template` directly must add `use \Templating\Template;`.
+The classes that implement the behavior of the Genealogy application are in namespace `Genealogy`. So each script in the application identifies that it is in the Genealogy application by specifying `namespace Genealogy;`. While PHP handles references to functions that are globally defined, in particular the built-in functions of PHP, references to classes defined in any other namespace must be qualified.  For example if the script uses or handles Exceptions then there must be a `use \Exception;` statement at the beginning of the script.  The classes that are not specific to the Genealogy application are in other namespaces.  In particular the Template engine is in `namespace Templating`.  Most scripts only access the Template engine through the application specific `class \Genealogy\FtTemplate` but those scripts that access `class \Templating\Template` directly must add `use \Templating\Template;`.
 
 In order that all of the pages on the Genealogy site have a similar appearance the logical structure of the common header portion is implemented by a common template.  One of the objectives of using a template is to support communicating with users in their language of choice.  The preferred language of communication is identified to the application by the parameter `lang`, whether passed in the URL for requests which do not alter the state of the database, or as the value of a field passed by `method=POST` for requests which do alter the database.  The value of this attribute is a [IETF BCP 47](https://tools.ietf.org/html/bcp47) identifier string which contains an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) 2-character language code optionally separated from a qualifier by a hyphen. A country code specification may be included, for example “lang=en-US” or “lang=fr-CA” or “lang=es-MX” or "lang=de-AT". Therefore the script must have obtained the value of this parameter before invoking the template engine.  Since most scripts have other parameters all of the parameter values are typically collected by code which looks like:
 ```php
@@ -73,15 +88,5 @@ which causes the standard page template to expand the following element inside t
 ```
 Note that the value of `$filename` does not include the filetype extension .css.  Also if `$filename` is an array of strings then multiple style sheet links are generated.  If the application specific script does not define an action to take for element  "otherStylesheets" then the element is removed from the generated document.
 
-# Table of Contents:
-* [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
-* [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
-* [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
-* [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
-* [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
-* [Top Level Scripts Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
-* [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Family-Tree-Implementation)
-* [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Implementation)
-* [Vital Statistics Implementation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-Implementation)
 
 Next: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
