@@ -1,7 +1,7 @@
 ## Table of Contents:
 
-** [Summary](#summary)
-** [Overview](#overview)
+..* [Summary](#summary)
+..* [Overview](#overview)
 * [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
 
 * [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
