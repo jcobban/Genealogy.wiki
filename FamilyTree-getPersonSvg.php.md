@@ -8,8 +8,8 @@ Parameters (passed by method='GET'):
 
 | parameter     | description |
 | ------------- | ----------- |
-| 'idlr'        | identifies a specific instance of `Person` by its internal numeric key |
-| 'lang'        | BCP 47 language identifier |
+| `'idir'`        | identifies a specific instance of `Person` by its internal numeric key |
+| `'lang'`        | BCP 47 language identifier |
 
 
 Next: [FamilyTree getPersonXML.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getPersonXml.php)
