@@ -3,7 +3,7 @@ Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
 # Table of Contents:
 * This page
-   * Overview of Programming
+   * [Overview of Programming](#overview-of-programming)
 * [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Global-Environment)
 * [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
 * [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
