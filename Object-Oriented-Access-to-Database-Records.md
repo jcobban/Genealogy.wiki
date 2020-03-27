@@ -6,8 +6,8 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 * This page
    * [Table Overview](#table-overview)
    * [Lessons Learned](#lessons-learned)
-      * [Multiple Parameters](multiple-parameters)
-      * [Constructors are Blunt Instruments](constructors-are-blunt-instruments)
+      * [Multiple Parameters](#multiple-parameters)
+      * [Constructors are Blunt Instruments](#constructors-are-blunt-instruments)
 
 * [class FamilyTree](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree)
 * [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
