@@ -9,8 +9,8 @@ When invoked by `method='get'` it supports the following parameters.
 | parameter      | description  |
 | -------------- | ------------ |
 | 'idir'         | unique numeric identifier of the Person, or   |
-| 'userref'      | unique user assigned reference to the Person    |
-| 'lang'         | the language selection         |
+| 'userref'      | unique user assigned string reference to the Person    |
+| 'lang'         | the language selection as a [BCP 47](https://tools.ietf.org/html/bcp47) identifier.        |
 
 To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/Person.php?idir=60239&lang=en).
 
