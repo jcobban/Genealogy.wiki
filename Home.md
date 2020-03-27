@@ -1,4 +1,18 @@
-# Summary
+## Table of Contents:
+
+* [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
+
+* [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
+
+* [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
+
+* [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
+
+* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
+
+* [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
+
+## Summary
 The product implements web access to a family history research system that combines maintenance of the family tree with deep integration with research tools including transcriptions of original documents.  Being web-, or cloud-based it facilitates collaborative research.  This includes the ability to collaborate on documenting the service through this Wiki, and the ability to collaborate on the implementation through GitHub.
 
 This code is the implementation of the site [genealogy.jamescobban.net](https://www.jamescobban.net/genealogy.php).
@@ -28,18 +42,5 @@ The implementation divides the functionality into layers:
 * The site supports rich-text editing for almost all input text fields through the use of [tinyMCE](https://www.tiny.cloud/). This permits creating a family tree with more links and more flexibility in embedding images.
 * The presentation is controlled using a [Cascading Style Sheets level 2 (CSS2)](https://www.w3.org/TR/CSS2/) style sheet.  The HTML templates and CSS style sheet can be customized by the implementor.
 
-## Table of Contents:
-
-* [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
-
-* [Organization of a Page](https://github.com/jcobban/Genealogy/wiki/Organization-of-a-Page)
-
-* [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Programming-Guide)
-
-* [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
-
-* [HTML Template Design Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
-
-* [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
 
 Next: [File Summary](https://github.com/jcobban/Genealogy/wiki/File-Summary)
