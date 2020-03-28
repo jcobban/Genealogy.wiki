@@ -19,6 +19,6 @@ The user may alter the search parameters and resubmit the request which is then 
 
 To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/Addresses.php).
 
-Next: [Address.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Address.js)
+Next: [ancestorReport.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-ancestorReport.js)
 
 
