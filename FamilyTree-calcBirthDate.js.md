@@ -5,6 +5,6 @@ Up: [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Famil
 This script implements the dynamic functionality of the page Addresses.php
 
 
-Next: [Addresses.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-calcBirthDate.php)
+Next: [calcBirthDate.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-calcBirthDate.php)
 
 
