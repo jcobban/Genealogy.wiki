@@ -83,7 +83,7 @@ Family::$statusVerb[$family['idms']]   // value suitable for anecdotal text
 
 ### Table of Contents
 * [new Family($parms)](https://github.com/jcobban/Genealogy/wiki/new-Family)
-* [$family->getName()](https://github.com/jcobban/Genealogy/wiki/Family::getName)
+* [$family->getName($options)](https://github.com/jcobban/Genealogy/wiki/Family::getName)
 * [$family->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Family::get)
 * [$family->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Family::set)
 * [$family->getHusband()](https://github.com/jcobban/Genealogy/wiki/Family::getHusband)
