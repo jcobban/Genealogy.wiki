@@ -18,7 +18,7 @@ The response from the server is a JSON document such as:
     "count" : "1",
     "cmd" : "SELECT * FROM tblLR WHERE LEFT(`location`, 7)='indiana' ORDER BY SortedLocation, IDLR LIMIT 40",
     "locations" : { 
-        "33475" :
+        "1" :
        {
 	"idlr":	33475,
 	"fsplaceid":	"",
@@ -42,7 +42,7 @@ The response from the server is a JSON document such as:
 }
 ```
 
-The member `response.parms.name` is the string that was entered by the user into an `<input type="text"> `that has `locationChanged` as its change event handler.  Since the response has a single match the value of that input field is replaced by the content of the `location` member of the first member of `response.locations`.
+The member `response.parms.name` is the string that was entered by the user into an `<input type="text"> `that has `locationChanged` as its change event handler.  Since the response has a single match the value of that input field is replaced by the content of the `location` member of the first member of `response.locations`.  Note that if the original string started with the word "House" or the word "Residence" then the first part of the string, up to and including the first comma, is assumed to be a description of the location, not part of the address, and so it is separated from the address for the search and then pre-pended to the response.  So for example entering "House of John Smith, Wellington St, London" will expand the entered value to "House of John Smith, Wellington St, London, ON, CA".  This simplifies data entry and avoids a pointless warning to the user.
 
 ```
 {
@@ -52,7 +52,7 @@ The member `response.parms.name` is the string that was entered by the user into
     "count" : "5",
     "cmd" : "SELECT * FROM tblLR WHERE LEFT(`location`, 4)='indi' ORDER BY SortedLocation, IDLR LIMIT 40",
     "locations" : {
-    "18896" :
+    "1" :
        {
 	"idlr":	18896,
 	"fsplaceid":	"",
@@ -62,7 +62,7 @@ The member `response.parms.name` is the string that was entered by the user into
 	"shortname":	"India?",
         ...
        }
-    "33475" :
+    "2" :
        {
 	"idlr":	33475,
 	"fsplaceid":	"",
@@ -77,7 +77,7 @@ The member `response.parms.name` is the string that was entered by the user into
 }
 ```
 
-This response has multiple matches so the method prompts the user to choose one.
+This response has multiple matches so the method presents the matches in alphabetical order and prompts the user to choose one.
 
 ![Prompt to Choose from Mutliple Location Matches](https://www.jamescobban.net/Images/LocationMultipleMatches.png)
 
