@@ -10,9 +10,9 @@ This method has three parameters:
 
 | parameter | description |
 | --------- | ----------- |
-| $filename | the filename to be opened.  This is a filename within the template folder.   If the filename ends with ".html" then the two characters immediately before the period are assumed to be a language code. If the requested template does not exist, in other words the requested language is not supported, those two characters are replaced by "en".  If the supplied value contains an insertion point $XXX or {{XXX}}), or an HTML tag (<tag>) then this parameter contains the actual template contents to be inserted.  This is not a duplication of the method $template‑>set because substitutions defined by includeSub are made before substitutions provided by $templateTag‑>update or $template->updateTag or $template->set. |
-| $submarker | the insertion point name.  This value is case-sensitive and it is recommended that it be all in upper case. |
-| $after | this is an optional parameter.  Normally sub-templates are included before doing text substitution as defined by $template->set, $template‑>updateTag, or $tag->update, however if the sub-template file contains presentation information that is to have substitutions performed at run time, and therefore contains $name markers, either the sub-template must be included after text substitutions have been performed or all of the $ signs must be escaped, for example \$code, so the $ signs are preserved until run time.  If you want the file to be included after substitutions are made add this parameter set to true, or use $template->set('MARKER',file_get_contents($filename)). |  
+| $filename | If the supplied value contains an insertion point $XXX or {{XXX}}), or an HTML tag (<tag>) then this parameter contains the actual template contents to be inserted.  This is not a duplication of the method `$template‑>set` because substitutions defined by `$template->includeSub` are made before substitutions provided by `$templateTag‑>update` or `$template->updateTag` or `$template->set`.  Otherwise it is the filename,within the application template folder, to be embedded into the template. If the filename ends with "ll-CC.html" or "ll.html", where "ll" is an ISO language code and "CC" is an ISO country code then the two or five characters immediately before the period are assumed to be a language code. If the requested template does not exist, in other words the requested language is not supported, this language code is replaced by "en".   |
+| $submarker | The insertion point name.  This value is case-sensitive and it is recommended that it be all in upper case. |
+| $after | This is an optional parameter.  Normally sub-templates are included before doing text substitution as defined by `$template->set`, `$template‑>updateTag`, or `$tag->update`, however if the sub-template file contains presentation information that is to have substitutions performed at run time, and therefore contains "$name" markers and those markers match `$template->set('name')` substitutions, either the sub-template must be included after text substitutions have been performed or all of the dollar signs must be escaped, for example "\$code", so the dollar signs are preserved until run time.  This is one of the reasons why it is recommended that marker names used by `$template->set('NAME')` be in all upper case, while those used for run-time substitution be in lower case.  If you want the file to be included after substitutions are made add this parameter set to `true`, or use `$template->set('MARKER',file_get_contents($filename))`. |  
 
 For example:
 ```php
@@ -34,7 +34,7 @@ where the template file identified by $popupsFileName contains:
       </p>
     </form>
 ```
-This defines a dialog which is displayed at run-time by JavaScript.  If this file were included before text substitutions were made all of the run-time insertions would disappear.  The alternative is to escape the dollar signs which must be preserved until run-time:
+This defines a dialog which is displayed at run-time by JavaScript.  The alternative is to escape the dollar signs which must be preserved until run-time:
 ```html
     <!-- select matching names dialog -->
     <form name='idirChooserForm\$sub' id='idirChooserForm\$sub'>
