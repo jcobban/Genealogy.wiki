@@ -19,9 +19,9 @@ Parameters (passed by method=get):
 | Offset        | starting row within result set					|
 | BYear         | if present limit response by birth year			|
 | Range         | if present the range on either side of birth year|
-| Surname       | if present pattern match for surnames			|
+| Surname       | if present pattern match for surnames.  If a simple surname a match based upon the pattern associated with the surname.  If it starts with a caret '^' and ends with a dollar sign '$' then an exact match for the name between the delimiters.  If it starts with a caret and does not end with a dollar sign then a match for surnames beginning with the remainder of the value.		|
 | SurnameSoundex | if present match surnames by soundex code		|
-| GivenNames    | if present match given names by pattern			|
+| GivenNames    | if present match given names by pattern.  This may be multiple names in which case records which loosely match any of the names are included.		|
 | Occupation    | if present match occupation by pattern			|
 | BPlace        | if present match birth place by pattern			|
 | Origin        | if present match origin by pattern				|
