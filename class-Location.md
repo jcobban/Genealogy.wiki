@@ -53,7 +53,7 @@ In particular many of the [US Postal Service state abbreviations](https://www.ja
 6. Use consistent abbreviation style.  For example either always include the period after an abbreviation or always exclude it.  For example consistently use addresses like "Central Ave, St Petersburg, FL, USA" or like "Central Ave., St. Petersburg, Florida, USA". In the demonstration database the period is omitted.
 7. To avoid duplicates either always include the apostrophe in a singular possessive or always omit it. In the demonstration database the apostrophe is omitted. For example "St Marys Anglican Church". 
 
-Geo-location services do not currently recognize traditional rural lot descriptions.  The geographical location corresponding to such locations must be entered manually. Optionally you can defined the boundaries of the lot.  It is usually easy to see the actual boundaries of the lot in the satellite view of the location.
+Geo-location services do not currently recognize traditional rural lot descriptions.  The geographical location corresponding to such locations must be entered manually. Optionally you can define the boundaries of the lot.  It is usually easy to see the actual boundaries of the lot in the satellite view of the location.
 
 The following are examples of how the fields 'searchname', and 'county' are constructed from the location name.
 
