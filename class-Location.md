@@ -1,6 +1,17 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+### Table of Contents
+* [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
+* [$location->getName()](https://github.com/jcobban/Genealogy/wiki/Location::getName)
+* [$location->getNotes()](https://github.com/jcobban/Genealogy/wiki/Location::getNotes)
+* [$location->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLatitude)
+* [$location->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLongitude)
+* [$location->getZoom()](https://github.com/jcobban/Genealogy/wiki/Location::getZoom)
+* [$location->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Location::getPreposition)
+* [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
+* [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
+
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Location.inc)
 
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Location  table (Locations or tblLR).  Each entry in this table contains the description of a Location which may appear in Events.
@@ -25,11 +36,32 @@ This record presents the following fields:
 | 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google geolocation algorithm. In particular Google does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
 
-The following are examples of how the fields 'searchname', and 'county' are constructed.
+The field 'location' is the location name as it appears in descriptions of events.
+
+This should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Therefore it should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950.  In particular:
+
+1. Include all relevant levels of the address hierarchy.
+In the United States of America and Canada, for example, a location may be
+expressed as street address, village, township, county, state or province, 
+and country.  However do not record post office box numbers or descriptive text that does not resolve to a location. For example do not include "House of John Smith" in the location portion of the event.  Record that information in the descriptive comment of the event.  If you identify, for example from a city directory, the actual address of the individual you can add that to the location.
+2. Lot numbers on streets should be recorded as they appear in the original records.  Many municipalities massively renumbered lot numbers after 1950 with the intention of improving fire response.  However for those municipalities this means that geolocation services will misinterpret the location.
+3. Rural addresses should be recorded as "lot number concession" to avoid creating duplicates.  This is arbitrary since both orders are used in original documents. Putting the lot number first makes rural addresses more consistent with urban addresses where the lot number is first.  The dynamic data validation for location names rearranges simple "lot 9 con 9" addresses but more complex patterns must be defined manually.
+4. Street names should be recorded as they appear in the original records.  Municipal amalgamations since 1950 have caused many street names to change.
+5. Always include the country name, or 
+<a href='http://www.iso.org/iso/country_codes/iso_3166_code_list/english_country_names_and_code_elements.htm'> two character ISO 3166 country code as the last element of an address.  This avoids ambiguities.
+In particular many of the <a href='/Canada/DomainsEdit.php?cc=US&lang=$LANG'>US Postal Service state abbreviations</a> duplicate ISO 3166 country codes.  You will save yourself trouble as you expand your research beyond your home country.  Note that England, Scotland, Wales, Northern Ireland, and other component states of the United Kingdom, do not have ISO 3166 country codes.  Also, for obvious reasons, there are no ISO 3166 country codes for countries that no longer exist, such as Prussia.
+6. The state or province may be identified either by its full name or by its [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) code.  For the USA this is the same as the USPS two-character code. For Canada it is the same as the Canada Post two-character code. For each country the [Country Table](https://www.jamescobban.net/Canada/CountriesEdit.php?lang=en) management panel includes a button "States" that displays the interpretation of these codes.
+6. Use consistent abbreviation style.  For example either always include the period after an abbreviation or always exclude it.  For example consistently use addresses like "Central Ave, St Petersburg, FL, USA" or like "Central Ave., St. Petersburg, Florida, USA". In the demonstration database the period is omitted.
+7. To avoid duplicates either always include the apostrophe in a singular possessive or always omit it. In the demonstration database the apostrophe is omitted. For example "St Marys Anglican Church". 
+
+Geo-location services do not currently recognize traditional rural lot descriptions.  The geographical location corresponding to such locations must be entered manually. Optionally you can defined the boundaries of the lot.  It is usually easy to see the actual boundaries of the lot in the satellite view of the location.
+
+The following are examples of how the fields 'searchname', and 'county' are constructed from the location name.
 
 | location          | search name       | county   |
 | ----------------- | ----------------- | -------- |
-| Lansdowne, Leeds & Grenville, ON, CA | Lansdowne, Leeds & Grenville county, ON, CA | Leeds & Grenville | lot 7 1RN, Mosa, Middlesex, ON, CA | Mosa, Middlesex county, ON, CA | Middlesex |
+| Lansdowne, Leeds & Grenville, ON, CA | Lansdowne, Leeds & Grenville county, ON, CA | Leeds & Grenville |
+| lot 7 1RN, Mosa, Middlesex, ON, CA | Mosa, Middlesex county, ON, CA | Middlesex |
 | Delaware, Middlesex, ON, CA | Delaware, Middlesex county, ON, CA | Middlesex |
 | Middlemiss, Ekfrid, Middlesex, ON, CA | Middlemiss, Ekfrid, Middlesex county, ON, CA | Middlesex |
 | N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
@@ -45,15 +77,6 @@ The following are examples of how the field 'sortedlocation' is constructed in o
 | 39 King St, London, ON, CA | King St, London, ON, CA, 039 |
 | 224 King St, London, ON, CA | King St, London, ON, CA, 224 |
 
-### Table of Contents
-* [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
-* [$location->getName()](https://github.com/jcobban/Genealogy/wiki/Location::getName)
-* [$location->getNotes()](https://github.com/jcobban/Genealogy/wiki/Location::getNotes)
-* [$location->getLatitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLatitude)
-* [$location->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLongitude)
-* [$location->getZoom()](https://github.com/jcobban/Genealogy/wiki/Location::getZoom)
-* [$location->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Location::getPreposition)
-* [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
-* [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
+
 
 Next: [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
