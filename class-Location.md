@@ -19,24 +19,24 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name              | description       | synonyms |
+| name              | description       | notes and synonyms |
 | ----------------- | ----------------- | -------- |
-| 'idlr'            | idlr              |   |
-| 'fsplaceid'       | fsplaceid         |   |
-| 'location'        | location          | 'name'  |
-| 'used'            | used              |   |
+| 'idlr'            | idlr              | Exists to permit multiple records to have the same value of 'location'  |
+| 'fsplaceid'       | fsplaceid         | Family Search location identifier.  |
+| 'location'        | location          | 'name' The location name as it appears in descriptions of events. |
+| 'used'            | used              | 1 if the location is referenced by an event.  |
 | 'sortedlocation'  | sortedlocation    | This is the value of 'location' rearranged if necessary so that all of the addresses on a particular street or in a rural concession sort naturally by lot number.  |
-| 'latitude'        | latitude          |   |
-| 'longitude'       | longitude         |   |
-| 'shortname'       | shortname         |   |
-| 'preposition'     | preposition       |   |
-| 'notes'           | notes             |   |
-| 'zoom'            | zoom              | This is set based upon how narrow the location is, that is how many comma-separated parts there are to the location.  |
-| 'boundary'        | boundary          |   |
+| 'latitude'        | latitude          | geo-location  |
+| 'longitude'       | longitude         | geo-location  |
+| 'shortname'       | shortname         | abbreviation used to disambiguate.  For example in the sample site "London" is interpreted as "London, ON, CA".  |
+| 'preposition'     | preposition       | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
+| 'notes'           | notes             | Rich text (HTML) notes.  |
+| 'zoom'            | zoom              | This is set to control the map display.  |
+| 'boundary'        | boundary          | A set of points defining the geographical boundary of the location.  |
 | 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google geolocation algorithm. In particular Google does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
 
-The field 'location' is the location name as it appears in descriptions of events.
+The field 'location' is 
 
 This should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Therefore it should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950.  In particular:
 
