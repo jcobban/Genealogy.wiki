@@ -15,4 +15,4 @@ $birth         = new Birth(array('regdomain'  => 'CAON',
                                  'regnum'     => 12345));
 print $birth->getName(); // prints "Birth: d_regdomain=CAON,d_regyear=1897,d_regnum=12345"
 ```
-Next: [$record->__toString()](https://github.com/jcobban/Genealogy/wiki/Record::__toString)
+Next: [$record->getLastSqlCmd()](https://github.com/jcobban/Genealogy/wiki/Record::getLastSqlCmd)
