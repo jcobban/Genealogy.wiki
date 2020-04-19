@@ -62,6 +62,7 @@ In the documentation of derived classes methods are only documented if the class
 * [$record->getTableName()](https://github.com/jcobban/Genealogy/wiki/Record::getTableName)
 * [$record->getId()](https://github.com/jcobban/Genealogy/wiki/Record::getId)
 * [$record->getName($options)](https://github.com/jcobban/Genealogy/wiki/Record::getName)
+* [$record->getLastSqlCmd()](https://github.com/jcobban/Genealogy/wiki/Record::getLastSqlCmd)
 * [$record->__toString()](https://github.com/jcobban/Genealogy/wiki/Record::__toString)
 * [$record->isExisting()](https://github.com/jcobban/Genealogy/wiki/Record::isExisting)
 * [$record->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Record::setTemplate)
