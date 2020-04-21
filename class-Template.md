@@ -4,6 +4,26 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Templating/Template.inc)
 
+## Table of Contents:
+* [new Template($filename)](https://github.com/jcobban/Genealogy/wiki/new-Template)
+* [$template->customization()](https://github.com/jcobban/Genealogy/wiki/Template::customization)
+* [$template->open($filename)](https://github.com/jcobban/Genealogy/wiki/Template::open)
+* [$template->fileExists()](https://github.com/jcobban/Genealogy/wiki/Template::fileExists)
+* [$template->includeSub($filename, $submarker, $after)](https://github.com/jcobban/Genealogy/wiki/Template::includeSub)
+* [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/Template::set)
+* [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
+* [$template->updateTag($elementid, $modifier)](https://github.com/jcobban/Genealogy/wiki/Template::updateTag)
+* [$template->getDocument()](https://github.com/jcobban/Genealogy/wiki/Template::getDocument)
+* [$template->compile()](https://github.com/jcobban/Genealogy/wiki/Template::compile)
+* [$template->displayBegin()](https://github.com/jcobban/Genealogy/wiki/Template::displayBegin)
+* [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/Template::displayEnd)
+* [$template->getRawTemplate()](https://github.com/jcobban/Genealogy/wiki/Template::getRawTemplate)
+* [$template->getElementById($id)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById)
+* [$template[$id]](https://github.com/jcobban/Genealogy/wiki/Template::subscripting)
+* [$template->switchCase($prefix, $value)](https://github.com/jcobban/Genealogy/wiki/Template::switchCase)
+* [$template->ifThenElse($expression, $thenid, $elseid)](https://github.com/jcobban/Genealogy/wiki/Template::ifThenElse)
+* [$template->debug](https://github.com/jcobban/Genealogy/wiki/Template::debug)
+
 `class \Templating\Template` provides the ability to load a model of a document into the server and then customize it by inserting information obtained from the user or from the database.  This separates the presentation of information to the client from its internal representation.  There are several reasons to do this:
 * The expertise required for doing web presentation is very different from the expertise required to design the application logic of the system.  Web presentation should be done by staff who are as close to the end user as possible using tools which facilitate this aspect of development including graphical web page design programs.
 * Different environments may require different styles of presentation.  One particular case is support of internationalization.  Another is if a web-site is to be embedded within a site which already has a standard presentation.
@@ -163,25 +183,5 @@ It is recommended to include these at the bottom of the file because scripts are
 
 ## Alternate Syntax
 The template engine supports an alternate syntax for defining insertion points, enclosing them between double braces.  In this syntax “{{name}}” has the same behavior as “$name” in the PHP style.  The two formats cannot be mixed in the same template file.
-
-## Table of Contents:
-* [new Template($filename)](https://github.com/jcobban/Genealogy/wiki/new-Template)
-* [$template->customization()](https://github.com/jcobban/Genealogy/wiki/Template::customization)
-* [$template->open($filename)](https://github.com/jcobban/Genealogy/wiki/Template::open)
-* [$template->fileExists()](https://github.com/jcobban/Genealogy/wiki/Template::fileExists)
-* [$template->includeSub($filename, $submarker, $after)](https://github.com/jcobban/Genealogy/wiki/Template::includeSub)
-* [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/Template::set)
-* [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
-* [$template->updateTag($elementid, $modifier)](https://github.com/jcobban/Genealogy/wiki/Template::updateTag)
-* [$template->getDocument()](https://github.com/jcobban/Genealogy/wiki/Template::getDocument)
-* [$template->compile()](https://github.com/jcobban/Genealogy/wiki/Template::compile)
-* [$template->displayBegin()](https://github.com/jcobban/Genealogy/wiki/Template::displayBegin)
-* [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/Template::displayEnd)
-* [$template->getRawTemplate()](https://github.com/jcobban/Genealogy/wiki/Template::getRawTemplate)
-* [$template->getElementById($id)](https://github.com/jcobban/Genealogy/wiki/Template::getElementById)
-* [$template[$id]](https://github.com/jcobban/Genealogy/wiki/Template::subscripting)
-* [$template->switchCase($prefix, $value)](https://github.com/jcobban/Genealogy/wiki/Template::switchCase)
-* [$template->ifThenElse($expression, $thenid, $elseid)](https://github.com/jcobban/Genealogy/wiki/Template::ifThenElse)
-* [$template->debug](https://github.com/jcobban/Genealogy/wiki/Template::debug)
 
 Next: [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate)
