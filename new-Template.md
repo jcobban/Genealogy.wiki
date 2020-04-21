@@ -10,15 +10,16 @@ The constructor for an instance of Template has one parameter:
 
 Examples:
 
-`
+```
     $ll              = 'en';
     $template        = new \Templating\Template("$document_root/templates/page$ll.html");
-`
+```
 
 This document contains those portions of the presentation which are represent common look and feel of the site.  This file contains the standard HTML head tag and the page header and footer portions for the genealogy web-site.  It defines a substitution marker 'MAIN' for which each application script will identify an HTML template file containing the  body content of the page using the method `$template->includeSub`.
 
-`
+```
     $template        = new \Templating\Template("http://www.automatedgenealogy.com/census11/District.jsp?did={$this->district}");
-`
+```
+
 This loads a web-page and parses it as an HTML document.
 Next: [$template->customization()](https://github.com/jcobban/Genealogy/wiki/$template->customization)
