@@ -22,4 +22,20 @@ This document contains those portions of the presentation which are represent co
 ```
 
 This loads a web-page and parses it as an HTML document.
+
+```
+        $dataRow            = $template['dataRow'];
+        $dataHtml           = $dataRow->innerHTML();
+        $data               = '';
+	foreach($result as $row)
+        {
+            $dtemplate          = new Template($dataHtml);
+            ... update $dtemplate
+            $data               .= $dtemplate->compile();
+        }	
+        $dataRow->update($data);
+```
+
+This represents a common situation where a portion of one HTML document is extracted and used to create a template for a repeated portion of the generated page.  Since the string $dataHtml contains a less-than '<' character it is treated as a block of HTML rather than as a document name.
+
 Next: [$template->customization()](https://github.com/jcobban/Genealogy/wiki/$template->customization)
