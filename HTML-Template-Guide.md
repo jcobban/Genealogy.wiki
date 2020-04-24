@@ -33,7 +33,7 @@ An application specific template contains some or all of the following pieces:
 ...
   </div>
 ```
-* the locale-specific text of error messages displayed to the user.  For example:
+* the locale-specific text of error messages displayed to the user.  These may be used either by the Template engine or by the Javascript code running in the browser. For example:
 ```
     <div class="hidden">
       <span id="badPassword">
@@ -45,7 +45,7 @@ An application specific template contains some or all of the following pieces:
  ...
     </div>
 ```
-* a section which contains the locale-specific layout of popup modal dialogs.  Each dialog is contained in a `<form>`.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`:
+* a section which contains the locale-specific layout of popup modal dialogs which are presented to the user by Javascript in the browser.  Each dialog is contained in a `<form>`.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`:
 ```
     <div id="templates" class="hidden">
       <!-- template for confirming the deletion of a citation-->
@@ -81,7 +81,7 @@ An application specific template contains some or all of the following pieces:
       Except when adding a new county this is a read-only field.
     </div>
 ```
-* the specification of the scripts which implement the dynamic functionality of the page.  These are loaded after the bulk of the page layout has been read so that they do not delay the display of the page.  For example:
+* the specification of the scripts which implement the dynamic functionality of the page.  These are loaded after the bulk of the page layout has been read so that they do not delay the display of the page, although the execution of Javascript code once the page is loaded may change aspects of the presentation.  For example:
 ```
     <script src="/jscripts/CommonForm.js" type="text/javascript">
     </script>
@@ -92,7 +92,7 @@ An application specific template contains some or all of the following pieces:
 ```
 
 When the application specific template is inserted into the base page tag:
-* The text content of the `<h1>` tag, with substitutions filled in, is used to set the contents of the `<title>` tag in the `<head>` section.
+* The text content of the `<h1>` tag, with substitutions filled in, is used to set the contents of the `<title>` tag in the `<head>` section.  If the application specific template is embedded by a dialog layout master template then this title is also presented in a `<h1>` tag next to the main menu button and the `<h1>` tag is removed from the `<main>` section.
 * The contents of the site tree hierarchy in the page are copied from the  `<div id="breadcrumbs" class="hidden">` tag into the division which is displayed when the user clicks on the menu button.  This is usually the first HTML text in an application specific template and looks like:
 ```html
 <div id="breadcrumbs" class="hidden">
@@ -107,7 +107,7 @@ When the application specific template is inserted into the base page tag:
     </a>:
 </div>	
 ```
-* Any link to a help page that is in the `<h1>` tag is  copied to the division which is displayed when the user clicks on the menu button. The name of the Help page is typically the name of the page followed by the ISO language code and the file-type `.html`.  This supports context specific help text.  A typical `<h1>` tag contains the page title and the help link as follows:
+* Any link to a help page that is in the `<h1>` tag is  copied to the division which is displayed when the user clicks on the menu button. The name of the Help page is typically the name of the page followed by the Internet Best Common Practices 47 language code and the file-type `.html`.  This supports context specific help text.  A typical `<h1>` tag contains the page title and the help link as follows:
 ```html
   <h1>Ontario
     <span class="right">
