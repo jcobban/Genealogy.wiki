@@ -3,6 +3,8 @@ Up: [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Famil
 
 This script is invoked from JavaScript to search the database for instances of [`class Location`](https://github.com/jcobban/Genealogy/wiki/class-Location) that match a request.  It returns an eXtensible Markup Language (XML) document containing the content of the matching objects.
 
+Use of this script is deprecated in favor of [FamilyTree getLocationJSON.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-getLocationJSON.php)
+
 This script is invoked with parameters which are use to restrict the response.  If no parameters are specified it returns the first 40 entries in the table of Locations.
 Parameters (passed by method='GET'):
 
