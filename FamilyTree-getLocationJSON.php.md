@@ -1,7 +1,7 @@
 
 Up: [Family Tree Implementation](https://github.com/jcobban/Genealogy/wiki/Family-Tree-Implementation)
 
-This script is invoked from JavaScript, in particular the Location services function `locationChanged` to search the database for instances of [`class Location`](https://github.com/jcobban/Genealogy/wiki/class-Location) that match a request.  It returns a JavaScript Object Notation (JSON) document containing the content of the matching object[s].
+This script is invoked from JavaScript, in particular the Location services function [`locationChanged`](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged) to search the database for instances of [`class Location`](https://github.com/jcobban/Genealogy/wiki/class-Location) that match a request.  It returns a JavaScript Object Notation (JSON) document containing the content of the matching object[s].
 
 This script is invoked with parameters which are use to restrict the response.  If no parameters are specified it returns the first 40 entries in the table of Locations.
 
