@@ -26,7 +26,7 @@ The account owner can change the e-mail address associated with the account and 
 
 Access to this dialog is provided by a new "button" on the User Account page, which is highlighted in the following screenshot:
 
-![Account Dialog for an Advertiser](https://www.jamescobban.net/Images/AccountForAdvertiser.png)
+![Account Dialog for an Advertiser](https://www.jamescobban.net/Images/AccountAdvertiser.png)
 
 This script is only available to users who have an advertising account.  Other users will never see a link to this page and if they manually enter the URL will only see an error message indicating that they are not authorized.
 
