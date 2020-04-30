@@ -58,7 +58,7 @@ The scripts in alphabetical order are:
 * [UserInfo.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.php)
 * [Users.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.js)
 * [Users.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.php)
-* [validateSqlRegexpPattern.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-validateSqlRegexpPattern.php)
+* [validateSqlRegexpPatternJSON.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-validateSqlRegexpPatternJSON.php)
 * [Videos.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Videos.js)
 * [Videos.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Videos.php)
 * [videoTutorials.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-videoTutorials.js)
