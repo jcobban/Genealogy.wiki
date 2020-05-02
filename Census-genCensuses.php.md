@@ -11,7 +11,7 @@ Parameters (passed by method=get):
 | cc       	| ISO 3166-1 2-character country code.  If this is omitted the information for Canada, code 'CA', is displayed. |
 | lang		| IETF BCP 47 localization identifier including the language.  The default is English, code 'en'.	|
 
-The information displayed and how it is displayed is controlled  by a template which is selected based upon the two parameters and whether or not the user is signed on as a user who has permission to update the Censuses or is a casual visitor who can only search the database.  An example is the display for an authorized user to the US censuses.
+The information displayed and how it is displayed is controlled  by a template which is selected based upon the two parameters and whether or not the user is signed on as a user who has permission to update the Censuses or is a casual visitor who can only search the database.  An example is the display for an authorized user to the US censuses.  The script looks for a template which matches both on country code and language. If there is no complete match it looks for an English template for the country.  If there is still no match it selects the template "`genCensuses__en.html`".
 
 ![Top Page of the US Census Hierarchy](https://www.jamescobban.net/Images/genCensusesUSA.png)
 
