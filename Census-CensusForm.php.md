@@ -9,7 +9,7 @@ Parameters (passed by method=get):
 | Name          | Description   |
 | ------------- | ------------- |
 | Census        | Census identifier.  Key of instance of [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census).  Usually a 2 character country code plus 4 digit year of enumeration.      |
-| Province      | 2 letter province code (CE, CW, NS, NB, or PI) for pre-confederation census	|
+| Province      | 2 letter province code (CE, CW, NS, NB, or 'CA1851'.	|
 | District      | district (County or Electoral District) number		|
 | SubDistrict	| subdistrict (Township) identifier within district	|
 | Division	| optional division number within subdistrict		|
