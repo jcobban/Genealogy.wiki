@@ -7,7 +7,6 @@ The scripts in alphabetical order are:
 * [CensusDetails.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusDetails.php)
 * [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
 * [CensusForm.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.php)
-* [CensusFormPopupsEnglish.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusFormPopupsEnglish.php)
 * [CensusGetDistricts.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistricts.php)
 * [CensusGetSubDistL.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDistL.php)
 * [CensusGetSubDists.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDists.php)
