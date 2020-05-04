@@ -26,8 +26,10 @@ class Person {
     }
 }
 $person     = new Person('John Smith', 25);
+$text       = 'A piece of text';
 $template->set('NAME', $array);
 $template->set('PERSON', $person);
+$template->set('TEXT', $text);
 ```
 
 with a template containing:
@@ -35,17 +37,34 @@ with a template containing:
 ```html
     <p>value of $NAME[foo], value of $NAME[bar]</p>
     <p>Person $PERSON->name is $PERSON->age years old.</p> 
+    <p>Text is $TEXT.</p>
 ```
 Note that the subscript indices are not enclosed in quotes when they are non-numeric, in conformance with the PHP implementation.  This generates:
 
 ```html
     <p>value of bar, value of foo</p>
-    <p>Person John Smith is 25 years old.</p> 
+    <p>Person John Smith is 25 years old.</p>
+    <p>Text is A piece of text.</p>
 ```
 
+The function of the third parameter is shown in the following example:
+
 ```php
-$text	= $tag->innerHTML();
+$template->set('VALUE', 'value');
+$text	= 'A piece of text with a $VALUE substitution point in it.';
 $template->set('NAME', $text, true);
+```
+
+with a template:
+
+```html
+    <p>$NAME</p>
+```
+
+generates:
+
+```html
+    <p>A piece of text with a value substitution point in it.</p>
 ```
 
 The substitutions within `$text` are made at the time of the call, therefore ensure that all of the insertions used by the string are defined by calls to `$template->set` that precede this call. 
