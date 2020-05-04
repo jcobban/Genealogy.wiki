@@ -8,15 +8,46 @@ This method has three parameters:
 
 | parameter | description |
 | --------- | ----------- |
-| $marker   | the name of the insertion point.  Note that this must match exactly as to case with the point defined in the template. |
+| $marker   | the name of the insertion point.  Note that this must match exactly as to case with the point defined in the template. For clarity it is recommended that these marker names be all upper case.  |
 | $value    | a string, or array of strings, or array of arrays of strings, or an object with members containing the text to insert in place of the marker. |
-| $doSubs   | this is an optional parameter.  Normally the text $value is inserted unaltered.  However if you know that the text contains insertion points set this to true to request that those insertion points be resolved to previously defined values.  In particular if you obtain a portion of the template from an instance of `TemplateTag`, which is likely to contain insertions, request that the substitutions are done before the value is saved. |
+| $doSubs   | this is an optional parameter.  Normally the text `$value` is inserted unaltered.  However if you know that the text contains insertion points set this to true to request that those insertion points be resolved to previously defined values.  In particular if you obtain a portion of the template from an instance of `TemplateTag`, which is likely to contain insertions, request that the substitutions are done before the value is saved. This is ignored if `$value` is not a string.  |
 
-For example:
+Examples:
+
+```php
+$array      = ["foo" => "bar",
+               "bar" => "foo"];
+class Person {
+    public $name;
+    public $age;
+    function __construct($p1, $p2) {
+        $this->name      = $p1;
+        $this->age       = $p2;
+    }
+}
+$person     = new Person('John Smith', 25);
+$template->set('NAME', $array);
+$template->set('PERSON', $person);
+```
+
+with a template containing:
+
+```html
+    <p>value of $NAME[foo], value of $NAME[bar]</p>
+    <p>Person $PERSON->name is $PERSON->age years old.</p> 
+```
+Note that the subscript indices are not enclosed in quotes when they are non-numeric, in conformance with the PHP implementation.  This generates:
+
+```html
+    <p>value of bar, value of foo</p>
+    <p>Person John Smith is 25 years old.</p> 
+```
+
 ```php
 $text	= $tag->innerHTML();
 $template->set('NAME', $text, true);
 ```
+
 The substitutions within `$text` are made at the time of the call, therefore ensure that all of the insertions used by the string are defined by calls to `$template->set` that precede this call. 
 
 Next: [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
