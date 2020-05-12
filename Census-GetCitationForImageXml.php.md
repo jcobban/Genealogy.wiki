@@ -10,7 +10,7 @@ Parameters (passed by method=get):
 | ------------- | ------------- |
 | Image       	| The URL of an census page image on the LAC web-site. |
 
-The information displayed and looks like:
+The information displayed looks like:
 
 ```
 <?xml version='1.0' encoding='UTF-8'?>
