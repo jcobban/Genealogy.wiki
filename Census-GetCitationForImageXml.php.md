@@ -44,5 +44,5 @@ The information displayed and looks like:
 ```
 Note that this example demonstrates that a single original image may contain more than one page.
 
-Next: [matchCitations.js](https://github.com/jcobban/Genealogy/wiki/Census-matchCitations.js)
+Next: [matchCitations.js](https://github.com/jcobban/Genealogy/wiki/Census-getCitationsForImageJSON.php)
 
