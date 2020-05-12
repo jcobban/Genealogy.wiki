@@ -31,6 +31,7 @@ The scripts in alphabetical order are:
 * [EditCensuses.php](https://github.com/jcobban/Genealogy/wiki/Census-EditCensuses.php)
 * [genCensuses.php](https://github.com/jcobban/Genealogy/wiki/Census-genCensuses.php)
 * [GetCitationForImageXml.php](https://github.com/jcobban/Genealogy/wiki/Census-GetCitationForImageXml.php)
+* [getCitationForImageJSON.php](https://github.com/jcobban/Genealogy/wiki/Census-getCitationForImageJSON.php)
 * [matchCitations.js](https://github.com/jcobban/Genealogy/wiki/Census-matchCitations.js)
 * [matchCitations.php](https://github.com/jcobban/Genealogy/wiki/Census-matchCitations.php)
 * [PageForm.js](https://github.com/jcobban/Genealogy/wiki/Census-PageForm.js)
