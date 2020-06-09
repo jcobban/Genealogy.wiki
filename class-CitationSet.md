@@ -5,5 +5,7 @@ This is a class that extends [class RecordSet](https://github.com/jcobban/Geneal
 
 ### Table of Contents
 * [new CitationSet($parms)](https://github.com/jcobban/Genealogy/wiki/new-CitationSet)
+* [$citationSet->getWhere()](https://github.com/jcobban/Genealogy/wiki/CitationSet::getWhere)
+* [$citationSet->rewind()](https://github.com/jcobban/Genealogy/wiki/CitationSet::rewind)
 
 Next: [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
