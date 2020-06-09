@@ -14,7 +14,7 @@ This record presents the following fields:
 | 'dialingcode'  | [E.164](https://en.wikipedia.org/wiki/List_of_country_calling_codes) international dialing code | |
 | 'currency'     | [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) currency code | |
 
-These records are maintained by [Country Table Update](https://www.jamescobban.net/Canada/CountriesEdit.php?lang=en).
+These records are maintained by [Country Table Update](https://github.com/jcobban/Genealogy/wiki/TopLevel-CountriesEdit.php).
 
 ### Table of Contents
 * [new Country($parms)](https://github.com/jcobban/Genealogy/wiki/new-Country)
