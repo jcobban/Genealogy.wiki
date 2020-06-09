@@ -26,7 +26,6 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 * [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
 * [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 * [class CitationSet](https://github.com/jcobban/Genealogy/wiki/class-CitationSet)
-* [class Concession](https://github.com/jcobban/Genealogy/wiki/class-Concession)
 * [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country)
 * [class CountryName](https://github.com/jcobban/Genealogy/wiki/class-CountryName)
 * [class County](https://github.com/jcobban/Genealogy/wiki/class-County)
@@ -118,7 +117,7 @@ The table design used by Legacy Family Tree has a number of issues which have re
 2. Many tables use auto-increment primary keys even where there was a field in the table which has a unique value for each row.  This requires application logic to prevent duplicate records from being created.  To discourage this the concept of an auto-increment or sequence field is excluded from the SQL standard and is not implemented by all commercial SQL server implementations.  Specific examples of this are the Surnames (tblNR), Sources (tblSR), Locations (tblLR), and Temples (tblTR) tables.
 3. There are columns in several tables whose name duplicates a SQL reserved word, for example `order` and `desc`.
 4. There are columns whose name does not properly describe the contents of the column.
-5. The table names do not describe the contents.  For example without examining the implementation logic one could not know that the table named `tblIR` contained the core information about a person in the family tree.  It is recommende design practice for the name of a table to be a plural noun, in this case `Persons`, and the encapsulating class to be the singular noun, in this case `Person`.
+5. The table names do not describe the contents.  For example without examining the implementation logic one could not know that the table named `tblIR` contained the core information about a person in the family tree.  It is recommended design practice for the name of a table to be a plural noun, in this case `Persons`, and the encapsulating class to be the singular noun, in this case `Person`.
 6. Many events are represented not by records in the Events (tblER) table but rather by groups of fields within other records.  For example the Birth event is represented by fields in the Person (tblIR) record.  Despite this the Legacy definition of the Events table includes support for almost all of these events, although a "kind" field has to be added to support sacraments of the Church of Latter Day Saints which are performed within a temple.
 7. Some events are associated with the wrong record.  For example the Adoption event is associated with a Person record rather than with the Child record, even though it is topologically similar to the LDS Sealed to Parents event, which is associated with the Child record, in that the event connects a child to a set of parents.
 8. Legacy Family Tree is designed to be used by a single person on a single computer.  Therefore it supports only a single interface language at a time.  A server-based implementation cannot use that paradigm.  All tables which contain presentation language text are therefore deprecated, and the internationalization (i18n) support is moved to the browser.
@@ -153,7 +152,6 @@ Another group of tables are added to manage transcriptions of original sources:
 | Census1916    | 1916 Census of Canada Prairie Provinces transcription | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
 | Census1921    | 1921 Census of Canada transcription  | [CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) |
 | Censuses      | Information on censuses              | [Census](https://github.com/jcobban/Genealogy/wiki/class-Census) |
-| Concessions   | Information on Concessions           | [Concession](https://github.com/jcobban/Genealogy/wiki/class-Concession) |
 | Counties      | Information on Counties for vital statistics | [County](https://github.com/jcobban/Genealogy/wiki/class-County) |
 | Countries     | Information on Countries             | [Country](https://github.com/jcobban/Genealogy/wiki/class-Country) |
 | CountyMarriageReports | County Marriage Reports      | [CountyMarriageReport](https://github.com/jcobban/Genealogy/wiki/class-CountyMarriageReport) |
