@@ -15,7 +15,7 @@ The information displayed and how it is displayed is controlled  by a template w
 
 ![Top Page of the US Census Hierarchy](https://www.jamescobban.net/Images/genCensusesUSA.png)
 
-The links from this page take you to more specific information.  In particular the link "Update Censuses Table" takes you to the top of the hierarchy of administration tools which is implemented by the script [EditCensuses.php](https://github.com/jcobban/Genealogy/wiki/Census-EditCensuses.php).  Each of the other links takes you to the top page for viewing and transcribing information about a specific census, which is implemented by the script [CensusUpdateStatus.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusUpdateStatus.php).
+The links from this page take you to more specific information.  In particular the link "Update/Display Censuses Table" takes you to the top of the hierarchy of administration tools which is implemented by the script [EditCensuses.php](https://github.com/jcobban/Genealogy/wiki/Census-EditCensuses.php).  Each of the other links takes you to the top page for viewing and transcribing information about a specific census, which is implemented by the script [CensusUpdateStatus.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusUpdateStatus.php).
 
 Next: [getCitationForImageXml.php](https://github.com/jcobban/Genealogy/wiki/Census-getCitationforImageXml.php)
 
