@@ -42,5 +42,5 @@ This script displays a dialog such as:
 ![Domains for United States of America](https://www.jamescobban.net/Images/DomainsEditUS.png)
 
 
-Next: [genealogy.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-genCountry.js)
+Next: [genealogy.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-forgotPassword.php)
 
