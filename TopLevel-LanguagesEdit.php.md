@@ -49,6 +49,6 @@ display can be modified.
 
 
 
-Next: [LocationDialogs.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-LocationDialogs.php)
+Next: [ListOfAdvertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-ListOfAdvertisers.php)
 
 
