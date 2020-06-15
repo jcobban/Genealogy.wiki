@@ -65,22 +65,26 @@ If the request matches a single record, for example if the id parameter is speci
 
 `getRecordJson.php?table=Domains&domain=CAON&language=en` returns
 
-```{
+```
+{
 	"domain":	"CAON",
 	"language":	"en",
 	"name":	"Ontario",
 	"resourcesurl":	"\/Ontario\/genOntario.php",
 	"partof":	null
-}```
+}
+```
 
 `getRecordJson.php?table=Countries&id=US` displays the record for the United States of America.
 
-```{
+```
+{
 	"code":	"US",
 	"name":	"United States of America",
 	"dialingcode":	1,
 	"currency":	"USD"
-}```
+}
+```
 
 If the request matches multiple records, but less than 100, all of the matching records are presented, identified by their unique key, and information about the table is also included.
 For example:
@@ -89,7 +93,8 @@ For example:
 
 `getRecordJson.php?table=Counties&domain=USMI` displays all counties in Michigan.
 
-```{
+```
+{
 
 "info": {	"table":	"Counties",
 		"name":	"Counties",
@@ -118,11 +123,13 @@ For example:
 	"startyear":	1852,
 	"endyear":	9999
 },
-...```
+...
+```
 
 `getRecordJson.php?table=Census1881&district=164&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
 
-```{
+```
+{
 
 "info": {		"table":	"Census1881",
 		"name":	"Census1881",
@@ -177,7 +184,8 @@ For example:
 	"givennames":	"Hugh",
 	"sex":	"M",
 	"age":	20,
-...```
+...
+```
 
 Next: [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php)
 
