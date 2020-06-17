@@ -8,7 +8,7 @@ When invoked by `method='get'` the parameters are:
 
 | parameter      | description  |
 | -------------- | ------------ |
-| 'src'          | the URL of the image of the original document       |
+| 'src'          | the URL of the image of the original document or the relative file name from the document root of the site.  For example: /Images/B1915/r264_0113.jpg       |
 | 'fldname'      | if this dialog is invoked from a transcription dialog, so that the user can copy information from the image into the transcription, this parameter identifies the name attribute of the field in the transcription dialog into which the URL of the image is to be copied if it is changed.     |
 | 'lang'         | the language selection         |
 
