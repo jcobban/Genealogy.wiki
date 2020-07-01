@@ -19,7 +19,7 @@ This record presents the following fields:
 
 ### Table of Contents
 * [new Township($parms)](https://github.com/jcobban/Genealogy/wiki/new-Township)
-* [$township->set($fldname, $value)](https://github.com/jcobban/Genealogy/wiki/Township::set)
+* [$township->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Township::set)
 * [$township->getName()](https://github.com/jcobban/Genealogy/wiki/Township::getName)
 
 Next: [new Township($parms)](https://github.com/jcobban/Genealogy/wiki/new-Township)
