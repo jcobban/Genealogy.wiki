@@ -17,4 +17,4 @@ It overloads the base implementation as follows:
 
 
 
-Next: [$address->toString()](https://github.com/jcobban/Genealogy/wiki/Address::toString)
+Next: [$township->getName()](https://github.com/jcobban/Genealogy/wiki/Township::getName)
