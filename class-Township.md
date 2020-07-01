@@ -13,6 +13,7 @@ This record presents the following fields:
 | 'county'           | county identifier        |    |
 | 'code'             | code, usually the same as name          |    |
 | 'name'             | name for external display         |    |
+| 'location'         | unique numeric key of instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) |
 
 
 
