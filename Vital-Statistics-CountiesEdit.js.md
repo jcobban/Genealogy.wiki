@@ -7,7 +7,7 @@ This script implements the dynamic functionality of the page
 
 * [function onLoad()](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-onLoad)
 Initialize the dynamic functionality once the page is loaded
-* [function changeCode(https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-changeCode)]
+* [function changeCode](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-changeCode)]
 Take action when the user changes the county code.
 * [function deleteCounty()](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-deleteCounty)
 When a Delete button is clicked this function hides the row from the table and sets up indicators that cause the associated record to be deleted from the database when the user requests update.
