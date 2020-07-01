@@ -7,13 +7,13 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| Township           | description   | synonyms |
-| ------------------ | ------------- | -------- |
-| 'domain'           | domain identifier       |    |
-| 'county'           | county identifier        |    |
-| 'code'             | code, usually the same as name          |    |
-| 'name'             | name for external display         |    |
-| 'location'         | unique numeric key of instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) |
+| Township           | description                    | synonyms |
+| ------------------ | ------------------------------ | -------- |
+| 'domain'           | domain identifier              |    |
+| 'county'           | county identifier              |    |
+| 'code'             | code, usually the same as name |    |
+| 'name'             | name for external display      |    |
+| 'location'         | unique numeric key of instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) | 'idlr' |
 
 
 
