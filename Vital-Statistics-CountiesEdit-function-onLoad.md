@@ -15,12 +15,9 @@ Source: [/Canada/CountiesEdit.js](https://github.com/jcobban/Genealogy/blob/mast
 | NameXXX         | set popup help division "HelpName". Add default change event action. |
 | StartYearXXX    | set popup help division "HelpStartYear". |
 | EndYearXXX      | set popup help division "HelpEndYear".   |
-| DeleteXXX       | set popup help division "HelpDelete".
-Add click action [deleteCounty](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-deleteCounty) |
-| EditTownshipsXXX | set popup help division "HelpEditTownships".
-Add click action [showTownships](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-showTownships). |
-|EditLocationXXX  | set popup help division "HelpEditLocation".
-Add click action [editLocation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-editLocation). |
+| DeleteXXX       | set popup help division "HelpDelete".  Add click action [deleteCounty](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-deleteCounty) |
+| EditTownshipsXXX | set popup help division "HelpEditTownships".  Add click action [showTownships](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-showTownships). |
+|EditLocationXXX  | set popup help division "HelpEditLocation".  Add click action [editLocation](https://github.com/jcobban/Genealogy/wiki/Vital-Statistics-CountiesEdit-function-editLocation). |
 
 In the above "XXX" represents the identifier code of the county within the state or province.
 
