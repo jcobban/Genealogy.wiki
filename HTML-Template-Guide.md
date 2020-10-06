@@ -5,7 +5,7 @@ Each script uses one or more context specific templates which define the content
 
 An application specific template contains some or all of the following pieces:
 
-* information about the pages which form the hierarchy of applications above the current page.  This is contained in a `<div class="hidden" id="breadcrumbs">`.  For example:
+* information about the pages which form the hierarchy of applications above the current page.  This is contained in a `<div class="hidden" id="breadcrumbs">`.  This is the information which is displayed when the user clicks on the "hamburger" icon.  For example:
 ```
   <div class="hidden" id="breadcrumbs">
     <a href="/genealogy.php">
