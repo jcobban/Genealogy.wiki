@@ -6,7 +6,7 @@ Each script uses one or more context specific templates which define the content
 An application specific template contains some or all of the following pieces:
 
 * information about the pages which form the hierarchy of applications above the current page.  This is contained in a `<div class="hidden" id="breadcrumbs">`.  This is the information which is displayed when the user clicks on the "hamburger" icon.  For example:
-```
+```html
   <div class="hidden" id="breadcrumbs">
     <a href="/genealogy.php">
 		Genealogy
@@ -20,7 +20,7 @@ An application specific template contains some or all of the following pieces:
   </div>
 ```
 * the portion of the template that defines the locale-specific presentation of information by the application.  This is contained inside a `<div class="body">`.  For example:
-```
+```html
  <div class="body">
     <h1>
       <span class="right">
@@ -34,7 +34,7 @@ An application specific template contains some or all of the following pieces:
   </div>
 ```
 * the locale-specific text of error messages displayed to the user.  These may be used either by the Template engine or by the Javascript code running in the browser. For example:
-```
+```html
     <div class="hidden">
       <span id="badPassword">
         Password must match the current password on the account. 
@@ -46,7 +46,7 @@ An application specific template contains some or all of the following pieces:
     </div>
 ```
 * a section which contains the locale-specific layout of popup modal dialogs which are presented to the user by Javascript in the browser.  Each dialog is contained in a `<form>`.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`:
-```
+```html
     <div id="templates" class="hidden">
       <!-- template for confirming the deletion of a citation-->
       <form name="RegDel$template" id="RegDel$template">
@@ -72,7 +72,7 @@ An application specific template contains some or all of the following pieces:
     </div>
 ```
 * the portion that provides the locale-specific text and layout of popup dialogs which describe the content and behavior of form elements such as input fields and buttons.  For example:
-```
+```html
     <!-- The remainder of the page consists of context specific help text.
     -->
     <div class="balloon" id="HelpCode">
@@ -82,7 +82,7 @@ An application specific template contains some or all of the following pieces:
     </div>
 ```
 * the specification of the scripts which implement the dynamic functionality of the page.  These are loaded after the bulk of the page layout has been read so that they do not delay the display of the page, although the execution of Javascript code once the page is loaded may change aspects of the presentation.  For example:
-```
+```html
     <script src="/jscripts/CommonForm.js" type="text/javascript">
     </script>
     <script src="/jscripts/util.js" type="text/javascript">
@@ -141,7 +141,7 @@ To support the latter style the template engine parses the template to create a 
 
 Templates for tabular displays are designed to present a common user interface to deal with the case where there are more lines to display than will fit in the browser view-port.  Pages which wish to take advantage of the common support for paging through such tables identify the HTML `<table>` which is to be paged through by the identifier `id="dataTable"`.  Such scripts typically accept parameters LIMIT= and OFFSET= to identify the portion of the table to display.  The `<table>` is preceded by a block of HTML like:
 ```html
-`      <div class="center" id="topBrowse">
+       <div class="center" id="topBrowse">
         <span class="left" id="topPrev">
       	  <a href="$NPURI$NPAND$NPPREV">&lt;---</a>
         </span>
