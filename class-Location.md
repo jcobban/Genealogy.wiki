@@ -36,8 +36,6 @@ This record presents the following fields:
 | 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google geolocation algorithm. In particular Google does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
 
-The field 'location' is 
-
 This should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Therefore it should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950.  In particular:
 
 1. Include all relevant levels of the address hierarchy.
@@ -66,15 +64,15 @@ The following are examples of how the fields 'searchname', and 'county' are cons
 | N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
 
 
-The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.
+The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.  Note that numeric lot numbers are padded to 2 digits for rural lots and to 4 digits for urban lots.
 
 | location          | sorted location       | 
 | ----------------- | ----------------- |
-| N ½ lot 7 1RN, Ekfrid, Middlesex, ON, CA | 1Rn, Ekfrid, Middlesex, ON, CA, lot 07N ½  |
+| N ½ lot 7 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 07N ½  |
 | lot 8 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 08 |
-| N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | R1n, Ekfrid, Middlesex, ON, CA, lot 10N ½  |
-| 39 King St, London, ON, CA | King St, London, ON, CA, 039 |
-| 224 King St, London, ON, CA | King St, London, ON, CA, 224 |
+| N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 10N ½  |
+| 39 King St, London, ON, CA | King St, London, ON, CA, 0039 |
+| 224 King St, London, ON, CA | King St, London, ON, CA, 0224 |
 
 
 
