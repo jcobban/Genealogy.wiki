@@ -26,8 +26,8 @@ This record presents the following fields:
 | 'location'        | location          | 'name' The location name as it appears in descriptions of events. |
 | 'used'            | used              | 1 if the location is referenced by an event.  |
 | 'sortedlocation'  | sortedlocation    | This is the value of 'location' rearranged if necessary so that all of the addresses on a particular street or in a rural concession sort naturally by lot number.  |
-| 'latitude'        | latitude          | geo-location  |
-| 'longitude'       | longitude         | geo-location  |
+| 'latitude'        | latitude          | a number of degrees as a decimal floating point number between -90.0 and 90.0.  For geo-location.  |
+| 'longitude'       | longitude         | a number of degrees as a decimal floating point number between -180.0, for longitude west of the prime meridian through Greenwich, and 180.0 for longitude east of Greenwich.  For geo-location.  |
 | 'shortname'       | shortname         | abbreviation used to disambiguate.  For example in the sample site "London" is interpreted as "London, ON, CA".  |
 | 'preposition'     | preposition       | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
 | 'notes'           | notes             | Rich text (HTML) notes.  |
