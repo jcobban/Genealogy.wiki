@@ -34,7 +34,7 @@ This record presents the following fields:
 | 'zoom'            | zoom              | This is set to control the map display.  |
 | 'boundary'        | boundary          | A set of points defining the geographical boundary of the location.  |
 | 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
-| 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google geolocation algorithm. In particular Google does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
+| 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google Maps™ geolocation algorithm. In particular Google Maps™ does not interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the county name. |
 
 This should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Therefore it should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950.  In particular:
 
