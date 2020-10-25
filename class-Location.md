@@ -65,12 +65,13 @@ The following are examples of how the fields 'searchname', and 'county' are cons
 | N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
 
 
-The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.  Note that numeric lot numbers are padded to 2 digits for rural lots and to 4 digits for urban lots.
+The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.  Note that numeric lot numbers and concession numbers are padded to 2 digits for rural lots and to 4 digits for urban lots.
 
 | location          | sorted location       | 
 | ----------------- | ----------------- |
 | N ½ lot 7 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 07N ½  |
 | lot 8 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 08 |
+| lot 8 con 2, Ekfrid, Middlesex, ON, CA | con 02, Ekfrid, Middlesex, ON, CA, lot 08 |
 | N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | 1RN, Ekfrid, Middlesex, ON, CA, lot 10N ½  |
 | 39 King St, London, ON, CA | King St, London, ON, CA, 0039 |
 | 224 King St, London, ON, CA | King St, London, ON, CA, 0224 |
