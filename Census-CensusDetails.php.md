@@ -10,6 +10,8 @@ Parameters (passed by method=get):
 | ------------- | ------------- |
 | Census        | 2 character country code plus 4 digit year      |
 | Province      | 2 letter province code (CE, CW, NS, NB, or PI) for pre-confederation census	|
+| State         | 2 letter state code within the USA.  Identifies this as a state-specific census. |
+| Domain        | 2 letter country code plus a 2 or 3 letter state or province code. |
 | District      | district (County or Electoral District) number		|
 | SubDistrict	| subdistrict (Township) identifier within district	|
 | Division	| optional division number within subdistrict		|
