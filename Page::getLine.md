@@ -10,7 +10,7 @@ Given that $page is an instance of class Page you can either:
 
 ```php
     $line      = $page->getLine($linenum);
-    if (is_null)
+    if (is_null($line))
         $msg   = "$linenum is not present on this page. ";
 ```
 or
