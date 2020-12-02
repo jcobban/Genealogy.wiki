@@ -20,7 +20,7 @@ or
 				      'SubDistrict'	=> $page['sdid'],
 				      'Division'	=> $page['div'],
 	                              'Page'		=> $page['pagenum'],
-	                              'Line'            => $line));
+	                              'Line'            => $linenum));
     if (!$line->isExisting)
         $msg   = "$linenum is not valid. " . $line->getErrors();
 ```
