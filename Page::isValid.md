@@ -20,4 +20,5 @@ or
         $msg   = "$pagenum is not valid. " . $page->getErrors();
 ```
 
-Next: [$record->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Record::setTemplate)
+Next: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
+
