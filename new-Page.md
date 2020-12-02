@@ -16,4 +16,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg`, and the method `$page->isValid()` returns `false` if the constructor is unable to complete due to bad parameters.
 
-Next: [$page->isValid()](https://github.com/jcobban/Genealogy/wiki/Page::isValid)
+Next: [$page->getLine($linenum)](https://github.com/jcobban/Genealogy/wiki/Page::getLine)
