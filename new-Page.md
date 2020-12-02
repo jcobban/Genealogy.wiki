@@ -15,4 +15,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
+Next: [$page->isValid()](https://github.com/jcobban/Genealogy/wiki/Page::isValid)
