@@ -10,7 +10,7 @@ This factory method returns the instance of [class Page](https://github.com/jcob
 
 If the value of `$page` is valid for this enumeration division this method returns an instance of class `Page`, otherwise it returns `null` and adds a warning message to the output.
 
-Given that $subdistrict is an instance of class SubDistrict you can either:
+Given that `$subdistrict` is an instance of `class SubDistrict` you can either:
 
 ```php
     $page      = $subdistrict->getPage($pagenum);
