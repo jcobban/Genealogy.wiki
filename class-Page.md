@@ -15,7 +15,7 @@ This record presents the following fields:
 | 'div'             | division identifier    | 'division' |
 | 'sched'           | schedule               | 'schedule' |
 | 'pagenum'         | page number            | 'page' |
-| 'population'      | population             |  |
+| 'population'      | number of lines transcribed on this page  |  |
 | 'image'           | image URL              |  |
 | 'transcriber'     | transcriber's user name |  |
 | 'proofreader'     | proofreader's user name |  |
