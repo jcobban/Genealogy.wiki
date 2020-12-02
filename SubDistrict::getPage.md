@@ -13,7 +13,7 @@ If the value of `$page` is valid for this enumeration division this method retur
 Given that $subdistrict is an instance of class SubDistrict you can either:
 
 ```php
-    $page      = $subdistrict->getPage($pagenumnum);
+    $page      = $subdistrict->getPage($pagenum);
     if (is_null($page))
         $msg   = "$pagenum is not defined in this SubDistrict. ";
 ```
