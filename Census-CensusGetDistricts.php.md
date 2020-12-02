@@ -34,5 +34,5 @@ An example listing the districts within New Brunswick for the 1891 census.
 </select>
 ```				
 
-Next: [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
+Next: [CensusGetDistrictsJSON.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistrictsJSON.php)
 
