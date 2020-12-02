@@ -15,7 +15,24 @@ Parameters (passed by method=get):
 
 An example listing the districts within New Brunswick for the 1891 census.
 ```json
-
+{
+"get" : {"Census": "CA1891", "Province": "NB"},
+"11" : "Albert (NB)",
+"12" : "Carleton (NB)",
+"13" : "Charlotte (NB)",
+"14" : "Gloucester (NB)",
+"15" : "Kent (NB)",
+"16" : "King's (NB)",
+"17" : "Northumberland (NB)",
+"18" : "Queen's (NB)",
+"19" : "Restigouche (NB)",
+"21" : "Saint John (NB)",
+"20" : "Saint John City (NB)",
+"22" : "Sunbury (NB)",
+"23" : "Victoria (NB)",
+"24" : "Westmorland (NB)",
+"25" : "York (NB)"
+}
 ```				
 
 Next: [CensusForm.js](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.js)
