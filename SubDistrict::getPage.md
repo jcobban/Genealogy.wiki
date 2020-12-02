@@ -24,7 +24,7 @@ or
 			        'SubDistrict'	=> $subdistrict['sdid'],
 			        'Division'	=> $subdistrict['div'],
 	                        'Page'		=> $pagenum));
-    if (!$pagee->isExisting)
+    if (!$page->isExisting)
         $msg   = "$pagenum is not defined in this SubDistrict. " . $page->getErrors();
 ```
 
