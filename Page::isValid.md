@@ -1,6 +1,6 @@
 # $page->isValid()
 
-Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
+Up: [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page)
 
 This method returns true if this instance represents a valid page within the enumeration division or sub-district, otherwise it returns false.
 
