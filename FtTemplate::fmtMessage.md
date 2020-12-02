@@ -23,6 +23,15 @@ is equivalent to:
                             $value,
                             $text);
 ```
-
+An example of message templates is:
+```html
+  <div class="hidden" id="templates">
+      <span id="CensusMissing">
+          Census identifier not specified. 
+      </span>
+      <span id="invalidCensusId">
+          Invalid value of CensusID='$value'. 
+      </span>
+``` 
 
 Next: [FtTemplate::validateLang($value)](https://github.com/jcobban/Genealogy/wiki/FtTemplate::validateLang)
