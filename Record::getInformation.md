@@ -25,7 +25,7 @@ This returns an associative array of named characteristics or null if the method
 | 'table'    | Internal table name to be used in SQL commands. |
 | 'name'     | The external name of the table to be shown to users. |
 | 'prime'    | The primary key name for the table.  The key name is in lower case so it will match the field name in the query response.	If the table has multiple keys, this field an array of field names. |
-| 'srvmg'    | true if the setting of the primary key is managed by the database server for new records, and false if it is managed by the application.  For example it is true for a MySQL table using an auto-increment key.  |
+| 'srvmg'    | `true` if the setting of the primary key is managed by the database server for new records, and `false` if it is managed by the application.  For example it is true for a MySQL table using an auto-increment key.  |
 | 'fldcount' | Not currently used.  This is a number which is greater than or equal to the number of fields in the primary key, and less than or equal to the number of fields in the record. |
 | 'order'    | Default value of the ORDER BY clause for SELECT operations on this table as implemented by class RecordSet.  This value is usually obtained from the `$classname::$defaultOrder` member of the associated class.  If that is not defined then this is the same as 'prime'.  This may be an empty string, in which case no ORDER BY clause is included in SELECT operations. |
 | 'classname' | Name of the class that implements the interface to this table.  If there is no specific class then this contains 'Record'.  This does not include the namespace qualifier.  For example it contains 'Birth', not 'Genealogy\Birth'. |
