@@ -18,7 +18,7 @@ If there is an entry for `$tableName` in `Record::$externalTableNames` then it i
 
 This is the standard method to verify that a supplied table name is valid.
 
-This returns an associative array of named characteristics or null if the method was unable to load the class implementation.
+This returns an associative array of named characteristics or `null` if the method was unable to load the class implementation.
 
 | name       | contents |
 | ----       | -------- |
