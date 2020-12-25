@@ -18,7 +18,7 @@ For example:
 ```
 is equivalent to:
 ```php
-    $text    = $template->getElementById($id)->innerHTML();
+    $text    = $template[$id]->innerHTML;
     $msg     .= str_replace('$value',
                             $value,
                             $text);
