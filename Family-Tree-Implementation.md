@@ -143,7 +143,7 @@ The Family Tree is implemented using a set of scripts which access the database 
 * [updateLocation.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updateLocation.js)
 * [updateLocation.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updateLocation.php)
 * [updateMarriageXml.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updateMarriageXml.php)
-* [updateName.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updateName.php)
+* [updateNameJson.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updateNameJson.php)
 * [updatePersonJson.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updatePersonJson.php)
 * [updatePicture.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updatePicture.js)
 * [updatePicture.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-updatePicture.php)
