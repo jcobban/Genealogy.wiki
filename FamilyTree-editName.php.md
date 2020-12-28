@@ -18,7 +18,7 @@ The user may alter the attributes of the name and submit the request to update t
 
 To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/Name.php).
 
-Next: [Addresses.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Addresses.js)
+Next: [editParents.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editParents.js)
 
 
 
