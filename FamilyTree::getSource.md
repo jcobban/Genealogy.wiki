@@ -8,7 +8,7 @@ This is a factory method to get an instance of [class Source](https://github.com
 | --------- | ----------- |
 | $idsr     | the value of field `"idsr"` |
 
-This returns a shared instance of `class Source` which is identified by the value of `"idsr"`.  This differs from `new Source(array('idsr' => $idsr))` in that if the current application process has previously created an instance of `class Source` for that value of `$idsr` by calling `$tree->getSource($idlr)` then `$tree->getSource($idsr)` returns that existing instance rather than creating a new instance.
+This returns a shared instance of `class Source` which is identified by the value of `"idsr"`.  This differs from `new Source(array('idsr' => $idsr))` in that if the current application process has previously created an instance of `class Source` for that value of `$idsr` by calling `$tree->getSource($idsr)` then `$tree->getSource($idsr)` returns that existing instance rather than creating a new instance.
 
 This has two advantages:
 
