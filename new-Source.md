@@ -13,7 +13,7 @@ $parms may be:
 * `array('srcname' => $srcname)` specifies the unique source name value of the record in the table that is to be used to initialize the new instance.  
 * `array('idsr' => $idsr)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  This is used to link other records, for example [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation), to this Source.
 
-In addition when creating an instance of Source the initial values for other fields may be supplied.  Any fields not explicitly set take on their default values.  If the value for `"srcname"` is supplied but the value of `"srctitle"` is not supplied then `"srctitle"` is initialized to the value of `"srcname"`.
+In addition when creating an instance of Source the initial values for other fields may be supplied.  Any fields not explicitly set take on their default values.  If for creating a new instance the value for `"srcname"` is supplied but the value of `"srctitle"` is not supplied then `"srctitle"` is initialized to the value of `"srcname"`.
 
 The instance of Source identified by the internal numeric key may also be obtained by using the [$familyTree->getSource($idsr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getSource)
 
