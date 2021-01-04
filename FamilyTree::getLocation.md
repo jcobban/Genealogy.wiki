@@ -8,7 +8,7 @@ This is a factory method to get an instance of [class Location](https://github.c
 | --------- | ----------- |
 | $idlr     | the value of field `'idlr'` or `'location'` |
 
-This returns a shared instance of `class Location` which is identified by the value of `'idlr'` or `'location'`.  This differs from `new Location(array('idlr' => $idlr))` or `new Location(array('location' => $idlr))` in that if the current application process has previously created an instance of `class Location` for that value of `'idlr'`  or `'location'` by calling `$tree->getLocation($idlr) then `$tree->getLocation($idlr)` returns that existing instance rather than creating a new instance.
+This returns a shared instance of `class Location` which is identified by the value of `'idlr'` or `'location'`.  This differs from `new Location(array('idlr' => $idlr))` or `new Location(array('location' => $idlr))` in that if the current application process has previously created an instance of `class Location` for that value of `'idlr'`  or `'location'` by calling `$tree->getLocation($idlr)` then `$tree->getLocation($idlr)` returns that existing instance rather than creating a new instance.
 
 This has two advantages:
 
