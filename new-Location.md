@@ -17,4 +17,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
+Next: [Location::getLocation($idlr)](https://github.com/jcobban/Genealogy/wiki/Location::getLocation)
