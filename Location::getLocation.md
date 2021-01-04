@@ -16,4 +16,4 @@ This has two advantages:
 2. If all parts of the application use Location::getLocation($idlr) then all parts of the application will be using the same copy of the object and all changes made by any part of the application will be reflected when the instance is saved.
 
 
-Next: [$location->getPriName()](https://github.com/jcobban/Genealogy/wiki/Location::getPriName)
+Next: [$location->getName()](https://github.com/jcobban/Genealogy/wiki/Location::getName)
