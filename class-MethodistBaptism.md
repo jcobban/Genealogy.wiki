@@ -8,24 +8,25 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name              | description   | synonyms |
-| ----------------- | ------------- | -------- |
-| 'idmb'            | idmb          |   |
-| 'volume'          | volume        |   |
-| 'page'            | page          |   |
-| 'district'        | district or county    |   |
-| 'area'            | area or township         |   |
-| 'givenname'       | given names     |   |
-| 'surname'         | surname       |   |
+| name              | description          | synonyms |
+| ----------------- | -------------------- | -------- |
+| 'idmb'            | idmb                 |   |
+| 'volume'          | volume               |   |
+| 'page'            | page                 |   |
+| 'district'        | district or county   |   |
+| 'area'            | area or township     |   |
+| 'givenname'       | given names          |   |
+| 'surname'         | surname              |   |
+| 'soundslike'      | SOUNDEX code for surname |   |
 | 'father'          | father's name        |   |
 | 'mother'          | mother's name        |   |
-| 'residence'       | residence of parents    |   |
-| 'birthplace'      | birth place    |   |
-| 'birthdate'       | birth date     |   |
-| 'baptismdate'     | baptism date   |   |
-| 'baptismplace'    | baptism place  |   |
+| 'residence'       | residence of parents |   |
+| 'birthplace'      | birth place          |   |
+| 'birthdate'       | birth date           |   |
+| 'baptismdate'     | baptism date         |   |
+| 'baptismplace'    | baptism place        |   |
 | 'minister'        | minister's name      |   |
-| 'idir'            | link to family tree          |   |
+| 'idir'            | link to family tree  |   |
 
 
 ### Table of Contents
