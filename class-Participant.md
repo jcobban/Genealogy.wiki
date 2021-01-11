@@ -18,7 +18,7 @@ This record presents the following fields:
 The following numeric constants identify the types of events and where the details are located within the record identified by IDIME.			
 
 | Name | Expected participant roles |
-| ---- |                             |
+| ---- | -------------------------- |
 |      | Facts where IDIME points to an Person Record in tblIR.|
 | PTYPE_UNSPECIFIED	| |
 | PTYPE_BIRTH		| 'Midwife', 'Accoucheur', or 'Physician' |
