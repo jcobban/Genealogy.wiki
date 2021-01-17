@@ -17,4 +17,4 @@ The function `commonInit` is called for all application-specific pages once the 
 1. Specifies action to taken when the page is scrolled by the function `commonScroll`.  This implements handling of table displays which are too large to be displayed in a single page.  This includes supporting the PgUp and PgDn keys.
 1. Activate support for [Facebook](https://www.facebook.com/) integration.
 
-Next: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
+Next: [function closeFrame(lastChoice)](https://github.com/jcobban/Genealogy/wiki/Javascript-closeFrame)
