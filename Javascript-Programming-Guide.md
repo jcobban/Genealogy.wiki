@@ -15,7 +15,7 @@ For each form element the application-specific script called once the page is lo
 Common functionality which must be performed for all pages once they are loaded is defined in the function commonInit.
 
 ## Table of Contents
-* [Initialization and Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript_util.js)
+* [Initialization and Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript-util.js)
 * [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 * [function keyDown(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDown)
 * [function displayMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayMenu)
