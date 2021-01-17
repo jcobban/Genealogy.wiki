@@ -1,6 +1,4 @@
-# function closeFrame()
-
-Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Javascript-Programming-Guide)
+Up: [Javascript Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript-util.js)
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
@@ -20,4 +18,4 @@ If the current window is not an &lt;iframe&gt; but the current contents are the 
 
 Otherwise the current window is closed.
 
-Next: [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
+Next: [function createFromTemplate(template, parms)](https://github.com/jcobban/Genealogy/wiki/Javascript-createFromTemplate)
