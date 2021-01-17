@@ -1,4 +1,3 @@
-# function commonInit()
 
 Up: [Javascript Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript-util.js)
 
