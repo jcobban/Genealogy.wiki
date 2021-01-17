@@ -43,4 +43,4 @@ There are a number of functions which are defined but only used by other methods
 * [function unicodeSupported](https://github.com/jcobban/Genealogy/wiki/Javascript-unicodeSupported)
 
 
-Next: [HTML Template Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
+Next: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
