@@ -15,7 +15,7 @@ Returns:  a new instance of HTMLOptionElement.
 
 Example:
 ```php
-let censusYear                = census.substring(2);
+let    censusYear                = census.substring(2);
 let    provSelect                = document.distForm.Province;
 provSelect.options.length    = 0;   // clear the list
 switch(censusYear)
@@ -40,3 +40,5 @@ switch(censusYear)
     }       // pre-confederation
 ...
 ```
+
+Next: [function commonInit(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-commonInit)
