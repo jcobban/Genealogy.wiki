@@ -40,5 +40,6 @@ switch(censusYear)
     }       // pre-confederation
 ...
 ```
+One of the reasons this function was defined is that prior to Internet Explorer release 9 the text and value attributes of a new Option could not be set until **after** the Option was added.
 
 Next: [function commonInit(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-commonInit)
