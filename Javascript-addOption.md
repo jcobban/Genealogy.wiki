@@ -7,11 +7,11 @@ Dynamically add an Option to a Select statement.
  Parameters:
 | parameter  | value                                |
 | ---------  | ------------------------------------ |
-| select     | instance of HtmlSelectElement to which the Option is added |
+| select     | instance of [`HtmlSelectElement`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSelectElement) to which the Option is added |
 | text       | the text to display to the user in the selection item |
 | value      | the value to pass to the server when this Option is selected |
  
-Returns:  a new instance of HTMLOptionElement.
+Returns:  a new instance of [`HTMLOptionElement`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLOptionElement).
 
 Example:
 ```php
