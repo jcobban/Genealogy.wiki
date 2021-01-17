@@ -29,6 +29,7 @@ When this script is included it checks whether the ECMAScript (JavaScript) imple
 There are a number of functions which are defined but only used by other methods defined in util.js:
 
 * [function addHelpAbbrs(helpDiv, abbrTable)](https://github.com/jcobban/Genealogy/wiki/Javascript-addHelpAbbrs)
+* [function documentOnClick(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-documentOnClick)
 * [function getArgs](https://github.com/jcobban/Genealogy/wiki/Javascript-getArgs)
 * [function getHelpPopupOption](https://github.com/jcobban/Genealogy/wiki/Javascript-getHelpPopupOption)
 * [function getOffsetLeft(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-getOffsetLeft)
