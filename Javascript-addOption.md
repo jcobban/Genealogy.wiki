@@ -1,6 +1,6 @@
 UP: [Javascript Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript-util.js)
 
-`**function addOption(select, text, value)**`
+`function addOption(select, text, value)`
 
 Dynamically add an Option to a Select statement.
 
