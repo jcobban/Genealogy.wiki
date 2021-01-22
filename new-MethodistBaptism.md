@@ -9,7 +9,7 @@ The constructor for an instance of MethodistBaptism takes one parameter:
 | $parms    | identifies the database record to be associated with this instance.  This is an associative array. |
 
 $parms may be:
-* An associative array containing all of the fields in a record as obtained by a database SELECT.
+* An associative array containing all of the fields in a record as obtained by a database SELECT.  Or ...
 * `array('idmb' => integer)` specifies the unique numeric key of the record in the table that is to be used to initialize the new instance.  
 
 
