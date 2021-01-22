@@ -13,8 +13,8 @@ This record presents the following fields:
 | 'idmb'            | idmb                 |   |
 | 'volume'          | volume               |   |
 | 'page'            | page                 |   |
-| 'district'        | district or county   |   |
-| 'area'            | area or township     |   |
+| 'district'        | militia district prior to 1852 or county from 1852 on  |   |
+| 'area'            | area or township.  subdivision of district     |   |
 | 'givenname'       | given names          |   |
 | 'surname'         | surname              |   |
 | 'soundslike'      | SOUNDEX code for surname |   |
