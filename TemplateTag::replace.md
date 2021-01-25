@@ -13,7 +13,7 @@ Parameters:
 For example:
 
 ```php
-    $msg     = $template['id']->replace('$value',$value);
+    $msg     = $template[$id]->replace('$value',$value);
 ```
 is equivalent to:
 ```php
