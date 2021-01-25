@@ -2,7 +2,7 @@
 
 Up: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
 
-This method assists scripts to generate language specific warning and error messages based upon information in the template.
+This method assists scripts to generate language specific warning and error messages based upon information in the template.  It exists to make the code clearer as well as slightly shorter.  The PHP function [str_replace](https://www.php.net/manual/en/function.str-replace.php) suffers because of non-intuitive parameter order.  In most PHP string functions the first parameter is the string, followed by the parameters to control the function.  But in `str_replace` the parameters come first followed by the string.  This would be addressed by object-oriented strings, for example `$string->replace('match','replace')`, but unlike almost every other modern language PHP does not support this.
 
 Parameters:
 | parameter | contents |
