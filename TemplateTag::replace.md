@@ -8,7 +8,7 @@ Parameters:
 | parameter | contents |
 | --------- | -------- |
 | $match    | This identifies the token[s] in the template identified by `'$xxxxx'` whose values are to be replaced.  If there is only one substitution this is a string.  If there is more than one substitution this is an array of strings.  Each value is the complete string that is to be replaced.  For example if you intend to replace `'$value'` then this should be `'$value'`. |
-| $replace  | This provides the value[s] to replace the tokens identified by `$matches`.  If `$matches` is an array then `$values` must be an array with the same number of entries. |
+| $replace  | This provides the value[s] to replace the tokens identified by `$match`.  If `$match` is an array then `$replace` must be an array with the same number of entries. |
 
 For example:
 
