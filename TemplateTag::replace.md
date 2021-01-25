@@ -1,4 +1,4 @@
-# $templateTag‑>replace($match, $replace)
+# $tag‑>replace($match, $replace)
 
 Up: [class TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
 
