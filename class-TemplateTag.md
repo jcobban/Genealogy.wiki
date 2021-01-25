@@ -46,6 +46,7 @@ For example if a portion of the template is:
 * [$tag->printTag()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::printTag)
 * [$tag->outerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::outerHTML)
 * [$tag->innerHTML()](https://github.com/jcobban/Genealogy/wiki/TemplateTag::innerHTML)
+* [$tag‑>replace($match, $replace)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::replace)
 * [$tag->addChild($atag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::addChild)
 * [$tag->replChild($oldtag, $newtag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::replChild)
 * [$tag->update($instructions)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::update)
