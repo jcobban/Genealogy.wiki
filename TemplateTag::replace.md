@@ -13,7 +13,7 @@ Parameters:
 For example:
 
 ```php
-    $msg     = $template[$id]->replace('$value',$value);
+    $msg     .= $template[$id]->replace('$value',$value);
 ```
 is equivalent to:
 ```php
@@ -32,5 +32,9 @@ An example of message templates is:
           Invalid value of CensusID='$value'. 
       </span>
 ``` 
+So you could customize an invalid CensusID message by:
+```php
+    $msg       .= $template['invalidCensusId']->replace('$value',$censusvalue);
+```
 
 Next: [TemplateTag::addChild($atag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::addChild)
