@@ -39,7 +39,27 @@ In order that all of the pages on the Genealogy site have a similar appearance t
 ```
 Collecting the parameters in this way provides a number of advantages over referencing the elements of `$_GET` or `$_POST` directly.  For example this method ignores the case of the attribute identifier.
 
-Note that it is not desirable to validate and issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template for the application.  If the language code is not supported by a matching template then a language specific message to that effect is presented when the page is displayed by the template engine.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated by [FtTemplate::validateLang](https://github.com/jcobban/Genealogy/wiki/FtTemplate::validateLang) except to ignore values that are less than 2 characters long, make the language code portion of the value lower case, and make the country code portion upper case.  
+Note that it is not desirable to issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template for the application.  Instead if the value of the parameter is validated in this loop it should only set an indicator which will cause a message to be displayed in the requested language once the template has been loaded.  For example:
+```php
+   case 'byear':
+   {           // Birth Year
+       if (ctype_digit($value) &&
+           $value >= 1750 && $value < 2100)
+       {
+           $parms[$fieldLc]        = $value;
+       }
+       else
+           $byeartext          = htmlspecialchars($value);
+       break;
+   }           // Birth Year
+...
+$template   = new FtTemplate($file);
+...
+if (is_string($byeartext))
+    $msg       .= $template['byearInvalid']->replace('$value', $byeartext);
+```
+
+If the language code is not supported by a matching template then a language specific message to that effect is presented when the page is displayed by the template engine.  Furthermore it is common for the valid values for one parameter to depend upon the values of other parameters.  So, for example, the ISO language code is merely collected here and not validated by [FtTemplate::validateLang](https://github.com/jcobban/Genealogy/wiki/FtTemplate::validateLang) except to ignore values that are less than 2 characters long, make the language code portion of the value lower case, and make the country code portion upper case.  
 
 All scripts invoke this common template by creating an instance of `class \Genealogy\FtTemplate`:
 ```php
@@ -49,7 +69,7 @@ or
 ```php
  $template	        = new FtTemplate("PageName$option$lang.html");
 ```
-Where "PageName" is the name of the application specific template.  A common reason for inserting a `$option` into the requested file name is to choose a different layout for users who are authorized to update the information on the page.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application and support that application's implementation of localization.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
+Where "PageName" is the name of the application specific template.  A common reason for inserting a `$option` into the requested file name is to choose a different layout for users who are authorized to update the information on the page as opposed to casual visitors.   So a template file "PageNameDisplayen.html" is used to present the information in such a way that the user cannot change anything, for example including `readonly="readonly"` in input fields and omitting buttons to request updates and possibly using different CSS classes, while "PageNameUpdateen.html" presents the information as a form with active input fields, checkboxes, selection lists, buttons, and so on. The [class \Genealogy\FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate) is an extension of [class \Templating\Template](https://github.com/jcobban/Genealogy/wiki/class-Template) to implement specific functionality related to the Family Tree application and support that application's implementation of localization.   The client's requested language is passed in the template file name. The language specific template does not need to already exist. If it has not been created then the English version of the template is used.  On November 29, 2018 there were base templates, defining the appearance of the common page header, for English, French, German, and Spanish.
 
 The language code is used by `class FtTemplate` to load a template `"tranTab$lang.html"` containing a number of localization translations.  In particular this localization template contains a table `'tranTab'` which contains translations of common phrases used by the Genealogy application into the target language.
 
