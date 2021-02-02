@@ -10,6 +10,12 @@ This method returns a language-specific instance of [`class Template`](https://g
 * [`Trantabes.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantabes.html) for Spanish
 * [`Trantabfr.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantabfr.html) for French
 
+Access to the translate table for the current context is obtained by:
+
+```php
+    $translate     = $template->getTranslate();
+```
+
 There are a number of sub-tables in these templates:
 
 * `$translate[‘Months’]` is an instance of [`class TableTag`](https://github.com/jcobban/Genealogy/wiki/class-TableTag) that translates an ordinal month number into a 3-character month name abbreviations.  For example `$translate[‘Months’][3]` contains the abbreviation for the month of March in the target language.
