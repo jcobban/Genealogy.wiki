@@ -17,7 +17,14 @@ For example:
 ```php
     $msg     .= $template[$id]->replace('$value',$value);
 ```
-is equivalent to:
+is equivalent to the following if $id identifies a paragraph <p> tag:
+```php
+    $text    = $template[$id]->outerHTML;
+    $msg     .= str_replace('$value',
+                            $value,
+                            $text);
+```
+otherwise it is equivalent to:
 ```php
     $text    = $template[$id]->innerHTML;
     $msg     .= str_replace('$value',
@@ -33,10 +40,16 @@ An example of message templates is:
       <span id="invalidCensusId">
           Invalid value of CensusID='$value'. 
       </span>
+      <p id="offsetIgnored">
+        Offset value $value ignored.
+      </p>
 ``` 
 So you could customize an invalid CensusID message by:
 ```php
     $msg       .= $template['invalidCensusId']->replace('$value',$censusvalue);
 ```
-
+and warn about an an invalid starting offset by:
+```php
+    $warn      .= $template['offsetIgnored']->replace('$value',$offset);
+```
 Next: [TemplateTag::addChild($atag)](https://github.com/jcobban/Genealogy/wiki/TemplateTag::addChild)
