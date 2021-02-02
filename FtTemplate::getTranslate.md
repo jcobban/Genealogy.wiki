@@ -4,11 +4,11 @@ Up: [class FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplat
 
 This method returns a language-specific instance of [`class Template`](https://github.com/jcobban/Genealogy/wiki/class-Template) which includes tables for translating from English and internal numeric codes to the language selected by the template name passed to the constructor for [FtTemplate](https://github.com/jcobban/Genealogy/wiki/class-FtTemplate).  These translation templates are kept in the templates library in files “Trantabll.html” where “ll” is the ISO 689-1 language code or a language code and qualifier as described in Internet [Best Common Practices 47](https://tools.ietf.org/html/bcp47).  The existing translate tables include:
 
-* [`Trantabde.html`]() for German
-* [`Trantaben.html`]() for English
-* [`Trantaben-US.html`]() for American English
-* [`Trantabes.html`]() for Spanish
-* [`Trantabfr.html`]() for French
+* [`Trantabde.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantabde.html) for German
+* [`Trantaben.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantaben.html) for English
+* [`Trantaben-US.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantaben.US.html) for American English
+* [`Trantabes.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantabes.html) for Spanish
+* [`Trantabfr.html`](https://github.com/jcobban/Genealogy/blob/master/templates/Trantabfr.html) for French
 
 There are a number of sub-tables in these templates:
 
