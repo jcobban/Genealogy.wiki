@@ -23,3 +23,6 @@ county in the domain:
  | low		|		lowest registration number |
  | high		|	highest registration number |
  | countyname |    name of county from Counties table |
+
+
+Next: [$deathSet->getCountyStatistics()](https://github.com/jcobban/Genealogy/wiki/DeathSet::getCountyStatistics)
