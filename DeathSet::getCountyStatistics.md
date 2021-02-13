@@ -1,7 +1,8 @@
+# function Death::getCountyStatistics	
 
-function Death::getCountyStatistics							
-    																
-Get statistics for specific year of death registrations.	
+Up: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
+												
+Get statistics for specific county and year of death registrations.	
     																
 ```php												
     $deaths	= new DeathSet(array('domain'	=> 'CAON',	   
