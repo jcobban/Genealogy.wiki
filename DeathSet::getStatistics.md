@@ -10,8 +10,7 @@ Get statistics for specific set of death registrations.
 	    $result		= $deaths->getStatistics();
 ```
 
-	Returns:
-An array each row of which is
+Returns: An array each row of which is
 an array containing the following values for each
 county in the domain:
 
