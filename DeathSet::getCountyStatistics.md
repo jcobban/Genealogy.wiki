@@ -21,3 +21,6 @@ Returns:	An array each row of which is an array containing the following values 
 | linkcount | number linked to the tree		|   
 | high	    | highest registration number |   
 | currhigh  | highest registration number excluding delayed registrations  |
+
+
+Next: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
