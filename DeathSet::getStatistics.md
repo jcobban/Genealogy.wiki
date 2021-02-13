@@ -1,5 +1,6 @@
+# function Death::getStatistics
 
-function Death::getStatistics
+Up: [class DeathSet](https://github.com/jcobban/Genealogy/wiki/class-DeathSet)
 
 Get statistics for specific set of death registrations.
 
