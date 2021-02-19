@@ -92,6 +92,7 @@ The methods [$record->postUpdate($output)](https://github.com/jcobban/Genealogy/
 * [$record->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toXml)
 * [$record->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/Record::toJson)
 * [$record->constDebug($className, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::constDebug)
+* [$record->debugBacktrace()](https://github.com/jcobban/Genealogy/wiki/Record::debugBacktrace)
 * [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log)
 * [Record::slog($cmd, $parms, $key, $before, $after)](https://github.com/jcobban/Genealogy/wiki/Record::slog)
 * [Record::getRealFieldName($fldname)](https://github.com/jcobban/Genealogy/wiki/Record::getRealFieldName)
