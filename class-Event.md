@@ -4,15 +4,15 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Event.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Event  table (Events).  Each entry in this table contains the description of a Event.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Events table (tblER).  Each entry in this table contains the description of an event, such as a birth, or the observation of a state, such as an occupation.
 
 ## Fields
 This record presents the following fields:
 
 | name              | description       | synonyms |
 | ----------------- | ----------------- | -------- |
-| 'ider'            | ider unique identifier  |  'id'   |
-| 'idir'            | index to associated instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) or [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) or [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child) depending upon the value of 'idtype'.              |     |
+| 'ider'            | unique numeric identifier  |  'id'   |
+| 'idir'            | unique numeric identifier of an associated instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) or [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) or [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child) depending upon the value of 'idtype'.              |     |
 | 'idtype'          | This identifies the type of record that the Event is associated with. See the [Event::IDTYPE_xxx](#idtype) constants defined below.           |     |
 | 'idet'            | This is an internal identifier of the type of event described by this record.   See the [Event::ET_xxx](#idet) constants described below.              |     |
 | 'order'           | order of presentation. Note that `Order` is a reserved word in SQL which makes this name difficult to use.            |     |
@@ -36,11 +36,13 @@ This record presents the following fields:
 This class defines the following constants which indicate the purpose to which the record is put:
 
 # idtype
-| constant                      | description                   | value |
-| ----------------------------- | ----------------------------- | ----- |
-| Event::IDTYPE_INDIV           | 'idir' points to Person	|  0     |
-| Event::IDTYPE_MAR             | 'idir' points to Family       | 20     |
-| Event::IDTYPE_CHILD           | 'idir' points to Child        | 21     |
+| constant                      | description                           | value |
+| ----------------------------- | ------------------------------------- | ----- |
+| Event::IDTYPE_INDIV           | 'idir' points to instance of Person	|  0     |
+| Event::IDTYPE_MAR             | 'idir' points to instance of Family   | 20     |
+| Event::IDTYPE_CHILD           | 'idir' points to instance of Child    | 21     |
+
+Note that support for associating an Event with an instance of Child is an extension to the functionality of Legacy Family Tree.  It supports events that involve three individuals, two parents and a child, for example adoption or LDS child sealed to parents.
 
 # idet
 | constant                      | description                   | value |
@@ -107,14 +109,13 @@ This class defines the following constants which indicate the purpose to which t
 | Event::ET_MILITARY            | military			| 60     |
 | Event::ET_PHOTO               | photo				| 61     |
 | Event::ET_SOC_SEC_NUM         | social security number (SSN) or equivalent for other country	| 62     |
-| Event::ET_OCCUPATION_1        | occupation_1			| 63     |
 | Event::ET_NATIONALITY         | nationality			| 64     |
 | Event::ET_FAMILY_GROUP        | family_group			| 65     |
 | Event::ET_ETHNICITY           | ethnicity			| 66     |
 | Event::ET_FUNERAL             | funeral			| 67     |
 | Event::ET_ELECTION            | election			| 68     |
 | Event::ET_MARRIAGE            | marriage			| 69     |
-| Event::ET_MARRIAGE_FACT       | marriage_fact			| 70     |
+| Event::ET_MARRIAGE_FACT       | other marriage_fact		| 70     |
 | Event::ET_BIRTH_REGISTRATION  | birth_registration		| 71     |
 | Event::ET_DEATH_REGISTRATION  | death_registration		| 72     |
 | Event::ET_MARRIAGE_REGISTRATION| marriage_registration	| 73     |
