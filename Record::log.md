@@ -2,7 +2,7 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This method adds a record to table SqlLog which records information about a change made to the database.  These records contain a before and after image of the record, so they can be used either to apply changes to another copy of the system, or to back-out changes.
+This protected method adds a record to table SqlLog which records information about a change made to the database.  These records contain a before and after image of the record, so they can be used either to apply changes to another copy of the system, or to back-out changes.
 
 | parameter | description |
 | --------- | ----------- |
