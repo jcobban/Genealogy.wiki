@@ -13,33 +13,38 @@ This record presents the following fields:
 | ----------------- | ----------------- | -------- |
 | 'ider'            | ider unique identifier  |  'id'   |
 | 'idir'            | index to associated instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) or [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) or [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child) depending upon the value of 'idtype'.              |     |
-| 'idtype'          | idtype: see the constants below           |     |
-| 'idet'            | idet: see the constants below              |     |
-| 'order'           | order of presentation. Note that Order is a reserved word in SQL which makes this name difficult to use.            |     |
-| 'eventd'          | date in internal representation            |  'date'    |
+| 'idtype'          | This identifies the type of record that the Event is associated with. See the [Event::IDTYPE_xxx](#idtype) constants defined below.           |     |
+| 'idet'            | This is an internal identifier of the type of event described by this record.   See the [Event::ET_xxx](#idet) constants described below.              |     |
+| 'order'           | order of presentation. Note that `Order` is a reserved word in SQL which makes this name difficult to use.            |     |
+| 'eventd'          | date in internal representation.  See [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)            |  'date'    |
 | 'eventsd'         | date for sorting: yyyymmdd          |    |
 | 'idlrevent'       | index to instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) or [class Temple](https://github.com/jcobban/Genealogy/wiki/class-Temple)         |  'location'   |
-| 'notes'           | secondary information about the event.  Note that in the Legacy Family Tree product this was called 'Desc' but that is a reserved word in SQL, so the column is renamed. |  'desc'   |
-| 'gedtag'          | gedtag  string          |     |
-| 'eventexclude'    | event exclude flag    |     |
+| 'notes'           | secondary information about the event.  Note that in the Legacy Family Tree product this was called 'Desc' but that is a reserved word in SQL, so the column is renamed.  | 'desc'   |
+| 'gedtag'          | GEDCOM 5.5 tag string.  Not supported.               |     |
+| 'eventexclude'    | if this is not zero event is excluded from reports.    |     |
 | 'idar'            | index to instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address)              |     |
 | 'description'     | This field contains information that is an integral part of the Event.  For example for an occupation event it contains the job title.    |     |
-| 'sentenceoverride'| sentence override |     |
-| 'qstag'           | qstag is not used            |     |
-| 'rgexclude'       | rgexclude is not used        |     |
+| 'sentenceoverride'| sentence override string.  This is not supported.     |     |
+| 'qstag'           | qstag is not supported            |     |
+| 'rgexclude'       | rgexclude is not supported        |     |
 | 'kind'            | kind, if 0 'idlrevent' identifies a `Location`, if 1 'idlrevent' identifies a `Temple`              |     |
-| 'ldstempleready'  | LDS temple ready flag  |     |
-| 'preferred'       | preferred instance of Event within a particular IDET value        |     |
+| 'ldstempleready'  | LDS temple ready flag. This is non-zero if the event is ready to be reported.        |     |
+| 'preferred'       | if not zero this is the preferred instance of Event within a particular IDET value.        |     |
 
 
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
 
+#idtype
 | constant                      | description                   | value |
 | ----------------------------- | ----------------------------- | ----- |
 | Event::IDTYPE_INDIV           | 'idir' points to Person	|  0     |
 | Event::IDTYPE_MAR             | 'idir' points to Family       | 20     |
 | Event::IDTYPE_CHILD           | 'idir' points to Child        | 21     |
+
+#idet
+| constant                      | description                   | value |
+| ----------------------------- | ----------------------------- | ----- |
 | Event::ET_NULL                | null		 	    	|  1     |
 | Event::ET_ADOPTION            | adoption			|  2     |
 | Event::ET_BIRTH               | birth			    	|  3     |
