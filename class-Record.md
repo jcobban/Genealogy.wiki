@@ -43,7 +43,7 @@ This is a base class that implements common functionality used by all database r
 * [class Participant](https://github.com/jcobban/Genealogy/wiki/class-Participant)
 * [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 * [class Picture](https://github.com/jcobban/Genealogy/wiki/class-Picture)
-* [class RecrdPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
+* [class RecordPic](https://github.com/jcobban/Genealogy/wiki/class-RecordPic)
 * [class RecOwner](https://github.com/jcobban/Genealogy/wiki/class-RecOwner)
 * [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source)
 * [class SubDistrict](https://github.com/jcobban/Genealogy/wiki/class-SubDistrict)
