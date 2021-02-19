@@ -35,14 +35,14 @@ This record presents the following fields:
 ## Constants
 This class defines the following constants which indicate the purpose to which the record is put:
 
-#idtype
+# idtype
 | constant                      | description                   | value |
 | ----------------------------- | ----------------------------- | ----- |
 | Event::IDTYPE_INDIV           | 'idir' points to Person	|  0     |
 | Event::IDTYPE_MAR             | 'idir' points to Family       | 20     |
 | Event::IDTYPE_CHILD           | 'idir' points to Child        | 21     |
 
-#idet
+# idet
 | constant                      | description                   | value |
 | ----------------------------- | ----------------------------- | ----- |
 | Event::ET_NULL                | null		 	    	|  1     |
