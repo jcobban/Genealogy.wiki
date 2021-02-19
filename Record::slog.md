@@ -2,7 +2,7 @@
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
-This static method adds a record to table SqlLog which records information about a change made to the database.  These records contain a before and after image of the record they can be used either to apply changes to another copy of the system, or to back-out changes.  For changes made to a single record the method [$record->log](https://github.com/jcobban/Genealogy/wiki/Record::log) should be used, but this method can be used to record changes that apply to multiple records, such as those made by $recordSet->update or $recordSet->delete.
+This static method adds a record to table SqlLog which records information about a change made to the database.  These records contain a before and after image of the record that can be used either to apply changes to another copy of the system, or to back-out changes.  For changes made to a single record the method [$record->log](https://github.com/jcobban/Genealogy/wiki/Record::log) should be used, but this method can be used to record changes that apply to multiple records, such as those made by $recordSet->update or $recordSet->delete.
 
 | parameter | description |
 | --------- | ----------- |
