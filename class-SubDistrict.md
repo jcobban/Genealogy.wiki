@@ -18,7 +18,7 @@ This record presents the following fields:
 | 'sd_sched'		| schedule identifier     | 'sched', 'schedule' |
 | 'sd_name'		| name of the enumeration division.  This is usually the same for all divisions within a SubDistrict and is the name of the township, town, village, or city ward.                    | 'name'   |
 | 'sd_pages'		| number of pages in the enumeration division        | 'pages'  |
-| 'sd_page1'		| first page number in enumeration division.  Note that there is a special case.  If this is 0 and sd_bypage is 2 this indicates that the original division is incorrectly numbered with page 1 followed by page 2 and even numbered pages from there on.       | 'page1'  |
+| 'sd_page1'		| first page number in enumeration division.  Note that there is a special case.  If this is 0 and `sd_bypage` is 2 this indicates that the original division is incorrectly numbered with page 1 followed by page 2 and even numbered pages from there on.       | 'page1'  |
 | 'sd_population'	| population              | 'population' |
 | 'sd_lacreel'		| LAC reel number         | 'lacreel' |
 | 'sd_ldsreel'		| LDS reel number         | 'ldsreel' |
