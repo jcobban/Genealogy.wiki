@@ -2,7 +2,7 @@
 
 Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 
-This method creates an [Extensible Markup Language (XML)](https://www.w3.org/XML/) document.  This document contains a tag for each field in the associated database record whose name is the name of the field, and which encloses the textual value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated XML document as a string.
+This method creates an [Extensible Markup Language (XML)](https://www.w3.org/XML/) document.  This document contains a tag for each field in the associated database record whose name is the name of the field, and which encloses the textual value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated XML document as a string.  The script [getRecordXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordXml.php) can be used to invoke this method for a particular instance of `Person` and display the XML document.
 
 | parameter | description |
 | --------- | ----------- |
