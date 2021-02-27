@@ -20,41 +20,23 @@ It is invoked by `method='get'` and supports the following parameters.
 | `mothsurname`   | explicit mother's surname |
 | `lang`          | the requested language of communication as a [BCP 47](https://tools.ietf.org/html/bcp47) identifier. |
 | | The following parameters may be specified on an invocation of this page using Javascript window.open to request the page to update the values of specific fields in the invoking page when the user submits an update. Because these fields refer to the values of the `name=` of &lt;input&gt; tags the case is sensitive.  |
-| `setidir`         | field name in which to place the unique numeric 
- `key` of the new instance of `Person` |
-| `Surname`         | field name in which to place the surname of 
- `the` new instance of `Person` |
-| `GivenName`       | field name in which to place the given names 
- `of` the new instance of `Person` |
-| `Prefix`          | field name in which to place the name prefix 
- `of` the new instance of `Person` |
-| `NameNote`        | field name in which to place the name note 
- `of` the new instance of `Person` |
-| `Gender`          | field name in which to place the gender 
- `of` the new instance of `Person` |
-| `BirthDate`       | field name in which to place the birth date 
- `of` the new instance of `Person` |
-| `BirthLocation`   | field name in which to place the birth location 
- `of` the new instance of `Person` |
-| `ChrisDate`       | field name in which to place the christening date 
- `of` the new instance of `Person` |
-| `ChrisLocation`   | field name in which to place the christening location 
- `of` the new instance of `Person` |
-| `DeathDate`       | field name in which to place the death date 
- `of` the new instance of `Person` |
-| `DeathLocation`   | field name in which to place the death location 
- `of` the new instance of `Person` |
-| `BuriedDate`      | field name in which to place the burial date 
- `of` the new instance of `Person` |
-| `BuriedLocation`  | field name in which to place the burial location 
- `of` the new instance of `Person` |
-| `UserRef`          | field name in which to place the user reference 
- `value` of the new instance of `Person` |
-| `AncestralRef`  | field name in which to place the ancestral 
- reference value of the new instance of 
- `Person` |
-| `DeathCause`      | field name in which to place the death cause 
- of the new instance of `Person` |
+| `setidir`         | field name in which to place the unique numeric key of the new instance of `Person` |
+| `Surname`         | field name in which to place the surname of the new instance of `Person` |
+| `GivenName`       | field name in which to place the given names of the new instance of `Person` |
+| `Prefix`          | field name in which to place the name prefix of the new instance of `Person` |
+| `NameNote`        | field name in which to place the name note of the new instance of `Person` |
+| `Gender`          | field name in which to place the gender of the new instance of `Person` |
+| `BirthDate`       | field name in which to place the birth date of the new instance of `Person` |
+| `BirthLocation`   | field name in which to place the birth location of the new instance of `Person` |
+| `ChrisDate`       | field name in which to place the christening date of the new instance of `Person` |
+| `ChrisLocation`   | field name in which to place the christening location of  the new instance of `Person` |
+| `DeathDate`       | field name in which to place the death date of the new instance of `Person` |
+| `DeathLocation`   | field name in which to place the death location of the new instance of `Person` |
+| `BuriedDate`      | field name in which to place the burial date of the new instance of `Person` |
+| `BuriedLocation`  | field name in which to place the burial location of the new instance of `Person` |
+| `UserRef`          | field name in which to place the user reference value, a string, of the new instance of `Person` |
+| `AncestralRef`  | field name in which to place the ancestral reference value of the new instance of `Person` |
+| `DeathCause`      | field name in which to place the death cause of the new instance of `Person` |
 | ...             | or, in general, any field name in the invoking page. |
 | | A parameter with a name starting with 'init' can be  used to initialize the value of a field matching the remainder  of the parameter name if a new `Person` is being created.  Note that the field name portion of these parameters is  case-insensitive.  In particular: |
 | `initSurname`        | set initial value for the surname |
