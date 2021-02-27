@@ -17,22 +17,22 @@ This record presents the following fields:
 | 'idmrpref'         | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred marriage     |   
 | 'idmrparents'      | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred parents  |   
 | 'idar'             | numeric key of instance of [class Address](https://github.com/jcobban/Genealogy/wiki/class-Address) |   
-| 'ancinterest'      | ancestor interest  |   
-| 'decinterest'      | decendant interest  |   
-| 'ancestralref'     | ancestral reference |   
-| 'notes'            | text of general notes        |   
-| 'references'       | text of references   |   
-| 'medical'          | text of medical notes     |   
-| 'added'            | added date        |   
-| 'addedtime'        | added time    |   
-| 'updated'          | updated date     |   
-| 'updatedtime'      | updated time  |   
+| 'ancinterest'      | ancestor interest string |   
+| 'decinterest'      | descendant interest string |   
+| 'ancestralref'     | ancestral reference string |   
+| 'notes'            | extended text of general notes.  This may contain HTML.        |   
+| 'references'       | extended text of references.  This may contain HTML.   |   
+| 'medical'          | extended text of medical notes.  This may contain HTML.     |   
+| 'added'            | the date this record was added        |   
+| 'addedtime'        | the time this record was added    |   
+| 'updated'          | the date this record was last updated     |   
+| 'updatedtime'      | the time this records was last updated  |   
 | 'nevermarried'     | 1 if never married |   
 | 'intellishare'     | intellishare |   
 | 'private'          | 1 if private      |   
 | 'dna'              | dna          |   
-| 'fssync'           | [FamilySearch](https://www.familysearch.org/) sync       |   
-| 'fsdups'           | [FamilySearch](https://www.familysearch.org/) dups       |   
+| 'fssync'           | [FamilySearch](https://www.familysearch.org/) synchronization       |   
+| 'fsdups'           | [FamilySearch](https://www.familysearch.org/) duplicates       |   
 | 'fsordinance'      | [FamilySearch](https://www.familysearch.org/) ordinance  |   
 | 'fslinks'          | [FamilySearch](https://www.familysearch.org/) links      |   
 
