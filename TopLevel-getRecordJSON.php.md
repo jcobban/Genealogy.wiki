@@ -1,6 +1,6 @@
 Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Level-Implementation)
 
-[Source Code](https://github.com/jcobban/Genealogy/blob/master/getRecordJson.php)
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/getRecordJSON.php)
 
 This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site as a JSON document.
 
