@@ -55,6 +55,12 @@ It is invoked by `method='get'` and supports the following parameters.
 | `initUserRef`        | set initial value for the user |
 | `initAncestralRef`   | set initial value for the ancestral |
 | `initDeathCause`     | set initial value for the death cause |
+| | The following parameter is used by the dynamic functionality in [editIndivid.js](https://www.jamescobban.net/FamilyTree/editIndivid.js).
+| `testsubmit`         | The database is always updated by invoking the script [updatePersonJSON.php](https://www.jamescobban.net/FamilyTree/updatePersonJSON.php).  Normally this is done through an AJAX request to the server, and once the response is received the instance of `Person` is displayed by passing control to [Person.php](https://www.jamescobban.net/FamilyTree/Person.php).  However if you add the parameter `testsubmit=Y` then the JSON document describing the update is displayed. |
+
+For example:
+
+![Edit Individual Form](https://www.jamescobban.net/FamilyTree/editIndivid.png)
 
 To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/editIndivid.php).
 
