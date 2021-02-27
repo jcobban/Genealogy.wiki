@@ -11,8 +11,8 @@ This record presents the following fields:
 | ------------------ | ------------- | -------- |
 | 'id'               | internal auto-increment sequence |   |
 | 'idir'             | external unique numeric identifier |   |
-| 'fsid'             | fsid         |   |
-| 'gender'           | gender       |   |
+| 'fsid'             | [FamilySearch](https://www.familysearch.org/) identifier  |   |
+| 'gender'           | gender.  0 for male, 1 for female, 3 for cis, trans, or unknown       |   |
 | 'living'           | 1 if known to still be alive  |   |
 | 'idmrpref'         | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred marriage     |   |
 | 'idmrparents'      | numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) for preferred parents  |   |
