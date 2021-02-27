@@ -2,7 +2,7 @@
 
 Up: [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person)
 
-This method creates an [JavaScript Object Notation (JSON)](https://www.w3.org/XML/) document.  This document contains an attribute for each field in the associated database record whose name is the name of the field, and whose value is the value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated document as a string.  The script [getRecordJson.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordJson.php) can be used to invoke this method for a particular instance of `Person` and display the JSON document.
+This method creates an [JavaScript Object Notation (JSON)](https://www.w3.org/XML/) document.  This document contains an attribute for each field in the associated database record whose name is the name of the field, and whose value is the value of the field.  This is used by many PHP scripts, in particular those that permit Javascript to use AJAX to retrieve the contents of a database record for dynamic display to the user.  The function returns the generated document as a string.  The script [getRecordJSON.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-getRecordJSON.php) can be used to invoke this method for a particular instance of `Person` and display the JSON document.
 
 | parameter | description |
 | --------- | ----------- |
