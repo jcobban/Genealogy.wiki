@@ -16,9 +16,9 @@ The parameters are passed by `method=get` are:
 | name    | description |
 | ------- | ----------- |
 | 'table'               | the name of the table to be read. If this is the only parameter specified then the script attempts to return the entire table. |
-| 'id'                  | unique primary key value |
-| 'offset'		| starting offset in results    |
-| 'limit'		| max number of records to return    |
+| 'id'                  | unique primary key value within the table |
+| 'offset'		| starting offset within the set of results    |
+| 'limit'		| maximum number of records to return    |
 | other			| any field name within the table, e.g. surname    |
 
 
