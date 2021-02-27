@@ -64,7 +64,7 @@ For example:
 
 To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/editIndivid.php).
 
-Next: [Addresses.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Addresses.js)
+Next: [editMarriages.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editMarriages.js)
 
 
 
