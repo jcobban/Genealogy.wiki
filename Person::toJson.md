@@ -22,7 +22,7 @@ This method is customized to interpret the following fields:
 
 | fieldname        | display as           |
 | ---------------- | -------------------- |
-| ``gender``       | the gender is interpreted as a letter 'M' or 'F'. |
+| ``gender``       | the gender is interpreted as a letter 'M' or 'F' or '?'. |
 | ``living``       | a flag field interpreted as a letter 'Y' or 'N' or as null. |
 | ``templetag``    | a flag field interpreted as a letter 'Y' or 'N' or as null. |
 | ``tag1``         | a flag field interpreted as a letter 'Y' or 'N' or as null. |
