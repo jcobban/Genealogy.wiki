@@ -2,7 +2,7 @@ Up: [Top Level Implementation](https://github.com/jcobban/Genealogy/wiki/Top-Lev
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/getRecordJSON.php)
 
-This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site as a JSON document.
+This script provides the ability for the dynamic code of any web page to obtain the contents of almost all of the records in the database provided by this site as a JavaScript Object Notation (JSON) document.
 
 The user must be signed in as a user to use this feature.
 The contents of the response to a request depends upon the level of
@@ -63,7 +63,7 @@ The parameters which must be specified to identify a specific record depend upon
 
 If the request matches a single record, for example if the id parameter is specified, then the contents of that single record is presented as a JSON object:
 
-`getRecordJson.php?table=Domains&domain=CAON&language=en` returns
+`getRecordJSON.php?table=Domains&domain=CAON&language=en` returns
 
 ```
 {
@@ -75,7 +75,7 @@ If the request matches a single record, for example if the id parameter is speci
 }
 ```
 
-`getRecordJson.php?table=Countries&id=US` displays the record for the United States of America.
+`getRecordJSON.php?table=Countries&id=US` displays the record for the United States of America.
 
 ```
 {
@@ -89,9 +89,9 @@ If the request matches a single record, for example if the id parameter is speci
 If the request matches multiple records, but less than 100, all of the matching records are presented, identified by their unique key, and information about the table is also included.
 For example:
 
-`getRecordJson.php?table=Pictures&idtype=0&idir=5` displays all pictures associated with individual 5.
+`getRecordJSON.php?table=Pictures&idtype=0&idir=5` displays all pictures associated with individual 5.
 
-`getRecordJson.php?table=Counties&domain=USMI` displays all counties in Michigan.
+`getRecordJSON.php?table=Counties&domain=USMI` displays all counties in Michigan.
 
 ```
 {
@@ -126,7 +126,7 @@ For example:
 ...
 ```
 
-`getRecordJson.php?table=Census1881&district=164&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
+`getRecordJSON.php?table=Census1881&district=164&subdistrict=A&division=2&page=7` displays all of the transcribed lines from the identified page of the 1881 census of Canada.
 
 ```
 {
