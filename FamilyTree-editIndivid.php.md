@@ -12,19 +12,14 @@ It is invoked by `method='get'` and supports the following parameters.
 | `idmr`	 | When adding a `Person` as a child of a family this parameter supplies the unique numeric identifier of the associated instance of [Family](https://github.com/jcobban/Genealogy/wiki/class-Family).  `parentsidmr` is a synonym for this parameter.  	 |
 | `idcr`	 | When editing a `Person` as an existing child of a `Family` this parameter supplies the unique numeric identifier of the associated instance of [Child](https://github.com/jcobban/Genealogy/wiki/class-Child). |
 | `rowid`	 | This is the value of the `id` parameter identifying the row on the associated page displayed by either [editMarriages.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editMarriages.php) or [editParents.php](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editParents.php) when the user requests to edit either the Husband/Father or Wife/Mother. The expected values are 'Husb', 'Wife', 'Father', or 'Mother'. |
-| | The following parameters may be passed to supply information 
- that may not yet have been written to the database because 
- the `Family` record is in the process of being created: |
+| | The following parameters may be passed to supply information that may not yet have been written to the database because the `Family` record is in the process of being created: |
 | `initSurname`   | initial surname for a child.  This is usually the father's surname. |
 | `fathgivenname` | explicit father's given name |
 | `fathsurname`   | explicit father's surname |
 | `mothgivenname` | explicit mother's given name |
 | `mothsurname`   | explicit mother's surname |
 | `lang`          | the requested language of communication as a [BCP 47](https://tools.ietf.org/html/bcp47) identifier. |
-| | The following parameters may be specified on an invocation of   
- this page using Javascript window.open to request the page to   
- update the values of specific fields in the invoking page when  
- `the` user submits an update. Because these fields refer to the values of the `name=` of &lt;input&gt; tags the case is sensitive.  |
+| | The following parameters may be specified on an invocation of this page using Javascript window.open to request the page to update the values of specific fields in the invoking page when the user submits an update. Because these fields refer to the values of the `name=` of &lt;input&gt; tags the case is sensitive.  |
 | `setidir`         | field name in which to place the unique numeric 
  `key` of the new instance of `Person` |
 | `Surname`         | field name in which to place the surname of 
@@ -61,12 +56,7 @@ It is invoked by `method='get'` and supports the following parameters.
 | `DeathCause`      | field name in which to place the death cause 
  of the new instance of `Person` |
 | ...             | or, in general, any field name in the invoking page. |
-| | A parameter with a name starting with 'init' can be 
- used to initialize the value of a field matching the remainder 
- of the parameter name if a new `Person` is being created. 
- Note that the field name portion of these parameters is 
- case-insensitive. 
- In particular: |
+| | A parameter with a name starting with 'init' can be  used to initialize the value of a field matching the remainder  of the parameter name if a new `Person` is being created.  Note that the field name portion of these parameters is  case-insensitive.  In particular: |
 | `initSurname`        | set initial value for the surname |
 | `initGivenName`      | set initial value for the given names |
 | `initPrefix`         | set initial value for the name prefix |
