@@ -19,7 +19,7 @@ It is invoked by `method='get'` and supports the following parameters.
 | `mothgivenname` | explicit mother's given name |
 | `mothsurname`   | explicit mother's surname |
 | `lang`          | the requested language of communication as a [BCP 47](https://tools.ietf.org/html/bcp47) identifier. |
-| | The following parameters may be specified on an invocation of this page using Javascript window.open to request the page to update the values of specific fields in the invoking page when the user submits an update. Because these fields refer to the values of the `name=` of &lt;input&gt; tags the case is sensitive.  |
+| | The following parameters may be specified on an invocation of this page using Javascript window.open to request the page to update the values of specific fields in the invoking page when the user submits an update. Because these fields refer to the values of the `name=` of `&lt;input&gt;` tags the case is sensitive.  |
 | `setidir`         | field name in which to place the unique numeric key of the new instance of `Person` |
 | `Surname`         | field name in which to place the surname of the new instance of `Person` |
 | `GivenName`       | field name in which to place the given names of the new instance of `Person` |
