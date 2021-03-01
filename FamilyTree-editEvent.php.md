@@ -25,7 +25,7 @@ It is invoked by `method='get'` it supports the following parameters.
 
 The attribute `rownum` identifies an actual row in the invoking page.  This script passes this identifier back to the dynamic code of the invoking script along with the changed values, so this script does not need to know how that row is laid out.  See [editIndivid.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editIndivid.js) and [commonMarriage.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-commonMarriage.js) for examples of the invocation.
 
-To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/Address.php).
+To see an example of this page in action go to the [demonstration site](https://www.jamescobban.net/FamilyTree/editEvent.php).
 
 Next: [Addresses.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-Addresses.js)
 
