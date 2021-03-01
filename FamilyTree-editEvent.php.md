@@ -7,7 +7,7 @@ It is invoked by `method='get'` it supports the following parameters.
 
 | parameter      | description  |
 | -------------- | ------------ |
-| type           | a numeric type value as defined by [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) constants starting with STYPE_.  These constants identify the type of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) where the details of the event are kept. |
+| type           | a numeric type value as defined by [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) constants starting with STYPE_.  These constants identify the type of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) where the details of the event are kept and which specific field names within that record contain the values. |
 | idcr	         | Unique numeric identifier of an instance of [Child](https://github.com/jcobban/Genealogy/wiki/class-Person) if the type field indicates that the event information is contained within an instance of Child. |
 | ider	         | Unique numeric identifier of an instance of [Event](https://github.com/jcobban/Genealogy/wiki/class-Event) if the type field indicates that the event information is contained within an instance of Event.  This is the preferred implementation, but backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/) requires support of other locations. |
 | idir	         | Unique numeric identifier of an instance of [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) if the type field indicates that the event information is contained within an instance of Person. |
