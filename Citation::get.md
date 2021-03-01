@@ -10,6 +10,11 @@ This gets the current value of the identified field.  It has one parameter:
 
 It overloads the base implementation as described by the [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) description.
 
+```php
+    $value         = $citation->get($field);          // raw access
+    $value         = $citation[$field];               // synonym
+```
+
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
 
 
