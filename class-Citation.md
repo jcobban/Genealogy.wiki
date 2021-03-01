@@ -96,7 +96,7 @@ documents:
 * [$citation->getSource()](https://github.com/jcobban/Genealogy/wiki/Citation::getSource)
 * [$citation->getDate()](https://github.com/jcobban/Genealogy/wiki/Citation::getDate)
 * [$citation->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Citation::set)
-* [$citation->toHTML()](https://github.com/jcobban/Genealogy/wiki/Citation::toHTML)
+* [$citation->toHTML($lang)](https://github.com/jcobban/Genealogy/wiki/Citation::toHTML)
 * [$citation::$intType](https://github.com/jcobban/Genealogy/wiki/Citation::$intType)
 * [$citation::$recType](https://github.com/jcobban/Genealogy/wiki/Citation::$recType)
 
