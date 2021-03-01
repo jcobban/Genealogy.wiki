@@ -20,7 +20,7 @@ It is invoked by `method='get'` it supports the following parameters.
 | descn          | explicitly supply the description of the event if the value in the associated record is not current. |
 | location       | explicitly supply the location of the event if the value in the associated record is not current. |
 | notes          | explicitly supply the extended notes if the value in the associated record is not current. |
-| rownum         | this is the value of the `id=` attribute of a tag, usually a `&lt;div&gt;`, in the page that opened this frame into which values which are altered on this form are passed back to the invoking frame. |
+| rownum         | this is the value of the `id=` attribute of a tag, usually a `<div>`, in the page that opened this frame into which values which are altered on this form are passed back to the invoking frame. |
 | lang           | the requested language of communication as a [BCP 47](https://tools.ietf.org/html/bcp47) identifier. ]
 
 The attribute `rownum` identifies an actual row in the invoking page.  This script passes this identifier back to the dynamic code of the invoking script along with the changed values, so this script does not need to know how that row is laid out.  See [editIndivid.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-editIndivid.js) and [commonMarriage.js](https://github.com/jcobban/Genealogy/wiki/FamilyTree-commonMarriage.js) for examples of the invocation.
