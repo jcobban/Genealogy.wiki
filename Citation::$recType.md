@@ -4,12 +4,12 @@ This static array contains a translation from the value of the `'type'` field to
 
 | value  | Record Class |
 | ------ | ------------ |
-| 'IDIR' | class Person |
-| 'IDNX' | class Name   |
-| 'IDCR' | class Child  |
-| 'IDMR' | class Family |
-| 'IDER' | class Event  |
-| 'IDTD' | class ToDo   |
+| 'IDCR' | [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)  |
+| 'IDER' | [class Event](https://github.com/jcobban/Genealogy/wiki/class-Event)  |
+| 'IDIR' | [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) |
+| 'IDMR' | [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) |
+| 'IDNX' | [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name)   |
+| 'IDTD' | [class ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo)   |
 
 ```php
     $recType           = Citation::$recType;
@@ -18,6 +18,6 @@ This static array contains a translation from the value of the `'type'` field to
     else
         $keyname       = null;
 ```
+This is seldom used because in most cases the application wants access to the actual record, which is obtained using [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
 
-
-Next: [Citation::$recType](https://github.com/jcobban/Genealogy/wiki/Citation::$recType)
+Next: [class CitationSet](https://github.com/jcobban/Genealogy/wiki/class-CitationSet)
