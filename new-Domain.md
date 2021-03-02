@@ -13,7 +13,7 @@ $parms may be:
 * `array('domain' => string, 'language' => string)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.  If 'domain' is omitted the default is 'CA-ON' for Ontario, Canada.  The `'language'` parameter may either be a [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) two character language code or an instance of [class Language](https://github.com/jcobban/Genealogy/wiki/class-Language). If 'language' is omitted the default is 'en' for English, so if both parameters are omitted or if the constructor is called with no parameters this creates the English entry for Ontario, Canada.
 * The domain may be identified by separate country code and state/province identifiers, for example: `array('cc' => 'US', 'state' => 'AK', 'lang' => 'en')`.  The country code value may either be a two-character string or an instance of [class Country](https://github.com/jcobban/Genealogy/wiki/class-Country).  The `'language'` parameter may either be an [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) two character language code or an instance of [class Language](https://github.com/jcobban/Genealogy/wiki/class-Language). The language parameter defaults to English.
 
-If there is no matching record in the database `$domain->isExisting()` returns false.
+If there is no matching record in the database `$domain->isExisting()` returns false and `$domain['name']` and `$domain->getName()` return "Domain: $domaincode".
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
