@@ -39,4 +39,5 @@ Domain: XXXX,
 Domain: 1234, Invalid domain=1234
 ```
 In the last example '1234' is not a syntactically valid domain identifier because it contains characters other than letters of the Roman alphabet.
+
 Next: [$domain->getName()](https://github.com/jcobban/Genealogy/wiki/Domain::getName)
