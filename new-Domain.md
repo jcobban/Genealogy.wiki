@@ -25,11 +25,18 @@ For example:
     print $domain->getName();
     $domain                = new Domain(array('domain' => 'CANB', 'lang' => 'fr');
     print $domain->getName();
+    $domain                = new Domain(array('domain' => 'XXXX'));
+    print $domain->getName() . ', ' . $domain->getErrors();
+    $domain                = new Domain(array('domain' => '1234'));
+    print $domain->getName() . ', ' . $domain->getErrors();
 ```
 will display:
 ```
 Ontario
 New Brunswick
 Nouveau Brunswick
+Domain: XXXX,
+Domain: 1234, Invalid domain=1234
 ```
+In the last example '1234' is not a syntactically valid domain identifier because it contains characters other than letters of the Roman alphabet.
 Next: [$domain->getName()](https://github.com/jcobban/Genealogy/wiki/Domain::getName)
