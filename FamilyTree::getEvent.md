@@ -18,5 +18,5 @@ This has two advantages:
 This method invokes the static class function `Event::getEvent($idmr)`.
 
 
-Next: [$tree->getTemple($ider)](https://github.com/jcobban/Genealogy/wiki/EventTree::getTemple)
+Next: [$tree->getTemple($ider)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getTemple)
 
