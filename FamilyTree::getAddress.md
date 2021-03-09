@@ -18,4 +18,4 @@ This has two advantages:
 This method invokes the static class function `Address::getAddress($idar)`.
 
 
-Next: [$tree->getSource($idsr)](https://github.com/jcobban/Genealogy/wiki/SourceTree::getSource)
+Next: [$tree->getSource($idsr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getSource)
