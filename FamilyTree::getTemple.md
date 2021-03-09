@@ -18,6 +18,6 @@ This has two advantages:
 This method invokes the static class function `Temple::getTemple($idtr)`.
 
 
-Next: [$tree->getAddress($ider)](https://github.com/jcobban/Genealogy/wiki/TempleTree::getAddress)
+Next: [$tree->getAddress($ider)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getAddress)
 
 
