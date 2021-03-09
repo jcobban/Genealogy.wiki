@@ -15,7 +15,7 @@ It also provides access to the global settings table defined by [Legacy Family T
       ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
-This class is not derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree) but implements part of the same interface.  The contents are:
+This class is not derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-FamilyTree) but implements part of the same interface.
 
 
 ## Fields
