@@ -18,4 +18,4 @@ This has two advantages:
 This method invokes the static class function `Family::getFamily($idmr)`.
 
 
-Next: [$tree->getFamily($idmr)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getFamily)
+Next: [$tree->getEvent($ider)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getEvent)
