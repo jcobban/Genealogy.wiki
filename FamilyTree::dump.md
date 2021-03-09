@@ -13,7 +13,7 @@ Return value:
 
 A string containing HTML describing the contents of the instance.
 
-          <p class='label'>Family Tree</p>
+# Family Tree
 <table border='1'>
   <tr>
     <th class='label'>
