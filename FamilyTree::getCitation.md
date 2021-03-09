@@ -18,4 +18,4 @@ This has two advantages:
 This method invokes the static class function `Citation::getCitation($idcr)`.
 
 
-Next: [$tree->get($key)](https://github.com/jcobban/Genealogy/wiki/CitationTree::get)
+Next: [$tree->get($key)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::get)
