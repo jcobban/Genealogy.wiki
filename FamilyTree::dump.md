@@ -11,9 +11,9 @@ Parameters:
 
 Return value:
 
-A string containing HTML describing the contents of the instance.
+A string containing HTML describing the contents of the instance.  For example:
 
-# Family Tree
+## Family Tree
 <table border='1'>
   <tr>
     <th class='label'>
