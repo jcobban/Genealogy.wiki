@@ -36,7 +36,12 @@ This record presents the following fields:
 | 'notes'           | notes             | Rich text (HTML) notes.  |
 | 'zoom'            | zoom              | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
 | 'boundary'        | boundary          | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
-
+| `Verified`        |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `Latitude`        |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `Longitude`       |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `FSResolved`      |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `VEResolved`      |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `qsTag`           |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 
 The location name should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Rural Route or Rural Free Delivery (RFD) route numbers may be used.  The location name should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950. Postal codes and other recent amendments may be recorded in the notes about a location.  For example under "195 St James St N, Stamford Centre, Stamford, Welland, ON, CA" one could note "Current address "3805 St James St, Niagara Falls, ON, CA L2J 2P9". In particular note the following recommendations:
 
