@@ -299,4 +299,4 @@ EnglishCA    </td>
   </tr>
 </table>
 
-Next: [class LegacyDate](https://github.com/jcobban/Genealogy/wiki/class-LegacyDate)
+Next: [$tree->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::toXml)
