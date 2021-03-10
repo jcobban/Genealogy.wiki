@@ -30,13 +30,13 @@ This record presents the following fields:
 | 'sortedlocation'  | sortedlocation    | This is the value of 'location' rearranged if necessary so that all of the addresses on a particular street or in a rural concession sort naturally by lot number.  |
 | 'latitude'        | latitude          | a number of degrees as a decimal floating point number between -90.0 and 90.0.  For geo-location.  |
 | 'longitude'       | longitude         | a number of degrees as a decimal floating point number between -180.0, for longitude west of the prime meridian through Greenwich, and 180.0 for longitude east of Greenwich.  For geo-location.  |
+| 'tag1'            | flag              | 0=no, 1=yes.  Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | 'shortname'       | shortname         | abbreviation used to disambiguate.  For example in the sample site "London" is interpreted as "London, ON, CA".  |
 | 'preposition'     | preposition       | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
 | 'notes'           | notes             | Rich text (HTML) notes.  |
-| 'zoom'            | zoom              | This is set to control the map display.  |
-| 'boundary'        | boundary          | A set of points defining the geographical boundary of the location.  |
-| 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
-| 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google Maps™ geolocation algorithm. In particular Google Maps™ does not, as of 2020, interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the name of the county. |
+| 'zoom'            | zoom              | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
+| 'boundary'        | boundary          | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
+
 
 The location name should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Rural Route or Rural Free Delivery (RFD) route numbers may be used.  The location name should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950. Postal codes and other recent amendments may be recorded in the notes about a location.  For example under "195 St James St N, Stamford Centre, Stamford, Welland, ON, CA" one could note "Current address "3805 St James St, Niagara Falls, ON, CA L2J 2P9". In particular note the following recommendations:
 
