@@ -28,6 +28,13 @@ The following are examples of how the fields 'searchname', and 'county' are cons
 | Middlemiss, Ekfrid, Middlesex, ON, CA | Middlemiss, Ekfrid, Middlesex county, ON, CA | Middlesex |
 | N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
 
+The support for `interface ArrayAccess` in the base `class Record` means that the following are equivalent:
+
+```php
+    $var      = $location->get($field);
+    $var      = $location[$field];
+```
+
 
 
 Next: [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
