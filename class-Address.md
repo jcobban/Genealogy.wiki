@@ -25,11 +25,22 @@ This record presents the following fields:
 | 'phone2'    | phone 2     |          |
 | 'email'     | email       |          |
 | 'homepage'  | homepage    |          |
-| 'addrnotes' | notes       | 'notes'  |
-| 'latitude'  | latitude    |          |
-| 'longitude' | longitude   |          |
+| 'addrnotes' | Extended notes about the address.  May contain HTML.       | 'notes'  |
+| 'latitude'  | latitude xDDDMMSS.ddd   |          |
+| 'longitude' | longitude xDDDMMSS.ddd  |          |
 | 'private'   | private?    |          |
-
+| list1       | unsupported,  0=no, 1=yes |
+| list2       | unsupported,  0=no, 1=yes |
+| list3       | unsupported,  0=no, 1=yes |
+| list4       | unsupported,  0=no, 1=yes |
+| list5       | unsupported,  0=no, 1=yes |
+| list6       | unsupported,  0=no, 1=yes |
+| tag1        | unsupported,  0=no, 1=yes |
+| used        | unsupported,  temporary use, 0=no, 1=yes |
+| fsresolved  | unsupported,  0=no, 1=yes, 2=could not be resolved |
+| veresolved  | unsupported,  0=no, 1=yes, 2=could not be resolved |
+| verified    | unsupported,  0=no, 1=yes |
+| qstag       | unsupported,  temporary use, 0=no, 1=yes |
 
 ## Constants
 This class defines the following constants which are used in the `'kind'` field to indicate the purpose to which the record is put:
