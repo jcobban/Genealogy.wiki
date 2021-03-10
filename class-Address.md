@@ -23,12 +23,12 @@ This record presents the following fields:
 | 'country'   | country     |          |
 | 'phone1'    | phone 1     |          |
 | 'phone2'    | phone 2     |          |
-| 'email'     | email       |          |
-| 'homepage'  | homepage    |          |
+| 'email'     | email address      |          |
+| 'homepage'  | homepage URL   |          |
 | 'addrnotes' | Extended notes about the address.  May contain HTML.       | 'notes'  |
 | 'latitude'  | latitude xDDDMMSS.ddd   |          |
 | 'longitude' | longitude xDDDMMSS.ddd  |          |
-| 'private'   | private?    |          |
+| 'private'   | private?  0=no, 1=yes    |          |
 | list1       | unsupported,  0=no, 1=yes |
 | list2       | unsupported,  0=no, 1=yes |
 | list3       | unsupported,  0=no, 1=yes |
