@@ -44,7 +44,7 @@ This record presents the following fields:
 * [$tree->getErrors()](https://github.com/jcobban/Genealogy/wiki/FamilyTree::getErrors)
 * [$tree->dump($title)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::dump)
 * [$tree->toXml($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::toXml)
-* [$tree->toJson($top, $print, $options)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::toJson)
+* [$tree->toJson($print, $options)](https://github.com/jcobban/Genealogy/wiki/FamilyTree::toJson)
 
 
 Next: [new FamilyTree()](https://github.com/jcobban/Genealogy/wiki/new-FamilyTree)
