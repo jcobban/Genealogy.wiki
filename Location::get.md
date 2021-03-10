@@ -18,5 +18,16 @@ It overloads the base implementation as follows:
 | 'county'          | County name. If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | Geo-location search name.  This is constructed from 'location' to create a value which optimizes the Google Maps™ geolocation algorithm. In particular Google Maps™ does not, as of 2020, interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the name of the county. |
 
+The following are examples of how the fields 'searchname', and 'county' are constructed from the location name.
+
+| location          | search name       | county   |
+| ----------------- | ----------------- | -------- |
+| Lansdowne, Leeds & Grenville, ON, CA | Lansdowne, Leeds & Grenville county, ON, CA | Leeds & Grenville |
+| lot 7 1RN, Mosa, Middlesex, ON, CA | Mosa, Middlesex county, ON, CA | Middlesex |
+| Delaware, Middlesex, ON, CA | Delaware, Middlesex county, ON, CA | Middlesex |
+| Middlemiss, Ekfrid, Middlesex, ON, CA | Middlemiss, Ekfrid, Middlesex county, ON, CA | Middlesex |
+| N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
+
+
 
 Next: [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
