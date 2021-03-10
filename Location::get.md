@@ -15,7 +15,8 @@ It overloads the base implementation as follows:
 | 'latitude'  | Returns the value as a floating point number in degrees. |
 | 'longitude'  | Returns the value as a floating point number in degrees. |
 | 'boundary'   | The latitude and longitude values from the database record is displayed with only 6 digits after the decimal point. |
-
+| 'county'          | county            | If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
+| 'searchname'      | search name       | constructed from 'location' to create a value which optimizes the Google Maps™ geolocation algorithm. In particular Google Maps™ does not, as of 2020, interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the name of the county. |
 
 
 Next: [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
