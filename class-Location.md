@@ -61,16 +61,6 @@ In particular many of the [US Postal Service state abbreviations](https://www.ja
 
 Geo-location services do not currently recognize traditional rural lot descriptions.  The geographical location corresponding to such locations must be entered manually. Optionally you can define the boundaries of the lot.  It is usually easy to see the actual boundaries of the lot in the satellite view of the location.
 
-The following are examples of how the fields 'searchname', and 'county' are constructed from the location name.
-
-| location          | search name       | county   |
-| ----------------- | ----------------- | -------- |
-| Lansdowne, Leeds & Grenville, ON, CA | Lansdowne, Leeds & Grenville county, ON, CA | Leeds & Grenville |
-| lot 7 1RN, Mosa, Middlesex, ON, CA | Mosa, Middlesex county, ON, CA | Middlesex |
-| Delaware, Middlesex, ON, CA | Delaware, Middlesex county, ON, CA | Middlesex |
-| Middlemiss, Ekfrid, Middlesex, ON, CA | Middlemiss, Ekfrid, Middlesex county, ON, CA | Middlesex |
-| N ½ lot 10 1RN, Ekfrid, Middlesex, ON, CA | Ekfrid, Middlesex county, ON, CA | Middlesex |
-
 
 The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.  Note that numeric lot numbers and concession numbers are padded to 2 digits for rural lots and to 4 digits for urban lots.
 
