@@ -21,27 +21,27 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name              | description       | notes and synonyms |
-| ----------------- | ----------------- | -------- |
-| `'idlr'`            | idlr              | Exists to permit multiple records to have the same value of 'location'  |
-| `'fsplaceid'`       | fsplaceid         | Family Search location identifier.  |
-| `'location'`        | location          | 'name' The location name as it appears in descriptions of events. |
-| `'used'`            | used              | 1 if the location is referenced by an event.  |
-| `'sortedlocation'`  | sortedlocation    | This is the value of 'location' rearranged if necessary so that all of the addresses on a particular street or in a rural concession sort naturally by lot number.  |
-| `'latitude'`        | latitude          | a number of degrees as a decimal floating point number between -90.0 and 90.0.  For geo-location.  |
-| `'longitude'`       | longitude         | a number of degrees as a decimal floating point number between -180.0, for longitude west of the prime meridian through Greenwich, and 180.0 for longitude east of Greenwich.  For geo-location.  |
-| `'tag1'`            | flag              | 0=no, 1=yes.  Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'shortname'`       | shortname         | abbreviation used to disambiguate.  For example in the sample site "London" is interpreted as "London, ON, CA".  |
-| `'preposition'`     | preposition       | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
-| `'notes'`           | notes             | Rich text (HTML) notes.  |
-| `'zoom'`            | zoom              | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
-| `'boundary'`        | boundary          | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
-| `'Verified'`        |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'Latitude'`        |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'Longitude'`       |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'FSResolved'`      |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'VEResolved'`      |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'qsTag'`           |  | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| name              | notes and synonyms |
+| ----------------- | -------- |
+| `'idlr'`            | Exists to permit multiple records to have the same value of 'location'  |
+| `'fsplaceid'`       | Family Search location identifier.  |
+| `'location'`        | 'name' The location name as it appears in descriptions of events. |
+| `'used'`            | 1 if the location is referenced by an event.  |
+| `'sortedlocation'`  | This is the value of 'location' rearranged if necessary so that all of the addresses on a particular street or in a rural concession sort naturally by lot number.  |
+| `'latitude'`        | a number of degrees as a decimal floating point number between -90.0 and 90.0.  For geo-location.  For compatibility with Legacy Family Tree it is stored in the database in sDDMMSS.ddd format. |
+| `'longitude'`       | a number of degrees as a decimal floating point number between -180.0, for longitude west of the prime meridian through Greenwich, and 180.0 for longitude east of Greenwich.  For geo-location.   For compatibility with Legacy Family Tree it is stored in the database in sDDDMMSS.ddd format. |
+| `'tag1'`            | 0=no, 1=yes.  Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'shortname'`       | abbreviation used to disambiguate.  For example in the sample site "London" is interpreted as "London, ON, CA".  |
+| `'preposition'`     | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
+| `'notes'`           | Rich text (HTML) notes.  |
+| `'zoom'`            | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
+| `'boundary'`        | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
+| `'Verified'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'Latitude'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'Longitude'`       | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'FSResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'VEResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
+| `'qsTag'`           | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 
 The location name should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Rural Route or Rural Free Delivery (RFD) route numbers may be used.  The location name should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950. Postal codes and other recent amendments may be recorded in the notes about a location.  For example under "195 St James St N, Stamford Centre, Stamford, Welland, ON, CA" one could note "Current address "3805 St James St, Niagara Falls, ON, CA L2J 2P9". In particular note the following recommendations:
 
