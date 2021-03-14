@@ -30,12 +30,24 @@ A textual report on the individual. This contains:
 
 5. A list of the children from the relationship, if any, with their birth and death dates. The entry for each child is a link to the page for details about that child. 
 
+The presentation of each individual event is controlled by a table of templates in `$template['eventStmt']` which is an instance of `class TemplateTag` that provides a translation from an event type to the layout of the sentence which is displayed in the anecdotal text portion. For each event type this table provides a string which contains language specific text plus insertion points for inserting information from the database identified as follows:
+
+| substitution key      | contents substituted  |
+| --------------------- | --------------------- |
+| `$Pronoun`            | "He" or "She" in the target language |
+| `$reflexivePronoun`   | "himself" or "herself" in the target language |
+| `$possesivePronoun`   | "his" or "hers" in the target language |
+| `$onDate`             | date of the event in the target language |
+| `$Location`           | the place where the event took place|
+| `$atLocation`         | the place where the event took place preceded by an appropriate preposition in the target language. |
+| `$Description`        | the contents of the `description` field |
+| `$Temple`             | the name of the LDS temple where the event took place |
+| `$Notes`              | the contents of the `notes` field |
+| `$Citations`          | an HTML string of comma separated superscript numbers for reference to footnotes |
     
 Each link to another individual in the tree is also a mouse "hot-spot". If you hold the mouse over the name of the individual for two seconds, a bubble pops up with additional information about the individual. This avoids the requirement to actually follow the link to further identify the individual.
-
    
 Extended support is provided for any location addresses that appear as part of the description of an event. If you hold the mouse cursor over any location address a dialog pops up that contains additional information about the location, and a button that you can click on to view a map of the location.
-
 
 Extended support is provided for any cause of death descriptions that appear as part of the description of a death. If you hold the mouse cursor over a a cause of death a dialog pops up that contains additional information about the cause of death such as explanations of unfamiliar or obsolete medical terms.
 
