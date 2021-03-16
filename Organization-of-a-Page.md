@@ -1,7 +1,7 @@
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
-As displayed by the user's browser each unit of functionality is presented as a page consists of a header portion, a main body, and a footer portion.  In the current standard site layout the footer is empty.  Each page is implemented in a set of files which are associated by a common prefix:
+As displayed by the user's browser each unit of functionality is presented as a page consisting of a header portion, a main body, a side portion, and a footer portion.  In the current standard site layout the footer is empty.  Each page is implemented in a set of files which are associated by a common prefix:
 * The server portion of the application is a PHP script “pageName.php” which is invoked by the browser and collects the information from the database and other resources available on the server which is required to be displayed to the user.
 * The client portion of the application, the portion which runs within the user's browser, is an ECMAScript (a.k.a. JavaScript) file “pageName.js” in the same directory folder as the PHP script.   This script acts on user input, particularly mouse actions and keystrokes, to respond  dynamically. The script typically provides guidance to the user in performing the functions of the page including warning the user if incorrect values are entered.
 * An optional Cascading Style Sheet (CSS) document “pageName.css”, contained in the same directory folder as the PHP script, which controls the appearance of elements within the presented page, if there are elements which require styling which is specific to the page. Most appearance is controlled by the site stylesheet “styles.css”.
