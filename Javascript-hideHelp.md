@@ -4,6 +4,6 @@ Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-This function hides the current help dialog.
+This function hides the current help dialog if one is displayed.  The reference to the current help dialog is kept in a variable which is local to the library util.js.
 
-Next: [function displayHelp(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp)
+Next: [function displayHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp)
