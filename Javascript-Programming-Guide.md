@@ -19,7 +19,6 @@ Common functionality which must be performed for all pages once they are loaded 
 * [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 * [function keyDown(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDown)
 * [function displayMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayMenu)
-* [function addEventHandler(element, type, handler)](https://github.com/jcobban/Genealogy/wiki/Javascript-addEventHandler)
 * [function keyDownPaging(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownPaging)
 * [function keyDownMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownMenu)
 * [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
