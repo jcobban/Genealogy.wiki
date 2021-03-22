@@ -4,7 +4,7 @@ Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-This method is called if the mouse is clicked on an element.  It shows the associated help division.  This is used because mobile devices do not support the mouseover and mouseout events. 
+This method is called if the mouse is clicked on an element or if the mouse is held over an element for 2 seconds.  It shows the associated help division.  This is used because mobile devices do not support the mouseover and mouseout events. 
 
 Input:
 
