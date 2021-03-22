@@ -15,7 +15,7 @@ If `this` identifies a &lt;textarea&gt; tag then support for popup help is activ
 
 If `divName` is not passed as a parameter then the default division id value is determined as follows:
 
-1. If the element has an attribute `for=`, then it is the &lt;label&gt; the value of the `for=` is used to construct the default division id.
+1. If the element has an attribute `for=`, then it is a &lt;label&gt; tag and the value of the `for=` is used to construct the default division id.
 2. If the element has an attribute `name=`, then it is an old-style input element and the value of the `name=` is used to construct the default division id.
 2. If the element has an attribute `id=`, then it is an current-style input element and the value of the `id=` is used to construct the default division id.
 3. Otherwise the function is unable to activate popup help support.  The problem is logged and the function returns `false`.
