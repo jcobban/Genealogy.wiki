@@ -18,7 +18,7 @@ For example:
     actMouseOverHelp.call(cell, 'Helpmessage');
 ```
 
-or
+The following code is run on every page to initialize popup help support for every input element in every form.
 ```js
     for(let i = 0; i < document.forms.length; i++)
     {           // iterate through all forms
