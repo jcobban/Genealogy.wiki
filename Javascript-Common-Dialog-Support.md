@@ -10,6 +10,7 @@ Common dialog support consists of all of the Javascript functions which support 
 * [function hideHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-hideHelp)
 * [function displayHelp(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp)
 * [function popupHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
+* [function popupHelpHandler()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
 * [function actMouseOverHelp(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-actMouseOverHelp)
 * [function displayDialog(dialog,  templateId,   parms, element, action, defer)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayDialog)
 * [function stopProp(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-stopProp)
