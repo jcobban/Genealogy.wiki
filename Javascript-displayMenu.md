@@ -4,7 +4,7 @@ Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Jav
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-The function displays the menu of services when the user clicks on the menu button.  This menu is also displayed if the user presses the F10 button or the Ctrl-F combination.
+The function displays the menu of services when the user mouse clicks on the menu button.  This menu is also displayed if the user presses the F10 button or the Ctrl-F combination on the keyboard.
 
 Before:
 
