@@ -15,14 +15,14 @@ If `this` identifies a &lt;textarea&gt; tag then support for popup help is activ
 
 If `divName` is not passed as a parameter then the default division id value is determined as follows:
 
-1. If the element has an attribute `for=`, then it is a &lt;label&gt; tag and the value of the `for=` is used to construct the default division id.
-2. If the element has an attribute `name=`, then it is an old-style input element and the value of the `name=` is used to construct the default division id.
-2. If the element has an attribute `id=`, then it is a current-style input element and the value of the `id=` is used to construct the default division id.
-3. Otherwise the function is unable to activate popup help support.  The problem is logged and the function returns `false`.
+1. If the element has an attribute `for=`, then it is a &lt;label&gt; tag and the value of the `for=` is used to construct the default division id by pre-pending 'Help'.
+2. If the element has an attribute `name=`, then it is an old-style input element and the value of the `name=` is used to construct the default division id by pre-pending 'Help'.
+2. If the element has an attribute `id=`, then it is a current-style input element and the value of the `id=` is used to construct the default division id by pre-pending 'Help'.
+3. Otherwise the function is unable to activate popup help support.  The problem is logged along with the contents of the invalid element and the function returns `false`.
 
 The function returns `true` if it was able to identify the name of the help division and activated support, and `false` if it could not.
 
-This function does not check to see if the required help division actually exists.  That is done only when help is requested by holding the mouse over the element or the mouse clicks on the element.  In mobile implementations touching the element is treated as a mouse click.
+This function logs an error message if the required help division is not defined in the current page. This means that the developer will be informed when the page is first displayed of the missing division.
 
 For example:
 ```js
