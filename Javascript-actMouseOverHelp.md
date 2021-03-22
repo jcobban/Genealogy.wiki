@@ -9,13 +9,26 @@ This global function is called on a document element to activate support for pop
 | parameter | contents |
 | --------- | -------- |
 | this      | the element for which popup help is to be activated |
-| divName   | optionally specify the id attribute value of the division which is to be displayed.  If this is not specified then the division is selected by [function displayHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp) |
+| divName   | optionally specify the id attribute value of the division which is to be displayed.   |
+
+If `this` identifies a &lt;textarea&gt; tag then support for popup help is activated on its parent element because [TinyMCE](https:/www.tiny.cloud) disables the &lt;textarea&gt; to replace it with its rich-text editor.
+
+If `divName` is not passed as a parameter then the default division id value is determined as follows:
+
+1. If the element has an attribute `for=`, then it is the &lt;label&gt; the value of the `for=` is used to construct the default division id.
+2. If the element has an attribute `name=`, then it is an old-style input element and the value of the `name=` is used to construct the default division id.
+2. If the element has an attribute `id=`, then it is an current-style input element and the value of the `id=` is used to construct the default division id.
+3. Otherwise the function is unable to activate popup help support.  The problem is logged and the function returns `false`.
+
+The function returns `true` if it was able to identify the name of the help division and activated support, and `false` if it could not.
+
+This function does not check to see if the required help division actually exists.  That is done only when help is requested by holding the mouse over the element or the mouse clicks on the element.  In mobile implementations touching the element is treated as a mouse click.
 
 For example:
 ```js
+    let form           = document.forms[0];
     let message        = form.message;
-    let cell           = message.parentNode;
-    actMouseOverHelp.call(cell, 'Helpmessage');
+    actMouseOverHelp.call(message, 'Helpmessage');
 ```
 
 The following code is run on every page to initialize popup help support for every input element in every form.
