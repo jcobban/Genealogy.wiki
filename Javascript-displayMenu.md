@@ -4,7 +4,7 @@ Up: [Javascript Programming Guide](https://github.com/jcobban/Genealogy/wiki/Jav
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-The function displays the menu of services when the user mouse clicks on the menu button.  This menu is also displayed if the user presses the F10 button or the Ctrl-F combination on the keyboard.
+The function displays the menu of services when the user mouse clicks on the menu button.  On a mobile device touch the menu button.  This menu is also displayed if the user presses the F10 button or the Ctrl-F combination on the keyboard.
 
 Before:
 
@@ -22,4 +22,4 @@ Note that the menu is divided into four sections by dividers:
 
 The focus can be moved around inside the menu using the Up and Down arrow keys, or Tab and Shift-Tab.
 
-Next: [function addEventHandler(element, type, handler)](https://github.com/jcobban/Genealogy/wiki/Javascript-addEventHandler)
+Next: [function keyDownPaging(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownPaging)
