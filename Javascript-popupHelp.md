@@ -13,4 +13,4 @@ Input:
 | this   | an HTML element |
 
 
-Next: [function popupHelpHandler()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
+Next: [function popupHelpHandler()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelpHandler)
