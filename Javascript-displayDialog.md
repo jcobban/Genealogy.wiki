@@ -72,4 +72,4 @@ If this method succeeds it returns a reference to the `<div>`.  If defer is true
 ```
 If this method fails it displays an error message in an alert, and returns false.
 
-Next: [function stopProp(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-stopProp)
+Next: [function hideDialog(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-hideDialog)
