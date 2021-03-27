@@ -4,6 +4,11 @@ Up: [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript
 
 Source: [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js)
 
-The function 
+This is the default onclick event handler for a button in a dialog.  It closes the dialog containing the button.
+
+| parameter | contents |
+| --------- | -------- |
+| this      | the element on which the mouse clicked |
+| ev        | an onclick Event |
 
 Next: [function dialogIsDisplayed()](https://github.com/jcobban/Genealogy/wiki/Javascript-dialogIsDisplayed)
