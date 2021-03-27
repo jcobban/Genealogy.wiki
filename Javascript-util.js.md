@@ -12,7 +12,6 @@ When this script is included it checks whether the ECMAScript (JavaScript) imple
 * [function createFromTemplate(template, parms)](https://github.com/jcobban/Genealogy/wiki/Javascript-createFromTemplate)
 * [function displayHelp(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp)
 * [function getParmsFromXml(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-getParmsFromXml)
-* [function hide(id)](https://github.com/jcobban/Genealogy/wiki/Javascript-hide)
 * [function hideHelp(id)](https://github.com/jcobban/Genealogy/wiki/Javascript-hideHelp)
 * [function hideLoading(id)](https://github.com/jcobban/Genealogy/wiki/Javascript-hideHelp)
 * [function hideRightColumn()](https://github.com/jcobban/Genealogy/wiki/Javascript-hideRightColumn)
