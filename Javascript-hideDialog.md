@@ -11,4 +11,4 @@ This is the default onclick event handler for a button in a dialog.  It closes t
 | this      | the element on which the mouse clicked |
 | ev        | an onclick Event |
 
-Next: [function dialogIsDisplayed()](https://github.com/jcobban/Genealogy/wiki/Javascript-dialogIsDisplayed)
+Next:  [function dialogMouseDown(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-dialogMouseDown)
