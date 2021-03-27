@@ -14,4 +14,4 @@ Input:
 | event  | a Mouse Click Event |
 
 
-Next: [function popupHelpHandler()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelpHandler)
+Next: [function actMouseOverHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-actMouseOverHelp)
