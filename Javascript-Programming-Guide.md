@@ -12,18 +12,9 @@ This includes
 
 For each form element the application-specific script called once the page is loaded initializes the  dynamic functionality of each element.
 
-Common functionality which must be performed for all pages once they are loaded is defined in the function commonInit.
-
 ## Table of Contents
 * [Initialization and Global Services](https://github.com/jcobban/Genealogy/wiki/Javascript-util.js)
 * [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
-* [function keyDown(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDown)
-* [function displayMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayMenu)
-* [function keyDownPaging(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownPaging)
-* [function keyDownMenu(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDownMenu)
-* [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
-* [function openFrame(name, url, side)](https://github.com/jcobban/Genealogy/wiki/Javascript-openFrame)
-* [function closeFrame()](https://github.com/jcobban/Genealogy/wiki/Javascript-closeFrame)
 * [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
 * [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
