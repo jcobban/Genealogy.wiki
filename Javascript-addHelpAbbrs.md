@@ -15,4 +15,4 @@ Parameters:
 
 This is called by the common [function displayHelp](https://github.com/jcobban/Genealogy/wiki/Javascript-displayHelp) for all elements which have an attribute `abbrTbl`.  
 
-Next: [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
+Next: [function displayDialog(dialog,  templateId,   parms, element, action, defer)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayDialog)
