@@ -25,4 +25,4 @@ Parameters:
 | --------- | --------------------- |
 | this      | an input element represented by an instance of [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) |
 
-Next:  [function popupHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
+Next:  [function documentOnClick(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-documentOnClick)
