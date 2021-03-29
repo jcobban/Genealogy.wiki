@@ -43,4 +43,4 @@ The following code is run on every page to initialize popup help support for eve
     }           // iterate through all forms
 
 ```
-Next: [function displayDialog(dialog,  templateId,   parms, element, action, defer)](https://github.com/jcobban/Genealogy/wiki/Javascript-displayDialog)
+Next: [function addHelpAbbrs(helpDiv, abbrTable)](https://github.com/jcobban/Genealogy/wiki/Javascript-addHelpAbbrs)
