@@ -12,4 +12,4 @@ Input:
 | this      | the HTML element near which to display the help. |
 | newDiv    | an HTML division element containing the help information to display. |
 
-Next: [function hideHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-hideHelp)
+Next: [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
