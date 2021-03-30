@@ -13,7 +13,6 @@ When this script is included it checks whether the ECMAScript (JavaScript) imple
 * [function hideRightColumn()](https://github.com/jcobban/Genealogy/wiki/Javascript-hideRightColumn)
 * [function openFrame(name, url, side)](https://github.com/jcobban/Genealogy/wiki/Javascript-openFrame)
 * [function openSignon()](https://github.com/jcobban/Genealogy/wiki/Javascript-openSignon)
-* [function popupAlert(msg, element)](https://github.com/jcobban/Genealogy/wiki/Javascript-popupAlert)
 * [function showImage(ev)](https://github.com/jcobban/Genealogy/wiki/Javascript-showImage)
 * [function traceAlert(message)](https://github.com/jcobban/Genealogy/wiki/Javascript-traceAlert)
 
