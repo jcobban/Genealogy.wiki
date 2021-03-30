@@ -28,6 +28,6 @@ The appearance of the alert is provided by `<form id='Msg$template'>` which is d
       </form>
     </div>
  ```
-Note that the dollar signs within the template are escaped so they are not removed by the template engine during PHP processing, since they are to be used by the Javascript function popupAlert.  The overall appearance of all dialogs is set by the style `div.balloon` which sets the background-color, borders, margins, and so on for all dialogs.
+Note that the dollar signs within the template are escaped so they are not removed by the template engine during PHP processing, since they are to be used by the Javascript [function popupAlert()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupAlert).  The overall appearance of all dialogs is set by the style `div.balloon` which sets the background-color, borders, margins, and so on for all dialogs.
 
 Next: [function popupHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
