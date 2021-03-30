@@ -20,4 +20,4 @@ Common dialog support consists of all of the Javascript functions which support 
 * [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
 
 
-Next: [function keyDown(e)](https://github.com/jcobban/Genealogy/wiki/Javascript-keyDown)
+Next: [function actMouseOverHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-actMouseOverHelp)
