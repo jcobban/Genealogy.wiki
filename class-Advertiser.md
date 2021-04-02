@@ -44,6 +44,7 @@ Most records in this class have a non-empty advertiser name, but a special entry
  
 ### Table of Contents
 * [new Advertiser($parms)](https://github.com/jcobban/Genealogy/wiki/new-Advertiser)
+* [$advertiser->get(field)](https://github.com/jcobban/Genealogy/wiki/Advertiser::get)
 * [$advertiser->getName()](https://github.com/jcobban/Genealogy/wiki/Advertiser::getName)
 * [$advertiser->increment($month)](https://github.com/jcobban/Genealogy/wiki/Advertiser::increment)
 * [$advertiser->save($xml)](https://github.com/jcobban/Genealogy/wiki/Advertiser::save)
