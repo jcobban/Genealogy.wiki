@@ -18,4 +18,4 @@ It overloads the base implementation as follows:
 This method returns the current value of the field. This method returns null if the field name does not correspond to any field in the record, and generates a warning message.
 
 
-Next: [$advertiser->getName()](https://github.com/jcobban/Genealogy/wiki/Domain::getName)
+Next: [$advertiser->getName()](https://github.com/jcobban/Genealogy/wiki/Advertiser::getName)
