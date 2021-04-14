@@ -11,5 +11,5 @@ The function `checkOccupation` may be assigned as the value of the `checkfunc` a
       inputelement.checkfunc       = checkOccupation;
 ```
 
-Next: [function checkOccupation()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkAddress)
+Next: [function checkAddress()](https://github.com/jcobban/Genealogy/wiki/Javascript-checkAddress)
 
