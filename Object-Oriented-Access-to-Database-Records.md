@@ -22,6 +22,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 * [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census)
 * [class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine)
 * [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet)
+* [class Census1901Sched2](https://github.com/jcobban/Genealogy/wiki/class-Census1901Sched2)
 * [class CensusSet](https://github.com/jcobban/Genealogy/wiki/class-CensusSet)
 * [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child)
 * [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
