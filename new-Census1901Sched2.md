@@ -21,7 +21,7 @@ $schedline     = new Census1901Sched2(array('districtnumber' => 90,
                                             'division' => '3', 
                                             'pagenum' => 1));
 // the following gets all of the schedule 2 records for a specific enumeration division.
-$schedline     = new RecordSet('Census1901Sched2', 
+$schedlines    = new RecordSet('Census1901Sched2', 
                                array('districtnumber' => 90, 
                                      'subdistid' => 'B', 
                                      'division' => '3'));
