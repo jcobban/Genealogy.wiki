@@ -1,6 +1,8 @@
 # class Birth
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Birth.inc)
+
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Birth Transcriptions table (Births).  Each entry in this table contains the transcription of a Birth certificate or registation.
 
 ## Fields
