@@ -1,6 +1,8 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Child.inc)
+
 This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Child Relationships table (tblCR or Children).  Each entry in this table contains information about the relationship between a child and the child's parents.
 
 ## Fields
