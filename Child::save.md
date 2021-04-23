@@ -12,7 +12,5 @@ For example if the text is to be displayed as part of a web page you may set the
 
 The method returns `boolean false` if the method was unable to update the database.   It returns 1 if the method inserted or updated the database record, and `$child->getLastSqlCmd()` may be called to get the actual SQL command issued to update the database. It returns 0 if the database did not need to be updated because there were no changes to the record.	
 
-The method throws an `Exception` if user is not authorized to update the database.
-
 Next: [$child->getFamily()](https://github.com/jcobban/Genealogy/wiki/Child::getFamily)
 
