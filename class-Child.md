@@ -3,23 +3,23 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Child.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Child Relationships table (tblCR or Children).  Each entry in this table contains information about the relationship between a child and the child's parents.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Child Relationships table (`'tblCR'` or `'Children'`).  Each entry in this table contains information about the relationship between a child and the child's parents.
 
 ## Fields
 This record presents the following fields:
 
 | name           | description       | synonyms |
 | -------------- | ----------------- | -------- |
-| 'idcr'         | key of record     | |
-| 'idmr'         | IDMR of parents   | |
-| 'idir'         | IDIR of child     | |
-| 'order'        | order in family   | 'childorder' |
-| 'prefchild'    | preferred child   | |
+| 'idcr'         | unique numeric key of record     | |
+| 'idmr'         | numeric key of instance of [Family](https://github.com/jcobban/Genealogy/wiki/class-Family)  for parents   | |
+| 'idir'         | numeric key of instance of [Person](https://github.com/jcobban/Genealogy/wiki/class-Person) of the child     | |
+| 'order'        | order within Family   | 'childorder' |
+| 'prefchild'    | is this the preferred child (0=No, 1=Yes)  | |
 | 'idcs'         | status, see Child::STATUS_... | |
 | 'idcpdad'      | relation to father, see Child::RELATE_... | |
 | 'idcpmom'      | relation to mother, see Child::RELATE_... | |
-| 'cpdadprivate' | relation to dad private? | |
-| 'cpmomprivate' | relation to mom private? | |
+| 'cpdadprivate' | is the relation to father private? (0=No, 1=Yes) | |
+| 'cpmomprivate' | is the relation to mother private? (0=No, 1=Yes) | |
 
 
 ## Constants
@@ -27,9 +27,9 @@ This class defines the following constants which modify the returned value from 
 
 | constant                  | description          | value |
 | ------------------------- | -------------------- | ----- |
-| Child::NAME_INCLUDE_DATES | include dates        | 1     |
-| Child::NAME_SURNAME_FIRST | surname first        | 2     |
-| Child::NAME_INCLUDE_LOCS  | include locations    | 4     |
+| Child::NAME_INCLUDE_DATES | include birth and death dates if defined       | 1     |
+| Child::NAME_SURNAME_FIRST | show surname first        | 2     |
+| Child::NAME_INCLUDE_LOCS  | include birth and death locations if defined   | 4     |
 
 This class defines the following constants which are the valid values of the 'status' field:
 
@@ -41,7 +41,7 @@ This class defines the following constants which are the valid values of the 'st
 | Child::STATUS_TWIN	     | twin	    | 4     |
 | Child::STATUS_ILLEGITIMATE | illegitimate | 5     |
 
-This class defines the following constants which are the valid values of the 'cprel...' fields:
+This class defines the following constants which are the valid values of the 'idcp...' fields:
 
 | constant                   | description  | value |
 | -------------------------- | ------------ | ----- |
@@ -59,6 +59,12 @@ This class defines the following constants which are the valid values of the 'cp
 | Child::RELATE_FAMILYMEMBER | familymember | 12    |
 | Child::RELATE_ILLEGITIMATE | illegitimate | 13    |
 
+String values for interpreting these codes to the user are defined in the language specific translate table.
+
+```php
+$translate         = $template->getTranslate();
+$interpretation    = $translate['cpRelType'][$child['cpreldad']];
+```
 
 ### Table of Contents
 * [new Child($parms)](https://github.com/jcobban/Genealogy/wiki/new-Child)
