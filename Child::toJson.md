@@ -46,5 +46,5 @@ For example:
 
 ```
 
-Next: [class ChildSet](https://github.com/jcobban/Genealogy/wiki/class-ChildSet)
+Next: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 
