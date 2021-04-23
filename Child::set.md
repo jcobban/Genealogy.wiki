@@ -13,8 +13,8 @@ It overloads the base implementation as follows:
 
 | field name     | description |
 | -------------- | ----------- |
-| 'idmr'         | IDMR of parents   |
-| 'idir'         | IDIR of child     |
+| 'idmr'         | unique numeric key of instance of [class Family](https://github.com/jcobban/Genealogy/wiki/class-Family) of the parents   |
+| 'idir'         | unique numeric key of instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) of the child.     |
 | 'order'        | order in family   |
 | 'prefchild'    | if value is equivalent to true this is set to 1, otherwise to 0   |
 | 'idcs'         | only set if valid value Child::STATUS_... |
