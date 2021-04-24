@@ -17,7 +17,7 @@ For example:
 ```php
     $msg     .= $template[$id]->replace('$value',$value);
 ```
-is equivalent to the following if $id identifies a paragraph <p> tag:
+is equivalent to the following if $id identifies a paragraph `<p>` tag:
 ```php
     $text    = $template[$id]->outerHTML;
     $msg     .= str_replace('$value',
