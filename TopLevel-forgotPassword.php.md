@@ -12,7 +12,7 @@ When invoked by `method='post'` it supports the following parameters:
 | 'email'        | override the e-mail address only if the account does not currently have an e-mail address.       |
 | 'lang'         | the user's requested language of communication         |
 
-This script is invoked from the [account management page](https://github.com/jcobban/Genealogy/wiki/Account.php)
+This script is invoked from the [account management page](https://github.com/jcobban/Genealogy/wiki/Top-Level-Account.php)
  
-Next: [Advertiser.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertisers.js)
+Next: [genCountry.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-genCountry.php)
 
