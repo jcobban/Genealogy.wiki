@@ -10,7 +10,7 @@ When invoked by `method='post'` it supports the following parameters:
 | -------------- | ------------ |
 | 'userid'       | the user name identifying the account.  May also be specified as 'username'.       |
 | 'email'        | override the e-mail address only if the account does not currently have an e-mail address.       |
-| 'lang'         | the user's requested language of communication         |
+| 'lang'         | the user's requested language of communication as an [IETF BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) code        |
 
 This script is invoked from the [account management page](https://github.com/jcobban/Genealogy/wiki/TopLevel-Account.php)
  
