@@ -25,7 +25,7 @@ This script is only available to users who are signed on.  For them it is access
 
 For a casual visitor the main menu directs the user to the [Signon dialog](https://github.com/jcobban/Genealogy/wiki/TopLevel-Signon.php), as does attempting to manually invoke this page.
 
-This script displays a dialog such as:
+If you are signed on this script displays a dialog such as:
 
 ![Account Management Dialog](https://www.jamescobban.net/Images/AccountManagement3.png)
 
