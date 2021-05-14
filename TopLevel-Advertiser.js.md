@@ -7,6 +7,6 @@ This script implements the dynamic functionality of the page [Advertiser.php](ht
 This script implements support for the buttons used for uploading and downloading advertising templates.
 
 
-Next: [Advertisers.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertiser.php)
+Next: [Advertiser.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Advertiser.php)
 
 
