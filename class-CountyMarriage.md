@@ -2,7 +2,7 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a spouse in a Marriage as reported by an officiant to the County Registrar prior to 1867.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a spouse in a Marriage as reported by an officiant to the County Registrar prior to 1867.  For each marriage registration there are two records, one for the bride, and one for the groom.
 
 ## Fields
 This record presents the following fields:
