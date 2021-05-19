@@ -7,26 +7,26 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| name           | description   | synonyms |
-| -------------- | ------------- | -------- |
-| 'm_regdomain'      | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) identifier | 'regdomain', 'domain', 'm_domain'  |
+| name                  | description                      | synonyms |
+| --------------------- | -------------------------------- | -------- |
+| 'm_regdomain'         | [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) identifier | 'regdomain', 'domain', 'm_domain'  |
 | 'm_volume'            | Ontario Archives microfilm reel number, an integer | 'volume'   |
-| 'm_reportno'          | report no which may end with 1/2     | 'reportno'   |
-| 'm_itemno'            | item no within the report, an integer | 'itemno'   |
-| 'm_role'              | role, 'B' or 'G'          | 'role'   |
-| 'm_givennames'        | given names, a string    | 'givennames'   |
-| 'm_surname'           | surname, a string      | 'surname'   |
-| 'm_surnamesoundex'    | surname SOUNDEX code | 'surnamesoundex'   |
-| 'm_age'               | age, a string           | 'age'   |
-| 'm_residence'         | residence, a string     | 'residence'   |
-| 'm_birthplace'        | birth place, a string    | 'birthplace'   |
-| 'm_fathername'        | father's name, a string    | 'fathername'   |
-| 'm_mothername'        | mother's name, a string    | 'mothername'   |
-| 'm_date'              | date, a string, usually dd MMM yyyy          | 'date'   |
-| 'm_licensetype'       | license type, 'L', 'B', 'D'   | 'licensetype'   |
-| 'm_witnessname'       | witness name, a string   | 'witnessname'   |
+| 'm_reportno'          | report number which may end with 1/2     | 'reportno'   |
+| 'm_itemno'            | item number within the report, an integer | 'itemno'   |
+| 'm_role'              | role, 'B' or 'G'                 | 'role'   |
+| 'm_givennames'        | given names, a string            | 'givennames'   |
+| 'm_surname'           | surname, a string                | 'surname'   |
+| 'm_surnamesoundex'    | surname SOUNDEX code             | 'surnamesoundex'   |
+| 'm_age'               | age, a string                    | 'age'   |
+| 'm_residence'         | residence, a string              | 'residence'   |
+| 'm_birthplace'        | birth place, a string            | 'birthplace'   |
+| 'm_fathername'        | father's name, a string          | 'fathername'   |
+| 'm_mothername'        | mother's name, a string          | 'mothername'   |
+| 'm_date'              | date, a string, usually dd MMM yyyy | 'date'   |
+| 'm_licensetype'       | license type, 'L', 'B', 'D'      | 'licensetype'   |
+| 'm_witnessname'       | witness name, a string           | 'witnessname'   |
 | 'm_idir'              | link to family tree, and integer | 'idir'   |
-| 'm_remarks'           | remarks, an extended text       | 'remarks'   |
+| 'm_remarks'           | remarks, an extended text        | 'remarks'   |
 
 
 ### Table of Contents
