@@ -2,7 +2,7 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a Marriage as reported by an officiant to the County Registrar prior to 1867.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the CountyMarriage  table (CountyMarriages).  Each entry in this table contains the description of a spouse in a Marriage as reported by an officiant to the County Registrar prior to 1867.
 
 ## Fields
 This record presents the following fields:
@@ -13,7 +13,7 @@ This record presents the following fields:
 | 'm_volume'            | Ontario Archives microfilm reel number, an integer | 'volume'   |
 | 'm_reportno'          | report number which may end with 1/2     | 'reportno'   |
 | 'm_itemno'            | item number within the report, an integer | 'itemno'   |
-| 'm_role'              | role, 'B' or 'G'                 | 'role'   |
+| 'm_role'              | role of the spouse, 'B' or 'G'   | 'role'   |
 | 'm_givennames'        | given names, a string            | 'givennames'   |
 | 'm_surname'           | surname, a string                | 'surname'   |
 | 'm_surnamesoundex'    | surname SOUNDEX code             | 'surnamesoundex'   |
