@@ -22,7 +22,7 @@ This record presents the following fields:
 | 'm_birthplace'        | birth place, a string    | 'birthplace'   |
 | 'm_fathername'        | father's name, a string    | 'fathername'   |
 | 'm_mothername'        | mother's name, a string    | 'mothername'   |
-| 'm_date'              | date, a string, usually YYYY MMM DD          | 'date'   |
+| 'm_date'              | date, a string, usually dd MMM yyyy          | 'date'   |
 | 'm_licensetype'       | license type, 'L', 'B', 'D'   | 'licensetype'   |
 | 'm_witnessname'       | witness name, a string   | 'witnessname'   |
 | 'm_idir'              | link to family tree, and integer | 'idir'   |
