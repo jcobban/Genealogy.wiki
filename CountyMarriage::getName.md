@@ -14,7 +14,7 @@ For example:
                                                    'volume' => 36,
                                                    'reportno' => 109,
                                                    'itemno' => 3,
-                                                   'role' => G)));
+                                                   'role' => 'G')));
     print $marriage->getName() . "\n";
 ```
 when used with the sample application database displays:
