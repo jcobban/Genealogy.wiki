@@ -11,6 +11,21 @@ When invoked by `method='post'` it supports the following parameters:
 | 'clientid'     | the user name identifying the account to be updated.      |
 
 This script is only invoked by an administrator from the script [Users.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.php).
- 
+
+It outputs a response such as:
+
+```xml
+<confirmed>
+  <parms>
+    <clientid>something</clientid>
+  </parms>
+  <id>216</id>
+  <cmd>
+    UPDATE Users SET `auth`='blog,edit' WHERE username='something'
+  </cmd>
+</confirmed>
+```
+The tag with name 'id' represents the internal record number of the instance of class User which can be used to manipulate the HTML document.
+
 Next: [UserInfo.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.js)
 
