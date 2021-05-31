@@ -18,19 +18,20 @@ This record presents the following fields:
 | 'cellphone'       | mobile telephone number |          |
 | 'auth'            | authorizations          |          |
 | 'id'              | numeric internal id     |          |
-| 'options'         | options                 |          |
-| 'confirmid'       | temporary code used during authentication |   |
+| 'options'         | bit mask of User options                 |          |
+| 'confirmid'       | temporary code used during User authentication |   |
 | 'persistence'     | unique code generated for session persistence |  |
+| 'language'        | User's preferred language of communication using BCP 47 notation | 'lang' |
 
 
 ## Constants
 This class defines the following constants which control whether specific services are offered to this user:
 
-| constant                  | description          | value |
-| ------------------------- | -------------------- | ----- |
-| User::OPT_USEMAIL_ON      | user accepts emails  | 1 |
-| User::OPT_NOHELP_ON       | do not display popup help | 2 |
-| User::OPT_RESERVED        | reserved | 4 |
+| constant                  | description               | value |
+| ------------------------- | ------------------------- | ----- |
+| `User::OPT_USEMAIL_ON`    | user accepts emails       | 1 |
+| `User::OPT_NOHELP_ON`     | do not display popup help | 2 |
+| `User::OPT_RESERVED`      | reserved                  | 4 |
 
 ### Table of Contents
 * [new User($parms)](https://github.com/jcobban/Genealogy/wiki/new-User)
