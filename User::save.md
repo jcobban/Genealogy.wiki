@@ -6,7 +6,8 @@ This method updates the record contents in the database server.  If previously d
 
 | parameter | description |
 | --------- | ----------- |
-| $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<cmd>` tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<$xml>` tag. If the leading characters of the string contain spaces these are extracted and used as an indentation value before the tag and end-tag.  If there are any characters after a valid XML tag name these are extracted and presented only in the opening tag.   Otherwise no output is generated. |
+| $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<cmd>` tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<$xml>` tag. If the leading characters of the string contain spaces these are extracted and used as an indentation value before the tag and end-tag.  If there are any characters after a valid XML tag name these are extracted and presented only in the opening tag.   Otherwise no output is generated.
+Use of this parameter is deprecated.  Callers should omit the parameter and use `$user->getLastSqlCmd()` instead.  |
 
 For example if the text is to be displayed as part of a web page then you may set the parameter to `'p'` or `"   p class='cssclassname'"`.
 
