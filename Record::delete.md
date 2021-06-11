@@ -1,4 +1,4 @@
-# $record->delete($xml)
+# $record->delete)
 
 Up: [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record)
 
