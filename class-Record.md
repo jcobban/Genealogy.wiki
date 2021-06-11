@@ -55,16 +55,6 @@ This is a base class that implements common functionality used by all database r
 
 In the documentation of derived classes methods are only documented if the class-specific implementation exists and has significant behavior that differs from the base implementation.
 
-## Constants
-This class defines the following constants which are used in parameters to methods which modify records in the database.
-
-| constant                  | description                    | value  |
-| ------------------------- | ------------------------------ | ------ |
-| Record::XML               | generate output in XML syntax  | true   |
-| Record::JSON              | generate output in JSON syntax | 'json' |
-
-The methods [$record->postUpdate($output)](https://github.com/jcobban/Genealogy/wiki/Record::postUpdate), [$record->save($output)](https://github.com/jcobban/Genealogy/wiki/Record::save), and [$record->delete($output)](https://github.com/jcobban/Genealogy/wiki/Record::delete), which modify records in the database can, if requested, generate diagnostic information about the update.  By default they generate no output, but these parameters permit requesting either XML or JSON output.
-
 ## Table of Contents
 * [new Record($dbrow, $newTable)](https://github.com/jcobban/Genealogy/wiki/new-Record)
 * [$record->getInfo()](https://github.com/jcobban/Genealogy/wiki/Record::getInfo)
