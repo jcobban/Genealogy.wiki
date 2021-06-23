@@ -7,18 +7,18 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| Page              | description            | synonyms |
-| ----------------- | ---------------------- | -------- |
-| 'census'          | census identifier      | ''censusid' |
-| 'distid'          | district identifier    | 'did', 'district' |
-| 'sdid'            | subdistrict identifier | 'id', 'sd', 'subdistrict' |
-| 'div'             | division identifier    | 'division' |
-| 'sched'           | schedule               | 'schedule' |
-| 'pagenum'         | page number            | 'page' |
-| 'population'      | number of lines transcribed on this page  |  |
-| 'image'           | image URL              |  |
-| 'transcriber'     | transcriber's user name |  |
-| 'proofreader'     | proofreader's user name |  |
+| Page              | description             | synonyms    |
+| ----------------- | ----------------------- | ----------- |
+| 'census'          | census identifier       | ''censusid' |
+| 'distid'          | district identifier     | 'did', 'district' |
+| 'sdid'            | sub-district identifier | 'id', 'sd', 'subdistrict' |
+| 'div'             | division identifier     | 'division'  |
+| 'sched'           | schedule                | 'schedule'  |
+| 'pagenum'         | page number             | 'page'      |
+| 'population'      | Number of individuals recorded by the enumerator on this page.  If no image has been preserved for this page this is 0.  |  |
+| 'image'           | URL of page containing an image of the original page.  If not image has been preserved this is 'none'. |  |
+| 'transcriber'     | user name of transcriber |  |
+| 'proofreader'     | user name of proofreader |  |
 
 
 ### Table of Contents
