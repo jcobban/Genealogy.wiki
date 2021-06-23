@@ -6,7 +6,7 @@ This method returns an instance of `class CensusLine` if the specific line on th
 
 As with all constructors the constructor for `class CensusLine` must return an object of that class, or throw an exception.  This method provides a more graceful way to obtain an instance of `CensusLine` only if it corresponds to a row in the transcription table.
 
-Given that $page is an instance of class Page you can either:
+Given that `$page` is an instance of class Page you can either:
 
 ```php
     $line      = $page->getLine($linenum);
