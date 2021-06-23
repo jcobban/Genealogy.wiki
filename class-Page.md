@@ -16,7 +16,7 @@ This record presents the following fields:
 | 'sched'           | schedule                | 'schedule'  |
 | 'pagenum'         | page number             | 'page'      |
 | 'population'      | Number of individuals recorded by the enumerator on this page.  If no image has been preserved for this page this is 0.  |  |
-| 'image'           | URL of page containing an image of the original page.  If not image has been preserved this is 'none'. |  |
+| 'image'           | URL of page containing an image of the original page.  If no image has been preserved this is 'none'. |  |
 | 'transcriber'     | user name of transcriber |  |
 | 'proofreader'     | user name of proofreader |  |
 
