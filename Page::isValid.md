@@ -20,5 +20,4 @@ or
         $msg   = "$pagenum is not valid. " . $page->getErrors();
 ```
 
-Next: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
-
+Next: [$page->save()](https://github.com/jcobban/Genealogy/wiki/Page::save)
