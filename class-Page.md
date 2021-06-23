@@ -25,5 +25,6 @@ This record presents the following fields:
 * [new Page($parms)](https://github.com/jcobban/Genealogy/wiki/new-Page)
 * [$page->getLine($linenum)](https://github.com/jcobban/Genealogy/wiki/Page::getLine)
 * [$page->isValid()](https://github.com/jcobban/Genealogy/wiki/Page::isValid)
+* [$page->save()](https://github.com/jcobban/Genealogy/wiki/Page::save)
 
 Next: [class PageSet](https://github.com/jcobban/Genealogy/wiki/class-PageSet)
