@@ -2,7 +2,7 @@
 
 Up: [class Page](https://github.com/jcobban/Genealogy/wiki/class-Page)
 
-This method returns an instance of `[class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine)` if the specific line on the page has been transcribed.  Otherwise it returns null.
+This method returns an instance of [`class CensusLine`](https://github.com/jcobban/Genealogy/wiki/class-CensusLine) if the specific line on the page has been transcribed.  Otherwise it returns null.
 
 As with all constructors the constructor for `class CensusLine` must return an object of that class, or throw an exception.  This method provides a more graceful way to obtain an instance of `CensusLine` only if it corresponds to a row in the transcription table.
 
