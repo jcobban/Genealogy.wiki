@@ -15,6 +15,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 * [$template->updateTag($elementid, $modifier)](https://github.com/jcobban/Genealogy/wiki/Template::updateTag)
 * [$template->getDocument()](https://github.com/jcobban/Genealogy/wiki/Template::getDocument)
 * [$template->compile()](https://github.com/jcobban/Genealogy/wiki/Template::compile)
+* [$template->display()](https://github.com/jcobban/Genealogy/wiki/Template::display)
 * [$template->displayBegin()](https://github.com/jcobban/Genealogy/wiki/Template::displayBegin)
 * [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/Template::displayEnd)
 * [$template->getRawTemplate()](https://github.com/jcobban/Genealogy/wiki/Template::getRawTemplate)
