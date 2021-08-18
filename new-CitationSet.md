@@ -17,23 +17,24 @@ $parms may be:
 
 The field names that may be specified in the associative array format include:
 
-| field name | description | synonyms |
-| ----------- | ----------- | -------- |
-| 'idsr'                 | numeric identifier of [Source](https://github.com/jcobban/Genealogy/wiki/class-Source)               |           |
-| 'idime'                | numeric identifier of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) describing the fact or event documented by this Citation | 'idir', 'idmr', 'ider', 'idcr', 'idnx'|
-| 'type'                 | type                    |           |
-| 'srcdetail'            | identify the location in the Master Source  | 'detail'  |
-| 'srcdettext'           | text from the source    | 'dettext' |
-| 'srcdetnote'           | commentary on the source | 'detnote' |
-| 'enteredsd'            | entered date yyyymmdd   |           |
-| 'enteredd'             | entered date internal   |           |
-| 'filingref'            | filing ref              |           |
-| 'order'                | order                   |           |
-| 'content'              | content                 |           |
-| 'limit'                | maximum number of entries to return |
-| 'offset'               | offset for retrieving part of the response set |
-| 'orderby'              | value of the ORDER BY clause to override the default from `class Citation` |
-| 'groupby'              | value of the GROUP BY clause |
+| field name     | description | synonyms |
+| -------------- | ----------- | -------- |
+| 'idsr'         | numeric identifier of [Source](https://github.com/jcobban/Genealogy/wiki/class-Source)               |           |
+| 'idime'        | numeric identifier of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) describing the fact or event documented by this Citation | 'idir', 'idmr', 'ider', 'idcr', 'idnx'|
+| 'type'         | This identifies which record type and which fields in that record contain the fact or event documented by this citation.  If the parameter 'idet' is supplied then this is ignored and forced to `Citation::EVENT_TYPE`. | |   
+| 'idet'         | This is a field that is actually in the instance of [Event](https://github.com/jcobban/Genealogy/wiki/class-Event) which is identified by the `'idime'` field of the `Citation`.  If this is set then 'type' is forced to `Citation::EVENT_TYPE` and the query is issued against `'tblSX LEFT JOIN tblER'` | |
+| 'srcdetail'    | identify the specific page or other identification within the Master Source  | 'detail'  |
+| 'srcdettext'   | text from the source    | 'dettext' |
+| 'srcdetnote'   | commentary on the source | 'detnote' |
+| 'enteredsd'    | entered date yyyymmdd   |           |
+| 'enteredd'     | entered date internal representation  |           |
+| 'filingref'    | filing ref              |           |
+| 'order'        | sort order of citations to an event                  |           |
+| 'content'      | content                 |           |
+| 'limit'        | maximum number of entries to return |
+| 'offset'       | offset for retrieving part of the response set |
+| 'orderby'      | value of the ORDER BY clause to override the default from `class Citation` |
+| 'groupby'      | value of the GROUP BY clause |
 
 For example:
 
