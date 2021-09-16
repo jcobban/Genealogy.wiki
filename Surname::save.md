@@ -6,11 +6,11 @@ This method updates the record contents in the database server.  If previously d
 
 | parameter | description |
 | --------- | ----------- |
-| $xml      | If the value is `boolean true` then a representation of the SQL command issued to update the database is printed on the output enclosed in an XML `<cmd>` tag.  If the value is a string then the representation of the SQL command issued to update the database is printed on the output enclosed in an XML ``<$xml>`` tag.  If the leading characters of the string contain spaces these are extracted and used as an indentation value before the tag and end-tag.  If there are any characters after a valid XML tag name these are extracted and presented only in the opening tag.  Otherwise no output is generated. |
+| $xml      | Deprecated parameter to control diagnostic output written into the output. |
 
-For example if the text is to be displayed as part of a web page then you may set the parameter to `'p'` or `"   p class='cssclassname'"`.
+Where existing code invokes this method with a parameter other than `false` change the parameter to `false` and call either [$surname->toXml](https://github.com/jcobban/Genealogy/wiki/Record::toXml) or [$surname->toJson](https://github.com/jcobban/Genealogy/wiki/Record::toJson).
 
-The method returns boolean `false` if the method was unable to update the database,    1 if the method updated the database record, or 0 if the database did not need to be updated because there were no changes to the record.	
+The method returns boolean `false` if the method was unable to update the database, 1 if the method updated the database record, or 0 if the database did not need to be updated because there were no changes to the record.	
 
 The method throws an `Exception` if user is not authorized to update the database.
 
