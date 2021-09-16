@@ -19,7 +19,10 @@ This record presents the following fields:
 The records in this table are managed by the [Surname Page](https://www.jamescobban.net/FamilyTree/Names.php).
 ### Table of Contents
 * [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
+* [$surname->getIdnr()](https://github.com/jcobban/Genealogy/wiki/Surname::getIdnr)
 * [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
+* [$surname->getSurname()](https://github.com/jcobban/Genealogy/wiki/Surname::getSurname)
+* [$surname->getCount()](https://github.com/jcobban/Genealogy/wiki/Surname::getCount)
 * [$surname->save($xml)](https://github.com/jcobban/Genealogy/wiki/Surname::save)
 
 Next: [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
