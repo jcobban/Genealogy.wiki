@@ -10,7 +10,7 @@ This record presents the following fields:
 
 | Surname           | description   | synonyms |
 | ----------------- | ------------- | -------- |
-| 'idnr'            | unique numeric key, deprecated |   |
+| 'idnr'            | unique numeric key, *deprecated* |   |
 | 'surname'         | surname, unique key            |   |
 | 'soundslike'      | SOUNDEX code                   |   |
 | 'pattern'         | regular expression pattern     |   |
