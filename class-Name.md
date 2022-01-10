@@ -19,11 +19,11 @@ This record presents the following fields:
 | 'prefix'              | text which appears before name |   |
 | 'title'               | text which appears after name | 'suffix'  |
 | 'userref'             | user defined reference |   |
-| '\`order\`'             | `Name::PRIMARY` or `Name::MARRIED` or integer -1, 0, or positive.  The fieldname must be enclosed in backticks to prevent conflict with the `ORDER BY` clause.  This is also one reason why a more intuitive synonym is defined. | 'type'  |
+| 'type'                | `Name::PRIMARY` or `Name::MARRIED` or integer -1, 0, or positive.  In the original implementation this field was called 'order' but this conflicts with an SQL reserved word.  To support application code which references this field under its original name a synonym is provided. | 'order'  |
 | 'marriednamecreatedby'| married name created by: 0  = not a married name, 1  = rule generated married name, 2  = user created married name	 | 'createdby'  |
-| 'birthsd'             | not used by this implementation  |   |
+| 'birthsd'             | not used by this implementation because it violates 3rd Normal Form. |   |
 | 'preferredaka'        | 1 if this is the preferred "also known as" name. |   |
-| 'akanote'             | notes                 | 'namenote', 'notes'  |
+| 'akanote'             | extended textual notes about the name                 | 'namenote', 'notes'  |
 | 'idmr'                | the unique numeric key of the associated instance of [Family](https://github.com/jcobban/Genealogy/wiki/class-Family) .  The synonym is provided for backwards compatibility with [Legacy Family Tree](https://legacyfamilytree.com/). | 'marriednamemaridid'  |
 | 'treename'            | tree name to permit implementing alternate views of the family tree for independent research projects.  |   |
 
