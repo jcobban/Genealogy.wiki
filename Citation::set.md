@@ -14,4 +14,16 @@ This method alters the current value of the field identified by the field name p
      $citation[$field]   = $newvalue;              // synonym except old value is discarded
 ```
 
+| other set method | equivalent | notes |
+| ---------------- | ---------- | ----- |
+| $cit->setIdsr($value) | $cit->set{'idsr', $value) | |
+| $cit->setIdime($value) | $cit->set{'idime', $value) | |
+| $cit->setCitType($value) | $cit->set{'type', $value) | |
+| $cit->setPage($value) | $cit->set{'srcdetail', $value) | |
+| $cit->setDetailText($value) | $cit->set{'srcdettext', $value) | |
+| $cit->setDetNote($value) | $cit->set{'srcdetnote', $value) | |
+| $cit->setOrder($value) | $cit->set{'order', $value) | |
+| $cit->setSurety($value) | $cit->set{'srcsurety', $value) | fails if value is out of range |
+
+
 Next: [$citation->toHTML()](https://github.com/jcobban/Genealogy/wiki/Citation::toHTML)
