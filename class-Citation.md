@@ -8,11 +8,11 @@ This record presents the following fields:
 
 | field name             | description                               | synonyms      |
 | ---------------------- | ----------------------------------------- | ------------- |
-| 'idsx'                 | numeric identifier of this Citation       |               |
-| 'idsr'                 | numeric identifier of [Source](https://github.com/jcobban/Genealogy/wiki/class-Source) |           |
-| 'idime'                | numeric identifier of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) describing the fact or event documented by this Citation | 'idir', 'idmr', 'ider', 'idcr', 'idnx'|
+| 'idsx'                 | unique numeric identifier of this Citation |               |
+| 'idsr'                 | unique numeric identifier of instance of [Source](https://github.com/jcobban/Genealogy/wiki/class-Source) |           |
+| 'idime'                | unique numeric identifier of instance of [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) describing the fact or event documented by this Citation | 'idir', 'idmr', 'ider', 'idcr', 'idnx'|
 | 'type'                 | type.  See the STYPE constants below.     |               |
-| 'srcdetail'            | citation reference, e.g. page number text | 'detail'      |
+| 'srcdetail'            | citation reference, for example page number text | 'detail'      |
 | 'srcprintdetail'       | if 1 print `srcdetail`                    | 'printdetail' |
 | 'srcdettext'           | text from the original document           | 'dettext'     |
 | 'srcprinttext'         | if 1 print `srcdettext`                   | 'printtext'   |
