@@ -6,7 +6,7 @@ This gets the current value of the identified field.  It has one parameter:
 
 | parameter | description |
 | --------- | ----------- |
-| $field    | The field name is case insensitive and may be a synonym defined by the Citation to facilitate readability.  The field name may also be a temporary field defined by assigning a value to it in the [$citation->set](https://github.com/jcobban/Genealogy/wiki/Citation::set). This method creates a trace entry if the field name does not correspond to any field in the record and debugging is enabled. |
+| $field    | The field name is case insensitive and may be a synonym defined by the [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) to facilitate readability.  The field name may also be a temporary field defined by assigning a value to it by the method [$citation->set](https://github.com/jcobban/Genealogy/wiki/Citation::set). This method creates a trace entry if the field name does not correspond to any field in the record and debugging is enabled. |
 
 It overloads the base implementation as described by the [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation) description.
 
