@@ -3,7 +3,7 @@ Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
 The dynamic functionality of the page is implemented in the file “pageName.js” in the same directory folder as the PHP script.
 
-There is a library of utility functions used to present a common appearance implemented in [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js) for older code which does not support ES2015 and in [/jscripts6/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts6/util.js) for code which has been rewritten to exploit the new capabilities of ES2015.
+There is a library of utility functions used to present a common appearance implemented in [/jscripts/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/util.js) for older code which does not support ES2015 and in [/jscripts6/util.js](https://github.com/jcobban/Genealogy/blob/master/jscripts6/util.js) for code which has been rewritten to exploit the new capabilities of ES2015, particularly import and export control.
 
 This file includes:
 
