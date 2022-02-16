@@ -24,34 +24,57 @@ In order that all of the pages on the Genealogy site have a similar appearance t
 ```php
     $lang                       = 'en';     // default non-country-specific English
 
+// if invoked by method=get process the parameters
+if (isset($_GET) && count($_GET) > 0)
+{                       // invoked by URL
+    $parmsText              = "<p class='label'>\$_GET</p>\n" .
+                               "<table class='summary'>\n" .
+                                  "<tr><th class='colhead'>key</th>" .
+                                    "<th class='colhead'>value</th></tr>\n";
     foreach($_GET as $key => $value)
     {			    // loop through all parameters
+        $safevalue          = htmlspecialchars($value);
+        $parmsText          .= "<tr><th class='detlabel'>$key</th>" .
+                                "<td class='white left'>" .
+                                "$safevalue</td></tr>\n"; 
+
         switch(strtolower($key))
-        {		    // act on specific parameters
+        {		// act on specific parameters
             case 'lang':
     	    {
     		$lang	= FtTemplate::validateLang($value);
     	        break;
-    	    }               // language
+    	    }           // language
             // check other parameters ... 
-        }		    // act on specific parameters
-    }			    // loop through all parameters
+        }		// act on specific parameters
+    }			// loop through all parameters
+    if ($debug)
+        $warn               .= $parmsText . "</table>\n";
+}                       // invoked by URL
 ```
 Collecting the parameters in this way provides a number of advantages over referencing the elements of `$_GET` or `$_POST` directly.  For example this method ignores the case of the attribute identifier.
 
 Note that it is not desirable to issue error messages in this loop because the language of communication has not yet been identified and the language-specific text of any such messages should be defined in the language specific template for the application.  Instead if the value of the parameter is validated in this loop it should only set an indicator which will cause a message to be displayed in the requested language once the template has been loaded.  For example:
 ```php
-   case 'byear':
-   {           // Birth Year
-       if (ctype_digit($value) &&
-           $value >= 1750 && $value < 2100)
-       {
-           $parms[$fieldLc]        = $value;
-       }
-       else
-           $byeartext          = htmlspecialchars($value);
-       break;
-   }           // Birth Year
+    $byeartext                  = null;
+
+    foreach($_GET as $key => $value)
+    {			// loop through all parameters
+        $safevalue          = htmlspecialchars($value);
+        switch(strtolower($key))
+        {		// act on specific parameters
+            case 'byear':
+            {               // Birth Year
+                if (ctype_digit($value) &&
+                    $value >= 1750 && $value < 2100)
+                    $byear              = $value;
+                else
+                    $byeartext          = $safevalue;
+                break;
+            }               // Birth Year
+        }		// act on specific parameters
+    }			// loop through all parameters
+
 ...
 $template   = new FtTemplate($file);
 ...
