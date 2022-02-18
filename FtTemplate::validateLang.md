@@ -26,6 +26,6 @@ if ($langObj->isExisting())
 {                          // $lang is a valid ISO 639 language code
     ....
 ```
-to determine whether the returned value is defined by ISO 639-1.
+to determine whether the returned value is defined by ISO 639-1.  See [new Language](https://github.com/jcobban/Genealogy/wiki/new-Language).
 
 Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
