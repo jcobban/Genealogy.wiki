@@ -24,6 +24,8 @@ The last example demonstrates that the method only validates the **syntax** of t
 $langObj        = new Language(array('code'  => $lang));
 if ($langObj->isExisting())
 {                          // $lang is a valid ISO 639 language code
+    $langName       = $langObj->getName();        // name of the language in English
+    $langCountry    = $langObj->getCountry();     // null if $lang does not include a country code
     ....
 ```
 to determine whether the returned value is defined by ISO 639-1.  See [new Language](https://github.com/jcobban/Genealogy/wiki/new-Language).
