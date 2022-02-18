@@ -31,7 +31,7 @@ This class defines the following common substitutions:
 * [$template->displayEnd()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::displayEnd)
 * [$template‑>getTranslate()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::getTranslate)
 * [$template‑>getFormatter()](https://github.com/jcobban/Genealogy/wiki/FtTemplate::getFormatter)
-* [FtTemplate::validateLang($value)](https://github.com/jcobban/Genealogy/wiki/FtTemplate::validateLang)
+* [FtTemplate::validateLang($value[,$langtext])](https://github.com/jcobban/Genealogy/wiki/FtTemplate::validateLang)
 
 Next: [class \Templating\TemplateTag](https://github.com/jcobban/Genealogy/wiki/class-TemplateTag)
 
