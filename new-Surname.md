@@ -15,4 +15,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$surname->getIdnr()](https://github.com/jcobban/Genealogy/wiki/Surname::getIdnr)
+Next: [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
