@@ -12,12 +12,14 @@ This record presents the following fields:
 | ----------------- | -------------------------------- | -------- |
 | 'idnr'            | unique numeric key.  This is no longer used because it would permit multiple records with the same surname value to be created. |   |
 | 'surname'         | surname, unique key              |   |
-| 'soundslike'      | SOUNDEX code                     |   |
-| 'pattern'         | regular expression pattern       |   |
-| 'notes'           | rich text notes                  |   |
+| 'soundslike'      | SOUNDEX code used if client specifically requests a search by SOUNDEX |   |
+| 'pattern'         | regular expression pattern used for default search.  If this is empty the default search is for exact match ignoring case.      |   |
+| 'notes'           | Rich text notes about the surname.                 |   |
 
 The records in this table are managed by the [Surname Page](https://www.jamescobban.net/FamilyTree/Names.php).
+
 ### Table of Contents
+
 * [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
 * [$surname->getName()](https://github.com/jcobban/Genealogy/wiki/Surname::getName)
 * [$surname->getSurname()](https://github.com/jcobban/Genealogy/wiki/Surname::getSurname)
