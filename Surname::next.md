@@ -12,5 +12,6 @@ This method returns the next sequential instance of `class Surname` in alphabeti
   $next              = $zzzz->next();
   print $next->getName();     // on sample database displays ""
 ```
+It is equivalent to `new Surname(array('surname' => '>' . $surname['surname']));`
 
 Next: [$surname->save($xml)](https://github.com/jcobban/Genealogy/wiki/Surname::save)
