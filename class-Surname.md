@@ -26,5 +26,7 @@ The records in this table are managed by the [Surname Page](https://www.jamescob
 * [$surname->getCount()](https://github.com/jcobban/Genealogy/wiki/Surname::getCount)
 * [$surname->next()](https://github.com/jcobban/Genealogy/wiki/Surname::next)
 * [$surname->save($xml)](https://github.com/jcobban/Genealogy/wiki/Surname::save)
+* [Surname::getInitials($options)](https://github.com/jcobban/Genealogy/wiki/Surname::getInitials)
+
 
 Next: [new Surname($parms)](https://github.com/jcobban/Genealogy/wiki/new-Surname)
