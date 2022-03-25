@@ -4,6 +4,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 ### Table of Contents
 * [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
 * [Location::getLocation($idlr)](https://github.com/jcobban/Genealogy/wiki/Location::getLocation)
+* [$location->getIdlr()](https://github.com/jcobban/Genealogy/wiki/Location::getIdlr)
 * [$location->getName()](https://github.com/jcobban/Genealogy/wiki/Location::getName)
 * [$location->setName($newName)](https://github.com/jcobban/Genealogy/wiki/Location::setName)
 * [$location->getNotes()](https://github.com/jcobban/Genealogy/wiki/Location::getNotes)
