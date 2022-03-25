@@ -9,7 +9,7 @@ This record presents the following fields:
 
 | Temple           | description   | synonyms |
 | ---------------- | ------------- | -------- |
-| 'idtr'           | unique numeric key.  This is deprecated.|   |
+| 'idtr'           | unique numeric key.  This should be unnecessary because the `'code'` field is an alternate unique record identified.  However those events which take place at a Temple use this key to parallel the use of the unique numeric key of the [Location](https://github.com/jcobban/Genealogy/wiki/class-Location) and [Address](https://github.com/jcobban/Genealogy/wiki/class-Address). |   |
 | 'code'           | unique 6 character code       |   |
 | 'code2'          | 2 character code for some records       |   |
 | 'temple'         | name of the LDS temple       | 'name'  |
