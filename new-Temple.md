@@ -18,4 +18,4 @@ $parms may be:
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
-Next: [$temple->getName()](https://github.com/jcobban/Genealogy/wiki/Temple::getName)
+Next: [$temple->getIdtr()](https://github.com/jcobban/Genealogy/wiki/Temple::getIdtr)
