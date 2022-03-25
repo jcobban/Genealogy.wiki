@@ -20,6 +20,7 @@ The records in this table are managed by the [LDS Temples page](https://github.c
 
 ### Table of Contents
 * [new Temple($parms)](https://github.com/jcobban/Genealogy/wiki/new-Temple)
+* [$temple->getIdtr()](https://github.com/jcobban/Genealogy/wiki/Temple::getIdtr)
 * [$temple->getName()](https://github.com/jcobban/Genealogy/wiki/Temple::getName)
 * [$temple->getNotes()](https://github.com/jcobban/Genealogy/wiki/Temple::getNotes)
 * [$temple->getZoom()](https://github.com/jcobban/Genealogy/wiki/Temple::getZoom)
