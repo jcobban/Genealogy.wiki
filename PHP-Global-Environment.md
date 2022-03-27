@@ -26,7 +26,7 @@ Defines a set of global functions in the namespace Genealogy which provide commo
 * [showTrace](https://github.com/jcobban/Genealogy/wiki/common-showTrace)
 
 
-7. Defines the `function canUser` which takes the desired function to perform as a string parameter and returns true if the current user can perform the function.  This searches the string value of the field 'auth' for the currently signed on user for a match on the requested token. This always returns true for an administrator, that is a user who has `$user‑>get('auth') == 'yes'`.  It returns false for casual visitors.
+
 10. Defines the `function htmlHeader` which emits the initial portion of a web page in the case where the script does not yet support the use of Templates including the document type comment, the &lt;html&gt; tag, and the &lt;head&gt; section of the page.  This function takes three parameters:  the first is the title of the page.  The second is an optional array containing the paths to the Javascript files used by this script.  The third parameter is set to true if the current page requires the inclusion of its own CSS style sheet.  This function is scheduled to be removed once the entire system has migrated to the use of templates.  The implementation uses the standard page template to lay out the page.  
 
 
