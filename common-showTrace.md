@@ -1,0 +1,1 @@
+If `$warn` is not empty the `function ShowTrace` encloses the value of `$warn` in an HTML `<div class='warning'>` which causes the text of the messages to appear in dark yellow by default.  It then clears `$warn`.  This function may be called multiple times within a single script.
