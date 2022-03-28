@@ -5,7 +5,7 @@ Up: [PHP Global Environment](https://github.com/jcobban/Genealogy/wiki/PHP-Globa
 This function is used by scripts which generate eXtended Markup Language (XML) documents to convert a PHP array or object to an XML document.  It takes the following parameters:
 
 | parameter | purpose |
-+ --------- + ------- +
+| --------- | ------- |
 | $array    | a PHP array or object which defines the meaning of the XML document to be returned |
 | $options  | an optional associative array of options customizing the output |
 
@@ -14,7 +14,7 @@ and returns a string containing an XML document.
 If specified the $options may contain the following settings:
 
 | name      | contents |
-+ --------- + ------- +
+| --------- | ------- |
 | 'nodename' | A string providing the name of the XML tag enclosing the response |
 | 'indent'   | A string, usually of spaces, that is used in front of the opening and closing tags of the result.  The contents of the tag are further indented by four spaces. If 'indent' is omitted or is set to the empty string then the method uses the PHP `header` function to identify the document as XML and includes the XML format declaration at the front of the returned string.  |
 
