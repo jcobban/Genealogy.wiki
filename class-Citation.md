@@ -79,6 +79,7 @@ documents:
 | Citation::STYPE_MAREND		| Marriage ended           | 24 | Family |
 | Citation::STYPE_EVENT		        | Individual Event         | 30 | [Event](https://github.com/jcobban/Genealogy/wiki/class-Event) |
 | Citation::STYPE_MAREVENT	        | Marriage Event           | 31 | Event |
+| Citation::STYPE_CHILDEVENT	        | Marriage Event           | 32 | Event |
 | Citation::STYPE_TODO		        | To-Do                    | 40 | [ToDo](https://github.com/jcobban/Genealogy/wiki/class-ToDo) |
 |                                       | Confidence levels        |    |
 | Citation::SURETY_CONVINCING		| Convincing Evidence      |  4 |
