@@ -25,6 +25,25 @@ Special identifiers that may be used in the second parameter are:
 | `'"order"'`   | to reference a field with the name "order" |
 | integer     | the parameter value is an associative array of `'fieldname' => value` pairs which are combined by operator OR |
 
+How the database search is performed depends upon the data type of the field in the database.
+
+If the database field is a string then the value is interpreted as a regular expression pattern.  For example:
+
+| value    |  Interpretation   |
+| -------- | ----------------- |
+| 'text'   | matches any string that contains 'text' |
+| '^text'  | matches any string that starts with 'text' |
+| 'text$'  | matches any string that ends with 'text' |
+| '^text$' | matches the string 'text' |
+| 'LIKE text' | matches using the SQL `LIKE` command there '_' matches any single character and '%' matches multiple characters. |
+| '!text'  | matches any string that is not equal to 'text' |
+| 'length=nn' | matches any string whose length matches the length specified with decimal digits |
+| 'length>nn' | matches any string whose length is greater than the length specified with decimal digits |
+| `County` | matches the identifying code for the instance of `class County` |
+| `Township` | matches the identifying code for the instance of `class Township` |
+| `Record` | matches the `$record->get('name')` |
+| `array`  | matches any of the string values in the array |
+
 If an unrecoverable problem occurs in this constructor, the constructor throws an Exception but the only situations where this would happen indicate a logic error in the application, for example a failure to establish a connection to the database server or a bug in creating the SQL statement.  Most errors are reported by adding text onto the warnings report displayed by calling the global function `showtrace()`, or including the insertion point `$TRACE` in a template, and ignoring the invalid parameter.
 
 Examples:
