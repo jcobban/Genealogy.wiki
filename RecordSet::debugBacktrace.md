@@ -10,5 +10,5 @@ This protected method returns a string which reports on the sequence of function
 
 The return value is a string which characters that have a special meaning to HTML or XML replaced so the value can be displayed to the user.
 
-Next: [$record->log($cmd, $parms)](https://github.com/jcobban/Genealogy/wiki/Record::log)
+Next: [$recordSet->push($index, $record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::push)
 
