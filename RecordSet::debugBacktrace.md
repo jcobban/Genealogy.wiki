@@ -8,7 +8,7 @@ This protected method returns a string which reports on the sequence of function
 | --------- | -------- |
 | depth     | the maximum depth of the call back trace.  If omitted 5 call backs are analysed. |
 
-The return value is a string which characters that have a special meaning to HTML or XML replaced so the value can be displayed to the user.
+The return value is a string in which characters that have a special meaning to HTML or XML replaced so the value can be displayed to the user.
 
 Next: [$recordSet->push($index, $record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::push)
 
