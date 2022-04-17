@@ -19,4 +19,4 @@ sql='DELETE FROM Countries WHERE LEFT(name, 1)='B''
 ```
 Use of this method is preferred to passing `boolean true` as a parameter to the delete and update methods, and is required if output in JSON format is required.
 
-Next: [$recordSet->push($index, $record)](https://github.com/jcobban/Genealogy/wiki/RecordSet::push)
+Next: [$recordSet->debugBacktrace($depth)](https://github.com/jcobban/Genealogy/wiki/RecordSet::debugBacktrace)
