@@ -53,4 +53,4 @@ $set     = new UserSet(array('table' => 'Persons', 'recordid' => 12345));
 
 The constructor adds error messages to `$userset->msg` if it is unable to complete due to bad parameters.
 
-Next: [$userSet->getMail()](https://github.com/jcobban/Genealogy/wiki/UserSet::getMaillist)
+Next: [$userSet->getMaillist()](https://github.com/jcobban/Genealogy/wiki/UserSet::getMaillist)
