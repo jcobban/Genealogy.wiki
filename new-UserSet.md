@@ -49,6 +49,9 @@ $set     = new UserSet(array('options' => 1));
 $set     = new UserSet(array('auth' => 'all'));
 // get all users who can update a specific record
 $set     = new UserSet(array('table' => 'Persons', 'recordid' => 12345));
+// get all users whose e-mail address is from gmail.com
+$set     = new UserSet(array('email' => '@gmail.com'));
+
 ```
 
 The constructor adds error messages to `$userset->msg` if it is unable to complete due to bad parameters.
