@@ -1,7 +1,7 @@
 
 Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Pictures table (`'Pictures'` or `'tblBR'`).  Each entry in this table represents a picture/video/sound record in a genealogical database.
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Pictures table (`'Pictures'` or `'tblBR'`).  Each entry in this table represents a picture/video/sound record in a genealogical database.  This class also manages the supporting picture library table (`'tblBP'`).
 
 ## Fields
 This record presents the following fields:
@@ -35,30 +35,30 @@ This class defines the following constants which indicate the table containing t
 
 | constant                  | description            | value |
 | ------------------------- | ---------------------- | ----- |
-| Picture::IDTYPEPerson    | Individual       tblIR.IDIR | 1 |
-| Picture::IDTYPEBirth     | Birth            tblIR.IDIR | 2 |
-| Picture::IDTYPEChris     | Christening      tblIR.IDIR | 3 |
-| Picture::IDTYPEDeath     | Death            tblIR.IDIR | 4 |
-| Picture::IDTYPEBuried    | Burial           tblIR.IDIR | 5 |
-| Picture::IDTYPEMar       | Marriage         tblMR.IDMR | 6 |
-| Picture::IDTYPEEvent     | Events           tblER.IDER | 7 |
-| Picture::IDTYPESrcMaster | Master Sources   tblSR.IDSR | 8 |
-| Picture::IDTYPESrcDetail | Source Detail    tblSX.IDSX | 9 |
-| Picture::IDTYPEToDo      | To Do            tblTD.IDTD | 10 |
-| Picture::IDTYPEAddress   | Address          tblAR.IDAR | 11 |
-| Picture::IDTYPELocation  | Location         tblLR.IDLR | 12 |
-| Picture::IDTYPETemple    | Temple           tblTR.IDTR | 13 |
-| Picture::IDTYPEMAX       | maximum value          | 13 |	
+| Picture::IDTYPEPerson    | Individual       tblIR.IDIR | 0 |
+| Picture::IDTYPEBirth     | Birth            tblIR.IDIR | 1 |
+| Picture::IDTYPEChris     | Christening      tblIR.IDIR | 2 |
+| Picture::IDTYPEDeath     | Death            tblIR.IDIR | 3 |
+| Picture::IDTYPEBuried    | Burial           tblIR.IDIR | 4 |
+| Picture::IDTYPEMar       | Marriage         tblMR.IDMR | 20 |
+| Picture::IDTYPEEvent     | Events           tblER.IDER | 30 |
+| Picture::IDTYPESrcMaster | Master Sources   tblSR.IDSR | 40 |
+| Picture::IDTYPESrcDetail | Source Detail    tblSX.IDSX | 41 |
+| Picture::IDTYPEToDo      | To Do            tblTD.IDTD | 50 |
+| Picture::IDTYPEAddress   | Address          tblAR.IDAR | 70 |
+| Picture::IDTYPELocation  | Location         tblLR.IDLR | 71 |
+| Picture::IDTYPETemple    | Temple           tblTR.IDTR | 72 |
+| Picture::IDTYPEMAX       | maximum value          | 72 |	
 
 This class defines the following constants which indicate the type of picture represented by this instance of `Picture`:
 
 | constant                  | description            | value |
 | ------------------------- | ---------------------- | ----- |
-| Picture::PIC_TYPE_PICTURE| image file | 1 |
-| Picture::PIC_TYPE_SOUND  | sound file | 2 |
-| Picture::PIC_TYPE_VIDEO  | video file | 3 |
-| Picture::PIC_TYPE_OTHER  | other file   | 4 |
-| Picture::PIC_TYPE_MAX    | maximum value   | 4 |
+| Picture::PIC_TYPE_PICTURE | image file             | 0 |
+| Picture::PIC_TYPE_SOUND   | sound file             | 1 |
+| Picture::PIC_TYPE_VIDEO   | video file             | 2 |
+| Picture::PIC_TYPE_OTHER   | other file             | 3 |
+| Picture::PIC_TYPE_MAX     | maximum value          | 3 |
 
 ### Table of Contents
 * [new Picture($parms)](http://github.com/jcobban/Genealogy/wiki/new-Picture)
