@@ -61,7 +61,7 @@ This class defines the following constants which indicate the type of picture re
 | Picture::PIC_TYPE_MAX    | maximum value   | 4 |
 
 ### Table of Contents
-* [new Picture($parms)](http:s://github.com/jcobban/Genealogy/wiki/new-Picture)
+* [new Picture($parms)](http://github.com/jcobban/Genealogy/wiki/new-Picture)
 * [$picture->getName()](https://github.com/jcobban/Genealogy/wiki/Picture::getName)
 * [$picture->getURL()](https://github.com/jcobban/Genealogy/wiki/Picture::getURL)
 * [$picture->getSoundURL()](https://github.com/jcobban/Genealogy/wiki/Picture::getSoundURL)
