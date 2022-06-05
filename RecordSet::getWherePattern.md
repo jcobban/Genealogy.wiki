@@ -22,7 +22,7 @@ Note the "as if performed using the MySQL REGEXP operator".  Since support for c
 * `getWherePattern('fldname', 'value')` generates "``LOCATE('value',`fldname`)>0``", that is a match if 'value' appears anywhere in the value of fldname, if none of the preceding conditions apply.
 
 
-Also note that most SQL implementations use the original specification of [regular expressions as defined by POSIX](https://www.regular-expressions.info/posix.html), not the [PERL-compatible regular expressions](https://www.pcre.org/) implemented by most programming languages.
+Also note that some SQL implementations, for example MySQL prior to 8.0.4, use the original specification of [regular expressions as defined by POSIX](https://www.regular-expressions.info/posix.html), not the [PERL-compatible regular expressions](https://www.pcre.org/) implemented by most programming languages including PHP and EcmaScript/JavaScript.
 
 This returns a string containing a fragment of an SQL expression that can be substituted into a MySQL WHERE clause
 
