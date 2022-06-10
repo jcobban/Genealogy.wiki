@@ -11,6 +11,7 @@ Up: [PHP Programming Guide](https://github.com/jcobban/Genealogy/wiki/PHP-Progra
 * [$template->fileExists()](https://github.com/jcobban/Genealogy/wiki/Template::fileExists)
 * [$template->includeSub($filename, $submarker, $after)](https://github.com/jcobban/Genealogy/wiki/Template::includeSub)
 * [$template->set($marker, $value, $doSubs)](https://github.com/jcobban/Genealogy/wiki/Template::set)
+* [$template->get($marker)](https://github.com/jcobban/Genealogy/wiki/Template::get)
 * [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
 * [$template->updateTag($elementid, $modifier)](https://github.com/jcobban/Genealogy/wiki/Template::updateTag)
 * [$template->getDocument()](https://github.com/jcobban/Genealogy/wiki/Template::getDocument)
