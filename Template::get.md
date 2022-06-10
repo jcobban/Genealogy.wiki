@@ -2,7 +2,7 @@
 
 Up: [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template)
 
-This retrieves the text that is to be substituted for the specified marker.   The case of the label in the insertion point must match the case of the parameter to method set. 
+This retrieves the text that is to be substituted for the specified marker.   The case of the label in the insertion point must match the case of the parameter to method set. If no value has been set for the specified marker this method returns null.
 
 This method has one parameter:
 
