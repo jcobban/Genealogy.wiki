@@ -69,4 +69,4 @@ generates:
 
 The substitutions within `$text` are made at the time of the call, therefore ensure that all of the insertions used by the string are defined by calls to `$template->set` that precede this call. 
 
-Next: [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
+Next: [$template->get($marker)](https://github.com/jcobban/Genealogy/wiki/Template::get)
