@@ -22,4 +22,4 @@ print $value;
 
 This prints 'A piece of text'.
 
-Next: [$template->set($marker, $value, $onload)](https://github.com/jcobban/Genealogy/wiki/Template::set)
+Next: [$template->setFields($array)](https://github.com/jcobban/Genealogy/wiki/Template::setFields)
