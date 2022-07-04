@@ -3,14 +3,23 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/CensusLine.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in a Census Transcriptions table (Census1831, 
-Census1851, Census1861,	 Census1871, Census1881,	Census1891,	Census1901,	Census1906,	Census1911,	Census1916, or	Census1921).
-Each entry in this table contains the transcription of a single line from the population schedule of a [Census](https://github.com/jcobban/Genealogy/wiki/class-Census).
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in a Census Transcriptions tables (Census1831, 
+[Census1851](https://github.com/jcobban/Genealogy/wiki/class-Census1851),
+[Census1861](https://github.com/jcobban/Genealogy/wiki/class-Census1861),
+[Census1871](https://github.com/jcobban/Genealogy/wiki/class-Census1871),
+[Census1881](https://github.com/jcobban/Genealogy/wiki/class-Census1881),
+[Census1891](https://github.com/jcobban/Genealogy/wiki/class-Census1891),
+[Census1901](https://github.com/jcobban/Genealogy/wiki/class-Census1901),
+[Census1906](https://github.com/jcobban/Genealogy/wiki/class-Census1906),
+[Census1911](https://github.com/jcobban/Genealogy/wiki/class-Census1911),
+[Census1916](https://github.com/jcobban/Genealogy/wiki/class-Census1916),
+[Census1921](https://github.com/jcobban/Genealogy/wiki/class-Census1921)).
+Each entry in these tables contains the transcription of a single line from the population schedule of a [Census](https://github.com/jcobban/Genealogy/wiki/class-Census).
 
 ## Fields
 This exact set of fields depends upon the particular census the following fields are present in most censuses:
-|   Field    |   Notes    |
-| ---------- | ---------- |
+|   Field    |   Contents    |
+| ---------- | ------------- |
 | province   | two character province code |
 | district   | district number within the Census. | 
 | subdistrict | sub-district identifier with the district |
@@ -27,7 +36,7 @@ This exact set of fields depends upon the particular census the following fields
 | byear      | birth year, calculated if census only includes age |
 | bplace     | birth place |
 
-This class is extended by classes `Census1851`, `Census1861`, `Census1871`, `Census1881`, `Census1891`, `Census1901`, `Census1906`, `Census1911`, `Census1916`, and `Census1921` for the sole purpose of providing access to the static attribute `Censusyyyy::$info` which describes the specific characteristics of each census including the primary key set, the default sort order for [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet), and the initial row definition of the census.
+Each derived class provides access to the static attribute `Censusyyyy::$info` which describes the specific characteristics of each census including the primary key set, the default sort order for [class CensusLineSet](https://github.com/jcobban/Genealogy/wiki/class-CensusLineSet), and the initial row definition of the census.
 
 ### Table of Contents
 * [new CensusLine($parms, $line)](https://github.com/jcobban/Genealogy/wiki/new-CensusLine)
