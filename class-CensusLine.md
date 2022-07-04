@@ -3,7 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/CensusLine.inc)
 
-This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in a Census Transcriptions tables (Census1831, 
+This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in a Census Transcriptions tables ([Census1831](https://github.com/jcobban/Genealogy/wiki/class-Census1831), 
 [Census1851](https://github.com/jcobban/Genealogy/wiki/class-Census1851),
 [Census1861](https://github.com/jcobban/Genealogy/wiki/class-Census1861),
 [Census1871](https://github.com/jcobban/Genealogy/wiki/class-Census1871),
