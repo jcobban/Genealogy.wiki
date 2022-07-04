@@ -74,4 +74,4 @@ KEY `IDIR` (`IDIR`) )
 ENGINE=InnoDB DEFAULT CHARSET=utf8 
 ```
 
-Next: [class Census1916](https://github.com/jcobban/Genealogy/wiki/class-Census1926)
+Next: [class Census1926](https://github.com/jcobban/Genealogy/wiki/class-Census1926)
