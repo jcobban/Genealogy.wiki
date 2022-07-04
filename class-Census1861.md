@@ -3,7 +3,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/CensusLine.inc)
 
-This table is used to contain transcriptions of the population census of the 1851 census of Canada.
+This table is used to contain transcriptions of the population census of the 1861 census of Canada.
 ```
 CREATE TABLE `Census1861` (
 `Province` CHAR(2) NOT NULL,
