@@ -1,5 +1,5 @@
 # class Census1881
-Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Genealogy/wiki/Object-Oriented-Access-to-Database-Records)
+Up: [class CensusLine](https://github.com/jcobban/Genealogy/wiki/class-CensusLine)
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/CensusLine.inc)
 
