@@ -19,7 +19,7 @@ An application specific template contains some or all of the following pieces:
     </a>:
   </div>
 ```
-* the portion of the template that defines the locale-specific presentation of information by the application.  This is contained inside a `<div class="body">`.  For example:
+* the portion of the template that defines the locale-specific presentation of information by the application.  This is contained inside a `<div class="body">`.  Note that the `<h1>` tag contains a link to a documentation page which described how this page is to be used.  When the page is displayed this link is moved to the page menu.  For example:
 ```html
  <div class="body">
     <h1>
@@ -45,7 +45,7 @@ An application specific template contains some or all of the following pieces:
  ...
     </div>
 ```
-* a section which contains the locale-specific layout of popup modal dialogs which are presented to the user by Javascript in the browser.  Each dialog is contained in a `<form>`.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`:
+* a section which contains the locale-specific layout of popup modal dialogs which are presented to the user by Javascript in the browser.  Each dialog is contained in a `<form>`.  This supports internationalization.  For example the following defines the layout of a dialog which is displayed by `displayDialog('RegDel$template', parms, this, confirmDelete);`.  The name and id of the `<form>` must contain a substitution to avoid creating a duplicate within the resulting Document Object Model (DOM):
 ```html
     <div id="templates" class="hidden">
       <!-- template for confirming the deletion of a citation-->
@@ -71,7 +71,7 @@ An application specific template contains some or all of the following pieces:
       </form>
     </div>
 ```
-* the portion that provides the locale-specific text and layout of popup dialogs which describe the content and behavior of form elements such as input fields and buttons.  For example:
+* the portion that provides the locale-specific text and layout of popup dialogs which describe the content and behavior of form elements such as input fields and buttons.  Every named input field and button must have a corresponding popup help dialog.  This supports internationalization.  For example:
 ```html
     <!-- The remainder of the page consists of context specific help text.
     -->
@@ -118,7 +118,7 @@ When the application specific template is inserted into the base page tag:
 ```
 * The presentation of the layout is contained within a `<div class="body">` which permits customizing the appearance through CSS.
 * The insertion point `$TRACE` is replaced by any non-fatal warning diagnostic messages.  The PHP script can generate output that appears here by appending HTML, for example a paragraph tag, to the global `$warn`.  The warning text is displayed in class “warning” which defaults to dark yellow text.
-* The insertion point `$MSG` is replaced by the contents of the $msg global variable embedded in a paragraph with class “message” which displays the text in red.
+* The insertion point `$MSG` is replaced by the contents of the `$msg` global variable embedded in a paragraph with class “message” which displays the text in red.
 * For each named form element there should be a `<div class="balloon" id="Helpinputname">` which contains the popup which is displayed if the user holds the mouse over the input field or touches the element on a touch-sensitive device. Note that this applies to all form input elements, including buttons, textareas, radio buttons, check boxes, and selects.  For example:
 ```html
     <button type="button" name="Delete" id="Delete">
