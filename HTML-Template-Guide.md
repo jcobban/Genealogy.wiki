@@ -1,7 +1,7 @@
 
 Up: [Home](https://github.com/jcobban/Genealogy/wiki/)
 
-Each script uses one or more context specific templates which define the contents of the <main> tag within the body of the page.  A template is a file using HTML5 syntax. Aside from the "page" and "dialog" templates, which define the common portions of a page and therefore are a complete HTML document, including the DOCTYPE comment, the `<html>` tag, the `<head>` tag, and the `<body>` tag, most templates only contain the portion of the document that is inserted into the `<main>` tag.  
+Each script uses one or more context specific templates which define the contents of the `<main>` tag within the body of the page.  A template is a file using HTML5 syntax. Aside from the "page" and "dialog" templates, which define the common portions of a page and therefore are a complete HTML document, including the DOCTYPE comment, the `<html>` tag, the `<head>` tag, and the `<body>` tag, most templates only contain the portion of the document that is inserted into the `<main>` tag.  
 
 An application specific template contains some or all of the following pieces:
 
