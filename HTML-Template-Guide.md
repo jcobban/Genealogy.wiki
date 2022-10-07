@@ -192,4 +192,4 @@ For example:
 | `Personen-US.html`        | (hypothetical) template for displaying the information about an individual in the family tree and his/her parents, spouses, and children in American English |
 
 
-Next: [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
+Next: [Template Translation Tables](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Translation-Tables)
