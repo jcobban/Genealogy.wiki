@@ -26,8 +26,43 @@ Simple tables, which are indexed numerically, are used for functions such as tra
 Can be used as follows:
 
 ```
-    $lmonths        = $trantab['LMonths'];
+    $translate      = $template->getTranslate();
+    $lmonths        = $translate['LMonths'];
     $july           = $lmonths[7];
+```
+
+More complex translations utilize a user-defined attribute "data-key".  In particular the table 'tranTab' is defined as the general translation between English words and phrases and their translation in the client's preferred language:
+
+```
+    <!-- general I18N translate table -->
+    <div id="tranTab">
+      <span data-key=""></span>
+ ...
+      <span data-key="brother">
+        Bruder
+      </span>
+      <span data-key="calculated as">
+        berechnet als
+      </span>
+      <span data-key="Cancelled">
+        abgebrochen
+      </span>
+      <span data-key="CE">
+        GÄ</span>
+ ...
+```
+This common translation table is usually accessed as follows:
+
+```
+    $translate              = $template->getTranslate();
+    $t                      = $translate['tranTab'];
+    ...
+    $malePronoun            = $t['He'];
+    $femalePronoun          = $t['She'];
+    $otherPronoun           = $t['He/She'];
+    $maleChildRole          = $t['son'];
+    $femaleChildRole        = $t['daughter'];
+    $unknownChildRole       = $t['child'];
 ```
 
 Next: [Help Page Guide](https://github.com/jcobban/Genealogy/wiki/Help-Page-Guide)
