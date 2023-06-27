@@ -7,6 +7,7 @@ The constructor for an instance of CensusLine takes one parameter:
 | parameter | description |
 | --------- | ----------- |
 | $parms    | identifies the database record to be associated with this instance.  This is an associative array. |
+| $line     | the line number on the page.  If 0 the constructor returns the last line on the page preceding the page identified by $parms. |
 
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
