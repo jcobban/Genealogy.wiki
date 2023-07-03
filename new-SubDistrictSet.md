@@ -18,8 +18,11 @@ $parms may be:
 
 The field names that may be specified in the associative array format include:
 
-| field name | description | synonyms |
+| field name  | description | synonyms |
 | ----------- | ----------- | -------- |
+| 'sd_census' | an instance of [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census) or the unique string identifier of an instance of [class Census](https://github.com/jcobban/Genealogy/wiki/class-Census) | 'census', 'censusid' |
+| 'sd_distid' | an instance of [class District](https://github.com/jcobban/Genealogy/wiki/class-District) or the unique identified of an instance of [class District](https://github.com/jcobban/Genealogy/wiki/class-District) within the specified Census. | 'dist', 'distid', 'district' |
+| 'sd_id'     | the identifier of an enumeration division, or set of enumeration divisions within a town, township, or city ward. | 'id', 'sdid', 'subdist', 'subdistid', 'subdistrict' |
 | 'limit'     | maximum number of entries to return |
 | 'offset'    | offset for retrieving part of the response set |
 | 'orderby'   | value of the ORDER BY clause to override the default from `class SubDistrict` |
