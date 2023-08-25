@@ -44,5 +44,5 @@ Typical code to invoke this script from JavaScript is:
 
 ```			
 
-Next: [CensusGetDistrictsJSON.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistrictsJSON.php)
+Next: [CensusGetSubDists.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDists.php)
 
