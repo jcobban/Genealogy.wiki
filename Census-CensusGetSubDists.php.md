@@ -10,7 +10,7 @@ Parameters (passed by method=get):
 | ------------- | ------------- |
 | Census        | 2 character country code plus 4 digit year      |
 | District      | District identifier, or array of identifiers, within the Census. |
-| Sched         | identifier of the schedule to be searched.  |
+| Sched         | identifier of the schedule to be searched. Default is '1'. |
 
 
 An example listing the sub-districts within district 47 for the 1891 census.
