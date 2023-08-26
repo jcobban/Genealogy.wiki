@@ -55,4 +55,4 @@ function gotDistFile(jsonDoc)
             name                    = textarea.value;    // decode HTML 
 ```
 
-Next: [CensusGetSubDistL.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDistL.php)
+Next: [CensusGetSubDists.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDists.php)
