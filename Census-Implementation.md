@@ -11,7 +11,6 @@ The scripts in alphabetical order are:
 * [CensusForm.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusForm.php)
 * [CensusGetDistricts.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistricts.php)
 * [CensusGetDistrictsJSON.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistrictsJSON.php)
-* [CensusGetSubDistL.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDistL.php)
 * [CensusGetSubDists.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetSubDists.php)
 * [CensusProofread.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusProofread.php)
 * [CensusProofUpdate.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusProofUpdate.php)
