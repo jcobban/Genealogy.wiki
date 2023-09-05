@@ -1,6 +1,6 @@
 Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 
-This static array contains a translation from the value of the `'type'` field to a string description.  
+This static array contains a translation from the value of the `'type'` field to a string description in English.  
 
 ```php
     $citText           = Citation::$intType;
