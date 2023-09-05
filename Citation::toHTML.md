@@ -23,6 +23,8 @@ If the `srcdetail` contains the text 'https://' or 'http://' then the value of `
 
 For clarity in maintenance instead of checking for specific values of the numeric key of the associated instance of [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source) this method selects the template using the name of the instance of Source.
 
+If the source name is "Birth Register, CA, Ontario" the `srcDetail` field is expected to contain a registration year and sequential number within that year as assigned by the Ontario Registrar of Vital Statistics.  Some early records use a volume number, page number, and column.  The class implements an algorithm to identify the associated instance of [class Birth](https://github.com/jcobban/Genealogy/wiki/class-Birth) which contains the transcription of that record, and a link to the original image.
+
 If the source name is "Canadian Military Records" then the template depends upon the contents of the `srcDetail` field:
 
 1. If the `srcdetail` contains the text '`idNumber=<integer>`' or '`idNumber <integer>`' then the value of `srcDetail` is enclosed in a hyperlink to the associated documents at [Library and Archives of Canada](https://library-archives.canada.ca/eng).
