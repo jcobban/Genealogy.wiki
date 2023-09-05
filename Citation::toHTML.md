@@ -19,6 +19,7 @@ If the `srcdetail` contains the text 'https://' or 'http://' then the value of `
 1. FamilySearch.org generates citations like: "England Births and Christenings, 1538-1975," index, FamilySearch (https://familysearch.org/pal:/MM9.1.1/N5NC-Y9D : accessed 21 January 2015) ...
 1. Newspaper citations where the newspaper has been digitized may look like: 5 Oct 1905, page 1 https://www.canadiana.ca/view/oocihm.N_00227_190301/1167 
 1. Citations where an image is available on Ancestry.com may look like: st james, taunton, page 90 https://www.ancestry.ca/imageviewer/collections/60857/images/engl78030_d-p-tau-ja-2-1-17_m_00091
+1. Citations consisting only of a URL with no other `srcDetail` present the URL as the value associated with the link. For example http://geneofun.on.ca/cems/on/ONGRY10920
 
 For clarity in maintenance instead of checking for specific values of the numeric key of the associated instance of [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source) this method selects the template using the name of the instance of Source.
 
