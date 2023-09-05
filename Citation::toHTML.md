@@ -25,8 +25,8 @@ For clarity in maintenance instead of checking for specific values of the numeri
 
 If the source name is "Canadian Military Records" then the template depends upon the contents of the `srcDetail` field:
 
-1. If the `srcdetail` contains the text 'idNumber=<integer>' or 'idNumber <integer>' then the value of `srcDetail` is enclosed in a hyperlink to the associated documents at [Library and Archives of Canada](https://library-archives.canada.ca/eng).
-1. If the `srcdetail` contains the text '<integer>' then the value of `srcDetail` is enclosed in a hyperlink to the documents in the veterans of the First World War database at [Library and Archives of Canada](https://library-archives.canada.ca/eng) assuming the number is the regimental number.
+1. If the `srcdetail` contains the text '`idNumber=<integer>`' or '`idNumber <integer>`' then the value of `srcDetail` is enclosed in a hyperlink to the associated documents at [Library and Archives of Canada](https://library-archives.canada.ca/eng).
+1. If the `srcdetail` contains the text '`<integer>`' then the value of `srcDetail` is enclosed in a hyperlink to the documents in the veterans of the First World War database at [Library and Archives of Canada](https://library-archives.canada.ca/eng) assuming the number is the regimental number.
 
 Otherwise if there is no defined algorithm for constructing the associated URL from the `srcDetail` it is presented without a hyperlink.
 
