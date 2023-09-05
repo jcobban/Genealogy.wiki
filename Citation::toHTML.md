@@ -14,5 +14,14 @@ This method takes one optional parameter:
     $html     = $citation->toHTML('en-US');
 ```
 
+If the `srcdetail` contains the text 'https://' or 'http://' then the value of `srcDetail` with the URL removed is enclosed in the hyperlink described by the text starting with 'http'.
+
+For clarity in maintenance instead of checking for specific values of the numeric key of the associated instance of [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source) this method selects the template using the name of the instance of Source.
+
+If the source name is "Canadian Military Records" then the template depends upon the contents of the `srcDetail` field:
+
+1. If the `srcdetail` contains the text 'idNumber=<integer>' or 'idNumber <integer>' then the value of `srcDetail` is enclosed in a hyperlink to the associated documents at [Library and Archives of Canada](https://library-archives.canada.ca/eng).
+1. If the `srcdetail` contains the text '<integer>' then the value of `srcDetail` is enclosed in a hyperlink to the documents in the veterans of the First World War database at [Library and Archives of Canada](https://library-archives.canada.ca/eng) assuming the number is the regimental number.
+1. Otherwise if there is no explicit associated URL then the text is presented without a hyperlink.
 
 Next: [Citation::$intType](https://github.com/jcobban/Genealogy/wiki/Citation::$intType)
