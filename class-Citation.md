@@ -3,6 +3,9 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 
 This class is derived from [class Record](https://github.com/jcobban/Genealogy/wiki/class-Record) to implement the logical interface to a record in the Citation table (`Citations` or `tblSX`).  Each entry in this table contains a description of citation to a master [Source](https://github.com/jcobban/Genealogy/wiki/class-Source) document.
 
+[Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Citation.inc)
+
+
 ## Fields
 This record presents the following fields:
 
