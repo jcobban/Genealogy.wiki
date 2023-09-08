@@ -12,6 +12,8 @@ When drawing a map of a location if a boundary is defined the default is to draw
                            fillOpacity:     0.10};
 ```
 
+For example if you wish to trace out the course of a river you could specify `{"strokeColor" : "blue"}`.
+
 The application supports a small number of color names as alternatives to the normal Web definition strings consisting of a number/pound/hash sign followed by 6 hexadecimal digits.
 
 | color name | code |
