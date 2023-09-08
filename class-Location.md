@@ -14,6 +14,7 @@ Up: [Object-Oriented Access to Database Records](https://github.com/jcobban/Gene
 * [$location->getPreposition()](https://github.com/jcobban/Genealogy/wiki/Location::getPreposition)
 * [$location->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Location::get)
 * [$location->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Location::set)
+* [Location::$colorNames](https://github.com/jcobban/Genealogy/wiki/Location::colorNames)
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/includes/Genealogy/Location.inc)
 
