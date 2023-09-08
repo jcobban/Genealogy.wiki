@@ -25,5 +25,5 @@ The support for `interface ArrayAccess` in the base `class Record` means that th
 ```
 
 
-Next: [class Marriage](https://github.com/jcobban/Genealogy/wiki/class-Marriage)
+Next: [Location::$colorNames](https://github.com/jcobban/Genealogy/wiki/Location::colorNames)
 
