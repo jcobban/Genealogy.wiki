@@ -4,7 +4,7 @@ Up: [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location)
 
 When drawing a map of a location if a boundary is defined the default is to draw it as a Polygon bounded by a red (#FF0000) line.  However some locations do not represent an area but rather a line.  This is signalled by including a JSON object as the first item in the boundary string.  This JSON object overrides the default:
 
-```
+```js
     var polyOptionsShow = {strokeColor:     "red", 
                            strokeOpacity:   0.5,
                            strokeWeight:    2,
