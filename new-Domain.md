@@ -8,6 +8,8 @@ The constructor for an instance of Domain takes one parameter:
 | --------- | ----------- |
 | $parms    | identifies the database record to be associated with this instance.  This is an associative array. |
 
+In this array the alternate field names may be used 
+
 $parms may be:
 * An associative array containing all of the fields in a record as obtained by a database SELECT.
 * `array('domain' => string, 'language' => string)` specifies the unique keys of the record in the table that is to be used to initialize the new instance.  If 'domain' is omitted the default is 'CA-ON' for Ontario, Canada.  The `'language'` parameter may either be a [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) two character language code or an instance of [class Language](https://github.com/jcobban/Genealogy/wiki/class-Language). If 'language' is omitted the default is 'en' for English, so if both parameters are omitted or if the constructor is called with no parameters this creates the English entry for Ontario, Canada.
