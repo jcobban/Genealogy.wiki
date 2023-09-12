@@ -56,7 +56,7 @@ The following are some of the error messages returned if this method is not able
 | Message | interpretation |
 | ------- | -------------- |
 | Invalid CountryCode | the country code is not two letters from the Latin Alphabet |
-| Invalid domain      | the domain code is 4 or 5 letters with an optional hyphen |
+| Invalid domain      | the domain code is not 4 or 5 letters with an optional hyphen |
 | Invalid language    | the language code is not a 2 letter code followed by an optional hyphen and a 2 letter code | 
 | Invalid state       | the state code is not between 2 and 4 letters |
 | Incomplete parameters | not enough fields are provided to identify a domain. |
