@@ -37,4 +37,4 @@ There are several methods which exist to access specific fields within the recor
 
 
 
-Next: [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
+Next: [$cit->getIdsx() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsx)
