@@ -98,13 +98,14 @@ documents:
 * [$cit->getIdsx()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsx)
 * [$cit->getIdsr()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsr)
 * [$cit->getIdime()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdime)
-* [$cit->getCitType()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitType
+* [$cit->getCitType()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitType)
+* [$cit->getCitTypeText()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitTypeText)
 * [$cit->getDetail()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail)
 * [$cit->getPage()](https://github.com/jcobban/Genealogy/wiki/Citation::getPage)
 * [$cit->getDetailText()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailText)
-* [$cit->getDetailNote()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailNote
+* [$cit->getDetailNote()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailNote)
 * [$cit->getOrder()](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder)
-* [$cit->getSurety()](https://github.com/jcobban/Genealogy/wiki/Citation::getSurety
+* [$cit->getSurety()](https://github.com/jcobban/Genealogy/wiki/Citation::getSurety)
 * [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
 * [$citation->getPerson()](https://github.com/jcobban/Genealogy/wiki/Citation::getPerson)
 * [$citation->getSource()](https://github.com/jcobban/Genealogy/wiki/Citation::getSource)
