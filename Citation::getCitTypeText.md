@@ -1,3 +1,5 @@
+#Citation::getCitTypeText
+
 Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 
 This method returns a character string identifying the type of record that the `idime` value refers to:
