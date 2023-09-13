@@ -95,15 +95,15 @@ documents:
 ### Table of Contents
 * [new Citation($parms)](https://github.com/jcobban/Genealogy/wiki/new-Citation)
 * [$citation->get($fieldname)](https://github.com/jcobban/Genealogy/wiki/Citation::get)
-* [$cit->getIdsx() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsx)
-* [$cit->getIdsr() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsr)
-* [$cit->getIdime() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdime)
+* [$cit->getIdsx()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsx)
+* [$cit->getIdsr()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsr)
+* [$cit->getIdime()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdime)
 * [$cit->getCitType()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitType
-* [$cit->getDetail() ](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail)
-* [$cit->getPage() ](https://github.com/jcobban/Genealogy/wiki/Citation::getPage)
-* [$cit->getDetailText() ](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailText)
+* [$cit->getDetail()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail)
+* [$cit->getPage()](https://github.com/jcobban/Genealogy/wiki/Citation::getPage)
+* [$cit->getDetailText()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailText)
 * [$cit->getDetailNote()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailNote
-* [$cit->getOrder() ](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder)
+* [$cit->getOrder()](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder)
 * [$cit->getSurety()](https://github.com/jcobban/Genealogy/wiki/Citation::getSurety
 * [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
 * [$citation->getPerson()](https://github.com/jcobban/Genealogy/wiki/Citation::getPerson)
