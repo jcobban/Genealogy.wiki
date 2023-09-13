@@ -6,4 +6,4 @@ This method returns the unique numeric key of this instance of [class Citation](
     $idsx           = $citation->getIdsx();
 ```
 
-Next: [$citation->set($fieldname, $value)](https://github.com/jcobban/Genealogy/wiki/Citation::set)
+Next: [$citation->getIdsr()](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsr)
