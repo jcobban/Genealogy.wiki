@@ -5,9 +5,16 @@ Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 This method returns a character string identifying the event or fact that the `idime` value refers to:
 
 ```php
-    $rectype           = $citation->getCitTypeText();
+    $typeText           = $citation->getCitTypeText();
 ```
 
+**Note:** This method is obsolete.  Its functionality has been moved to the I18N translation table.
+
+```php
+    $translate         = $template->getTranslate();
+    $citTrans          = $translate['typeText'];
+    $typeText          = $citTrans[$citation->getCitType()];
+```
 The return value is one of the following:
 
 | defined constant      | value | returned string |
