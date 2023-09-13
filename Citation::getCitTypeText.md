@@ -9,7 +9,7 @@ This method returns a character string identifying the type of record that the `
 The return value is one of the following:
 
 | return value | meaning |
-  ------------   -------
+| ------------ | ------- |
 | 'IDIR'       | `idime` identifies  an instance of [class Person](https://github.com/jcobban/Genealogy/wiki/class-Person) |
 | 'IDCR'       | `idime` identifies an instance of [class Child](https://github.com/jcobban/Genealogy/wiki/class-Child) |
 | 'IDNX'       | `idime` identifies an instance of [class Name](https://github.com/jcobban/Genealogy/wiki/class-Name) |
