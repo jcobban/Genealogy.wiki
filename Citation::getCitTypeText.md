@@ -20,8 +20,10 @@ For example if the end-user has requested the use of German and a citation with 
 
 The return value is one of the following:
 
-| defined constant      | value | returned string |
-| --------------------- | ----- | --------------- |
+| defined constant        | value | returned string |
+| ----------------------- | ----- | --------------- |
+|                         | null  | 'null'          |
+|                         | <0    | 'temporary'     |
 | `STYPE_UNSPECIFIED`     |  0   | 'Unspecified' |
 | `STYPE_NAME`            |  1   | 'Name' |
 | `STYPE_BIRTH`           |  2   | 'Birth' |
@@ -52,7 +54,7 @@ The return value is one of the following:
 | `STYPE_MAREVENT`        | 31   | 'Marriage Event' |
 | `STYPE_CHILDEVENT`      | 32   | 'Child Event' |
 | `STYPE_TODO`            | 40   | 'To Do' |
-
+|                         | otherwise | 'undefined <decimal value>' |
 
 
 Next: [$citation->getDetail()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail)
