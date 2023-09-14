@@ -21,16 +21,16 @@ There are several methods which exist to access specific fields within the recor
 
 | method          | equivalent to | notes |
 |-----------------|---------------|----------|
-| $cit->getIdsx() | $cit->get('idsx') | |
-| $cit->getIdsr() | $cit->get('idsr') | |
-| $cit->getIdime() | $cit->get('idime') | |
-| $cit->getCitType() | $cit->get('type') | [$citation->getCitTypeText()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitTypeText) |
-| $cit->getDetail() | $cit->get('srcdetail') | returns empty string in place of null |
-| $cit->getPage() | $cit->get('srcdetail') | returns empty string in place of null |
-| $cit->getDetailText() | $cit->get('srcdettext') | returns empty string in place of null |
-| $cit->getDetailNote() | $cit->get('srcdetnote') | returns empty string in place of null |
-| $cit->getOrder() | $cit->get('order') | returns 0 in place of null |
-| $cit->getSurety() | $cit->get('srcsurety') | returns Citation::SURETY_ALMOSTCERTAIN in place of null |
+| [$cit->getIdsx() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsx) | $cit->get('idsx') | |
+| [$cit->getIdsxr() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdsr) | $cit->get('idsr') | |
+| [$cit->getIdime() ](https://github.com/jcobban/Genealogy/wiki/Citation::getIdime) | $cit->get('idime') | |
+| [$cit->getCitType() ](https://github.com/jcobban/Genealogy/wiki/Citation::getCitType) | $cit->get('type') | [$citation->getCitTypeText()](https://github.com/jcobban/Genealogy/wiki/Citation::getCitTypeText) |
+| [$cit->getDetail() ](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail) | $cit->get('srcdetail') | returns empty string in place of null |
+| [$cit->getPage() ](https://github.com/jcobban/Genealogy/wiki/Citation::getPage) | $cit->get('srcdetail') | returns empty string in place of null |
+| [$cit->getDetailText() ](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailText) | $cit->get('srcdettext') | returns empty string in place of null |
+| [$cit->getDetailNote() ](https://github.com/jcobban/Genealogy/wiki/Citation::getDetailNote) | $cit->get('srcdetnote') | returns empty string in place of null |
+| [$cit->getOrder() ](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder) | $cit->get('order') | returns 0 in place of null |
+| [$cit->getSurety() ](https://github.com/jcobban/Genealogy/wiki/Citation::getSurety) | $cit->get('srcsurety') | returns Citation::SURETY_ALMOSTCERTAIN in place of null |
 
 
 
