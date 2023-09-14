@@ -12,4 +12,4 @@ The return value is a string.  If the value of the `srcDetailNote` field is null
 
 
 
-Next: [$citation->getNotes()](https://github.com/jcobban/Genealogy/wiki/Citation::getNotes)
+Next: [$citation->getOrder()](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder)
