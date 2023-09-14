@@ -54,7 +54,7 @@ The return value is one of the following:
 | `STYPE_MAREVENT`        | 31   | 'Marriage Event' |
 | `STYPE_CHILDEVENT`      | 32   | 'Child Event' |
 | `STYPE_TODO`            | 40   | 'To Do' |
-|                         | otherwise | 'undefined <decimal value>' |
+|                         | otherwise | '`undefined <decimal value>`' |
 
 
 Next: [$citation->getDetail()](https://github.com/jcobban/Genealogy/wiki/Citation::getDetail)
