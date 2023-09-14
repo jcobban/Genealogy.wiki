@@ -16,7 +16,8 @@ This method returns a character string identifying the event or fact that the `i
     $typeText          = $citTrans[$citation->getCitType()];
 ```
 
-For example if the end-user has requested the use of German and a citation with type `STYPE_DEATH` is being handled `$citation->getCitTypeText()` returns 'Death' while `$citTrans[$citation->getCitType()]` returns 'Todesereignis''
+For example if the end-user has requested the use of German and a citation with type `STYPE_DEATH` is being handled `$citation->getCitTypeText()` returns 'Death' while `$citTrans[$citation->getCitType()]` returns 'Todesereignis''.
+
 The return value is one of the following:
 
 | defined constant      | value | returned string |
