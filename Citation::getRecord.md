@@ -1,3 +1,4 @@
+# Citation::getRecord
 
 Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 
