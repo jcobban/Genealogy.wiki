@@ -107,6 +107,7 @@ documents:
 * [$citation->getOrder()](https://github.com/jcobban/Genealogy/wiki/Citation::getOrder)
 * [$citation->getSurety()](https://github.com/jcobban/Genealogy/wiki/Citation::getSurety)
 * [$citation->getRecord()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecord)
+* [$citation->getRecordType()](https://github.com/jcobban/Genealogy/wiki/Citation::getRecordType)
 * [$citation->getPerson()](https://github.com/jcobban/Genealogy/wiki/Citation::getPerson)
 * [$citation->getSource()](https://github.com/jcobban/Genealogy/wiki/Citation::getSource)
 * [$citation->getDate()](https://github.com/jcobban/Genealogy/wiki/Citation::getDate)
