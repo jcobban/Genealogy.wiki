@@ -12,4 +12,4 @@ The return value is a string.  If the value of the `srcDetail` field is null, th
 
 
 
-Next: [$citation->getPage()](https://github.com/jcobban/Genealogy/wiki/Citation::getPage)
+Next: [$citation->getText()](https://github.com/jcobban/Genealogy/wiki/Citation::getText)
