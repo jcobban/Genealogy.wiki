@@ -14,13 +14,11 @@ $parms may be:
 * An associative array that does *not* contain the option `'idsx' => integer` requests the creation of a new record.  The  optional additional field name value pairs initialize the new record.  The array may be empty in which case the new instance is created with all default values.
 * Omitted, in which case a new instance is created with all default values.
 
-In the optional additional field name value pairs two field names have special support:
+In the optional additional field name value pairs one field name has special support:
 
 | field name | interpretation |
 | ---------- | -------------- |
 | 'idsr'     | this may be either a positive integer or else an instance of [class Source](https://github.com/jcobban/Genealogy/wiki/class-Source). |
-| 'template' | this is an instance of [class Template](https://github.com/jcobban/Genealogy/wiki/class-Template) which provides translations of event types into the current user's language. See [$citation->setTemplate($template)](https://github.com/jcobban/Genealogy/wiki/Citation::setTemplate) |
-
 
 The constructor adds error messages to `$record->msg` if it is unable to complete due to bad parameters.
 
