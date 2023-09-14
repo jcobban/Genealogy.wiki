@@ -1,6 +1,8 @@
+# Citation::$intType
+
 Up: [class Citation](https://github.com/jcobban/Genealogy/wiki/class-Citation)
 
-This static array contains a translation from the value of the `'type'` field to a string description in English.  
+This private static array contains a translation from the value of the `'type'` field to a string description in English.  It's value is available to other classes through the method [Citation::getCitTypeText](https://github.com/jcobban/Genealogy/wiki/Citation::getCitTypeText), however it is recommended to use the I18N support.
 
 ```php
     $citText           = Citation::$intType;
