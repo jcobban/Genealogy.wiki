@@ -28,5 +28,6 @@ This record presents the following fields:
 * [$language->getNativeName()](https://github.com/jcobban/Genealogy/wiki/Language::getNativeName)
 * [$language->getCountry()](https://github.com/jcobban/Genealogy/wiki/Language::getCountry)
 * [$language->getSorry()](https://github.com/jcobban/Genealogy/wiki/Language::getSorry)
+* [Language::validateLang($lang, $langtext)](https://github.com/jcobban/Genealogy/wiki/Language::validateLang)
 
 Next: [class LegacyHeader](https://github.com/jcobban/Genealogy/wiki/class-LegacyHeader)
