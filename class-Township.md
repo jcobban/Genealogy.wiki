@@ -13,8 +13,10 @@ This record presents the following fields:
 | 'county'           | county identifier              |    |
 | 'code'             | code, usually the same as name |    |
 | 'name'             | name for external display      |    |
+| 'within'           | If this registration place is in a township, then the `code` of the township. 
+                       If this registration place is a city, then 'City'.  
+                       If this registration place is a township, then an empty string.     |    |
 | 'location'         | unique numeric key of instance of [class Location](https://github.com/jcobban/Genealogy/wiki/class-Location) | 'idlr' |
-
 
 
 ### Table of Contents
