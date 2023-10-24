@@ -10,6 +10,8 @@ This script is invoked by method=get and the following parameters may be passed:
 | Prov | a two character province abbreviation |
 | County | a three character county abbreviation |
 
+This script generates XML rather than JSON because the core of the returned information is a list of `<option>` statements which are inserted into a `<select>` statement in the HTML output.
+
 A typical example of the returned XML document is:
 
 ```xml
