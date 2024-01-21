@@ -3,7 +3,7 @@ Up: [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Imp
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/database/EditCensuses.js)
 
 This script implements the dynamic functionality of the page 
-`EditCensuses.php` which is a script for administering information recorded about each supported census enumeration.
+[CensusForm.php](https://github.com/jcobban/Genealogy/wiki/Census-EditCensuses.php) which is a script for administering information recorded about each supported census enumeration.
 When adding a new `Census` this script requests information from the server about how it will initialize the new instance so that the displayed defaults are the same as the defaults that the class will assign.  It also searches the table of `Sources` to look for an existing match.
 
 
