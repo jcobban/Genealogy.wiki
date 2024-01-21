@@ -2,7 +2,7 @@ Up: [Census Implementation](https://github.com/jcobban/Genealogy/wiki/Census-Imp
 
 [Source Code](https://github.com/jcobban/Genealogy/blob/master/database/CensusGetDistricts.php)
 
-This script returns an XML document describing the census districts defined for a particular census and province.
+This script returns an XML document describing the census districts defined for a particular census and province.  This is deprecated as all code should be rewritten to use [CensusGetDistrictsJSON.php](https://github.com/jcobban/Genealogy/wiki/Census-CensusGetDistrictsJSON.php).
 
 Parameters (passed by method=get):
 
