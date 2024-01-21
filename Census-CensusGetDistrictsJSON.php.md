@@ -16,22 +16,22 @@ Parameters (passed by method=get):
 An example listing the districts within New Brunswick for the 1881 census.
 ```json
 {
-"get" : {"census": "CA1881", "province": "NB"},
-"Albert-23" : "Albert (NB)",
-"Carleton-31" : "Carleton (NB)",
-"Charlotte-26" : "Charlotte (NB)",
-"Gloucester-36" : "Gloucester (NB)",
-"Kent-34" : "Kent (NB)",
-"King&#039;s-27" : "King&#039;s (NB)",
-"Northumberland-35" : "Northumberland (NB)",
-"Queen&#039;s-28" : "Queen&#039;s (NB)",
-"Restigouche-37" : "Restigouche (NB)",
-"Saint John-25" : "Saint John (NB)",
-"Saint John City-24" : "Saint John City (NB)",
-"Sunbury-29" : "Sunbury (NB)",
-"Victoria-32" : "Victoria (NB)",
-"Westmorland-33" : "Westmorland (NB)",
-"York-30" : "York (NB)"
+    "get" : {"census": "CA1881", "province": "NB"},
+    "Albert-23" :          "Albert (NB)",
+    "Carleton-31" :        "Carleton (NB)",
+    "Charlotte-26" :       "Charlotte (NB)",
+    "Gloucester-36" :      "Gloucester (NB)",
+    "Kent-34" :            "Kent (NB)",
+    "King&#039;s-27" :     "King&#039;s (NB)",
+    "Northumberland-35" :  "Northumberland (NB)",
+    "Queen&#039;s-28" :    "Queen&#039;s (NB)",
+    "Restigouche-37" :     "Restigouche (NB)",
+    "Saint John-25" :      "Saint John (NB)",
+    "Saint John City-24" : "Saint John City (NB)",
+    "Sunbury-29" :         "Sunbury (NB)",
+    "Victoria-32" :        "Victoria (NB)",
+    "Westmorland-33" :     "Westmorland (NB)",
+    "York-30" :            "York (NB)"
 }
 ```
 
