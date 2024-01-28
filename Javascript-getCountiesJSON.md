@@ -1,10 +1,12 @@
 # function getCountiesJSON(domain)
 
-Up: [Vital Statistics Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Vital-Statistics)
+Up: [Vital Statistics Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Vital-Statistics-Services)
 
-Source: [/jscripts/commonForm.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/commonform.js)
+Source: [/jscripts/Ontario.js](https://github.com/jcobban/Genealogy/blob/master/jscripts/Ontario.js)
 
-The function `gotNicknames` is called during initialization of a script to load the table of alternate spellings of given names so it is accessible to the browser.  It has one parameter, a Javascript object containing an associative array of entries from the `Nicknames` table.
+The function `getCountiesJSON` is called during initialization of a script to initialize a selection list of counties in the specified domain.
+The selection list has an `id="RegCounty"` and an associated initialization field which is normally `<input type="hidden" id="RegCountyTxt">`  It has one parameter, the string identifier of an administration [Domain](https://github.com/jcobban/Genealogy/wiki/class-Domain) which is divided into Counties for administration of vital statistics registrations, possibly under a different name.
 
+Note that this function obsoletes the function `getCounties` which obtains information about the counties in the domain as an XML document.
 
 Next: [function capitalizeElement(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-capitalizeElement)
