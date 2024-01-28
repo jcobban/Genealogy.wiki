@@ -9,4 +9,29 @@ The selection list has an `id="RegCounty"` and an associated initialization fiel
 
 Note that this function obsoletes the function `getCounties` which obtains information about the counties in the domain as an XML document.
 
+![Image of Typical Prompt for Registration County and Township](https://www.jamescobban.net/Images/RegistrationCountyTownship.png)
+
+This is typically represented by HTML which looks like the following:
+
+```html
+        <div class="row" id="CountyTownshipRow">
+          <div class="column1">
+            <label class="labelCol1" for="RegCounty">
+                Regist'n: County:
+            </label>
+          <select name="RegCounty" id="RegCounty" size="1"
+                    class="black white left">
+          </select>
+        </div>
+          <div class="column2">
+            <label class="labelCol2" for="RegTownship">
+                Township:
+            </label>
+            <input name="RegTownship" id="RegTownship"
+                    type="text" size="20" maxlength="40" 
+                    value="$REGTOWNSHIP" 
+                    class="black white left">
+        </div>
+```
+
 Next: [function gotCountiesJSON(object)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotCountiesJSON)
