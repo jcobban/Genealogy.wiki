@@ -18,7 +18,7 @@ For each form element the application-specific script called once the page is lo
 * [Common Dialog Support](https://github.com/jcobban/Genealogy/wiki/Javascript-Common-Dialog-Support)
 * [Common Input Validation](https://github.com/jcobban/Genealogy/wiki/Javascript-CommonForm)
 * [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
-* [Vital Statistics Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Ontario-Services)
+* [Vital Statistics Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Vital-Statistics-Services)
 
 
 Next: [HTML Template Guide](https://github.com/jcobban/Genealogy/wiki/HTML-Template-Guide)
