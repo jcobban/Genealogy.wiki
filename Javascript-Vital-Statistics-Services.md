@@ -6,7 +6,7 @@ These methods are implemented in [Ontario.js](https://github.com/jcobban/Genealo
 
 ### Table of Contents
 
-* [function getCountiesJSON()](https://github.com/jcobban/Genealogy/wiki/Javascript-getCountiesJSON)
+* [function getCounties()](https://github.com/jcobban/Genealogy/wiki/Javascript-getCountiesJSON)
 * [function gotCountiesJSON(object)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotCountiesJSON)
 * [function noCountiesJSON()](https://github.com/jcobban/Genealogy/wiki/Javascript-noCountiesJSON)
 * [function changeCounty(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-changeCounty)
