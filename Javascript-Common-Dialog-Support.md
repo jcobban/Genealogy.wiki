@@ -15,7 +15,7 @@ Common dialog support consists of all of the Javascript functions which support 
 * [function popupAlert(msg, element)](https://github.com/jcobban/Genealogy/wiki/Javascript-popupAlert)
 * [function popupHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelp)
 * [function popupHelpHandler()](https://github.com/jcobban/Genealogy/wiki/Javascript-popupHelpHandler)
-* [function popupLoading(element)](https://github.com/jcobban/Genealogy/wiki/Javascript-popupLoading)
+* [function popupLoading(element, text)](https://github.com/jcobban/Genealogy/wiki/Javascript-popupLoading)
 * [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
 
 
