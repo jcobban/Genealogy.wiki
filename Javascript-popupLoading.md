@@ -9,7 +9,7 @@ The function displays a "loading" popup text message.  This indicator warns the 
  Input:
 | parameter | description |
 | --------- | ----------- |
-| element   | an input element for positioning the popup if this is null, position relative to last element passed to this method |        
+| element   | an input element for positioning the popup if this is null, position relative to last element passed to this method | 
+| text      | if specified the text to display in the popup.  If this parameter is omitted if there is an element with id attribute 'loading' defined in the current page then the text from that element is displayed. | 
 
-
-Next: [function popupLoadingText(element, text)](https://github.com/jcobban/Genealogy/wiki/Javascript-popupLoadingText)
+Next: [function showHelp()](https://github.com/jcobban/Genealogy/wiki/Javascript-showHelp)
