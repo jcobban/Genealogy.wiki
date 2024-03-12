@@ -53,7 +53,7 @@ The scripts in alphabetical order are:
 * [resetUserPasswordJSON.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-resetUserPasswordJSON.php)
 * [Signon.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Signon.js)
 * [Signon.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Signon.php)
-* [updateUserXml.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-updateUserXml.php)
+* [updateUserJSON.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-updateUserJSON.php)
 * [UserInfo.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.js)
 * [UserInfo.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.php)
 * [Users.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.js)
