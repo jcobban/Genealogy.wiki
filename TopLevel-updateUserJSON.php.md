@@ -21,28 +21,23 @@ It outputs a response such as:
 ```
 {"parms":
   {"username":"James Cobban",
-   "password":"9GE!$^3TG^3Y",
-   "newPassword":"",
-   "newPassword2":"",
-   "email":"",
-   "from":"jamesalancobban@gmail.com"},
+   "password":"newpassword"},
 "mail":
   {"to":"jamescobban@jamescobban.net",
    "bcc":"BCC: ",
    "subject":"[JamesCobban.net] Password Reset for User James Cobban",
-   "body":"The password on your account 'James Cobban' has been reset by the administrator to '9GE!$^3TG^3Y'.","result":false},
+   "body":"The password on your account 'James Cobban' has been reset by the administrator to 'newpassword'.",
+   "result":true},
    "updated":
       {"username":"James Cobban",
-       "email":"jamescobban@jamescobban.net",
+       "email":"email@server.com",
        "cellphone":null,
        "auth":"blog,edit",
-       "id":352,
+       "id":999,
        "options":9,
        "language":"en"},
-   "cmd":""}
+   "cmd":"SQL command to update the record"}
 ```
-
-The tag with name 'id' represents the internal record number of the instance of [class User](https://github.com/jcobban/Genealogy/wiki/class-User).
 
 Next: [UserInfo.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.js)
 
