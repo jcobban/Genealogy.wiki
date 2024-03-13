@@ -20,15 +20,15 @@ It outputs a response such as:
 
 ```
 {"parms":
-  {"username":"James Cobban",
-   "password":"newpassword"},
-"mail":
-  {"to":"jamescobban@jamescobban.net",
-   "bcc":"BCC: ",
-   "subject":"[JamesCobban.net] Password Reset for User James Cobban",
-   "body":"The password on your account 'James Cobban' has been reset by the administrator to 'newpassword'.",
-   "result":true},
-   "updated":
+      {"username":"James Cobban",
+       "password":"newpassword"},
+ "mail":
+      {"to":"jamescobban@jamescobban.net",
+       "bcc":"BCC: ",
+       "subject":"[JamesCobban.net] Password Reset for User James Cobban",
+       "body":"The password on your account 'James Cobban' has been reset by the administrator to 'newpassword'.",
+       "result":true},
+ "updated":
       {"username":"James Cobban",
        "email":"email@server.com",
        "cellphone":null,
@@ -36,7 +36,7 @@ It outputs a response such as:
        "id":999,
        "options":9,
        "language":"en"},
-   "cmd":"SQL command to update the record"}
+ "cmd":"SQL command to update the record"}
 ```
 
 Next: [UserInfo.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-UserInfo.js)
