@@ -14,7 +14,7 @@ When invoked by `method='post'` it supports the following parameters:
 | 'cellphone'    | the mobile phone number to be associated with the username |
 | 'from'         | If specified overrides the default e-mail address for the site, from which the e-mail is sent to the client |
 
-This script is only invoked by an administrator from the script [Users.php](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.php).
+This script is only invoked by an administrator from the script [Users.js](https://github.com/jcobban/Genealogy/wiki/TopLevel-Users.js).
 
 It outputs a response such as:
 
