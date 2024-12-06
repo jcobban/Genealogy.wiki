@@ -43,6 +43,7 @@ This record presents the following fields:
 | `'VEResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'qsTag'`           | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 
+## Location
 The location name should be expressed as a formal address uniquely identifying the location.  Basically it should look like a surface mail postal address. However it should be recorded as the address would have been specified at the time of the events. Rural Route or Rural Free Delivery (RFD) route numbers may be used.  The location name should not include postal codes, only introduced in most countries after 1950, and it should not reflect administrative reorganizations implemented since 1950. Postal codes and other recent amendments may be recorded in the notes about a location.  For example under "195 St James St N, Stamford Centre, Stamford, Welland, ON, CA" one could note "Current address "3805 St James St, Niagara Falls, ON, CA L2J 2P9". In particular note the following recommendations:
 
 1. Include all relevant levels of the address hierarchy.
@@ -61,7 +62,7 @@ In particular many of the [US Postal Service state abbreviations](https://www.ja
 
 Geo-location services do not currently recognize traditional rural lot descriptions.  The geographical location corresponding to such locations must be entered manually. Optionally you can define the boundaries of the lot.  It is usually easy to see the actual boundaries of the lot in the satellite view of the location.
 
-
+#SortedLocation
 The following are examples of how the field 'sortedlocation' is constructed in order to display locations in the intuitive order by lot number.  Note that numeric lot numbers and concession numbers are padded to 2 digits for rural lots and to 4 digits for urban lots.
 
 | location          | sorted location       | 
@@ -73,6 +74,9 @@ The following are examples of how the field 'sortedlocation' is constructed in o
 | 39 King St, London, ON, CA | King St, London, ON, CA, 0039 |
 | 224 King St, London, ON, CA | King St, London, ON, CA, 0224 |
 
-
+#Boundary
+The boundary field contains:
+1. An optional JSON object containing instructions to Google Maps as to how to display the location as a line rather than an area.  For example: {"strokeColor":"blue"} specifies to draw the location as a line in blue.  At present only the strokeColor and strokeWeight attributes may be set, and the strokeOpacity is set to 0.5.  If present this separated from the following specifications by a comma.
+2. Two or more latitude, longitude pairs.  Each pair is enclosed in round brackets, and separated from the following pair by a comma. For example (42.903131,-78.907928),(42.935810,-78.912422), ...
 
 Next: [new Location($parms)](https://github.com/jcobban/Genealogy/wiki/new-Location)
