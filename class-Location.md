@@ -39,8 +39,6 @@ This record presents the following fields:
 | `'zoom'`            | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
 | `'boundary'`        | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
 | `'Verified'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'Latitude'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
-| `'Longitude'`       | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'FSResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'VEResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'qsTag'`           | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
