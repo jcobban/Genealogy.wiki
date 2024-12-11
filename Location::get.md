@@ -17,6 +17,9 @@ It overloads the base implementation as follows:
 | 'boundary'   | The latitude and longitude values from the database record are displayed with only 6 digits after the decimal point. |
 | 'county'          | County name. If the value of 'location' is of a form "..., $name, SS, CC" where `new County(array('domain' => "CCSS", 'name' => $name)->isExisting()` is true then field 'county' is set to $name. |
 | 'searchname'      | Geo-location search name.  This is constructed from 'location' to create a value which optimizes the Google Maps™ geolocation algorithm. In particular Google Maps™ does not, as of 2020, interpret rural property descriptions and only includes county names as part of the search if they are explicitly identified as county names by the insertion of " county" after the name of the county. |
+| `'strokeColor'`     | The color name or hexadecimal encoding to be used for drawing the line or the outside of an area.  See [Web Colors](https://en.wikipedia.org/wiki/Web_colors) for details. |
+| `'strokeWeight'`    | The width, in pixels, to be used for drawing the line or the outside of an area |
+| `'strokeOpacity'`   | The opacity, between 0 and 1 to be used for drawing the line or the outside of an area |
 
 The following are examples of how the fields 'searchname', and 'county' are constructed from the location name.
 
