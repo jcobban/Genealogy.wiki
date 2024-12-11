@@ -38,9 +38,7 @@ This record presents the following fields:
 | `'notes'`           | Rich text (HTML) notes.  |
 | `'zoom'`            | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
 | `'boundary'`        | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
-| `'strokeColor'`     | The color name or hexadecimal encoding to be used for drawing the line or the outside of an area.  See [Web Colors](https://en.wikipedia.org/wiki/Web_colors) for details. |
-| `'strokeWeight'`    | The width, in pixels, to be used for drawing the line or the outside of an area |
-| `'strokeOpacity'`   | The opacity, between 0 and 1 to be used for drawing the line or the outside of an area |
+
 | `'Verified'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'FSResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'VEResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
