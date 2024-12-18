@@ -16,6 +16,7 @@ It overloads the base implementation as follows:
 | 'latitude'  | The input value as a floating point number in degrees is converted to the internal representation and the return value is the former internal value converted to a floating point value in degrees. |
 | 'longitude'  | The input value as a floating point number in degrees is converted to the internal representation and the return value is the former internal value converted to a floating point value in degrees. |
 | 'location'   | The fields 'shortname', 'sortedlocation', and 'zoom' are initialized to follow the same rules described [above](https://github.com/jcobban/Genealogy/wiki/class-Location) for the class. See [$location->setName($newName)](https://github.com/jcobban/Genealogy/wiki/Location::setName) for details. |
+| 'boundary'   | The supplied value may be either a string or an array of strings. |
 
 The support for `interface ArrayAccess` in the base `class Record` means that the following are equivalent:
 
