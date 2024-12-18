@@ -37,8 +37,7 @@ This record presents the following fields:
 | `'preposition'`     | override the default 'at'.  In particular geographically large locations, such as states or countries, typically specify 'in'.  |
 | `'notes'`           | Rich text (HTML) notes.  |
 | `'zoom'`            | This is set to control the map display.  This is an extension of the Legacy Family Tree implementation. |
-| `'boundary'`        | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  |
-
+| `'boundary'`        | A set of points defining the geographical boundary of the location as latitude, longitude pairs stored as a string.  This is an extension of the Legacy Family Tree implementation.  This may include multiple polygons or polylines.  In that case the value of the field is an array of strings instead of a single string.  |
 | `'Verified'`        | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'FSResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
 | `'VEResolved'`      | Not used by this implementation but retained for compatibility with Legacy Family Tree. |
