@@ -8,40 +8,40 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| field name    | description | synonyms |
-| ------------- | ----------- | -------- |
-| `'idar'`      | idar        | 'id'     |
-| `'kind'`      | kind        | default Address::REPOSITORY |
-| `'style'`     | style       |          |
-| `'addrname'`  | name        | 'name'   |
-| `'addrsort'`  | sort key    | 'sort'   |
-| `'address1'`  | address line 1 |       |
-| `'address2'`  | address line 2 |       |
-| 'city'      | city        |          |
-| 'state'     | state       |          |
-| 'zipcode'   | postal code |          |
-| 'country'   | country     |          |
-| 'phone1'    | phone 1     |          |
-| 'phone2'    | phone 2     |          |
-| 'email'     | email address      |          |
-| 'homepage'  | homepage URL   |          |
-| 'addrnotes' | Extended notes about the address.  May contain HTML.       | 'notes'  |
-| `'latitude'`  | latitude xDDDMMSS.ddd   |          |
-| `'longitude'` | longitude xDDDMMSS.ddd  |          |
-| `'zoom'`      | map zoom level  |          |
-| 'private'   | private?  0=no, 1=yes    |          |
-| list1       | unsupported,  0=no, 1=yes |
-| list2       | unsupported,  0=no, 1=yes |
-| list3       | unsupported,  0=no, 1=yes |
-| list4       | unsupported,  0=no, 1=yes |
-| list5       | unsupported,  0=no, 1=yes |
-| list6       | unsupported,  0=no, 1=yes |
-| tag1        | unsupported,  0=no, 1=yes |
-| used        | unsupported,  temporary use, 0=no, 1=yes |
-| fsresolved  | unsupported,  0=no, 1=yes, 2=could not be resolved |
-| veresolved  | unsupported,  0=no, 1=yes, 2=could not be resolved |
-| verified    | unsupported,  0=no, 1=yes |
-| qstag       | unsupported,  temporary use, 0=no, 1=yes |
+| field name      | description | synonyms |
+| --------------- | ----------- | -------- |
+| `'idar'`        | idar        | 'id'     |
+| `'kind'`        | kind        | default Address::REPOSITORY |
+| `'style'`       | style       |          |
+| `'addrname'`    | name        | 'name'   |
+| `'addrsort'`    | sort key    | 'sort'   |
+| `'address1'`    | address line 1 |       |
+| `'address2'`    | address line 2 |       |
+| `'city'`        | city        |          |
+| `'state'`       | state       |          |
+| `'zipcode'`     | postal code |          |
+| `'country'`     | country     |          |
+| `'phone1'`      | phone 1     |          |
+| `'phone2'`      | phone 2     |          |
+| `'email'`       | email address      |          |
+| `'homepage'`    | homepage URL   |          |
+| `'addrnotes'`   | Extended notes about the address.  May contain HTML.       | 'notes'  |
+| `'latitude'`    | latitude xDDDMMSS.ddd   |          |
+| `'longitude'`   | longitude xDDDMMSS.ddd  |          |
+| `'zoom'`        | map zoom level  | default 12          |
+| `'private'`     | private?  0=no, 1=yes    |          |
+| `'list1'`       | unsupported,  0=no, 1=yes |
+| `'list2'`       | unsupported,  0=no, 1=yes |
+| `'list3'`       | unsupported,  0=no, 1=yes |
+| `'list4'`       | unsupported,  0=no, 1=yes |
+| `'list5'`       | unsupported,  0=no, 1=yes |
+| `'list6'`       | unsupported,  0=no, 1=yes |
+| `'tag1'`        | unsupported,  0=no, 1=yes |
+| `'used'`        | unsupported,  temporary use, 0=no, 1=yes |
+| `'fsresolved'`  | unsupported,  0=no, 1=yes, 2=could not be resolved |
+| `'veresolved'`  | unsupported,  0=no, 1=yes, 2=could not be resolved |
+| `'verified'`    | unsupported,  0=no, 1=yes |
+| `'qstag'`       | unsupported,  temporary use, 0=no, 1=yes |
 
 ## Constants
 This class defines the following constants which are used in the `'kind'` field to indicate the purpose to which the record is put:
