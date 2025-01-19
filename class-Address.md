@@ -8,7 +8,7 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| field name      | description | synonyms |
+| Field Name      | Description | Synonyms & Comments |
 | --------------- | ----------- | -------- |
 | `'idar'`        | idar        | 'id'     |
 | `'kind'`        | kind        | default Address::REPOSITORY |
