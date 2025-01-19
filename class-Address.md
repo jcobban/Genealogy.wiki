@@ -8,15 +8,15 @@ This class is derived from [Record](https://github.com/jcobban/Genealogy/wiki/cl
 ## Fields
 This record presents the following fields:
 
-| field name  | description | synonyms |
-| ----------- | ----------- | -------- |
-| 'idar'      | idar        | 'id'     |
-| 'kind'      | kind        | default Address::REPOSITORY |
-| 'style'     | style       |          |
-| 'addrname'  | name        | 'name'   |
-| 'addrsort'  | sort key    | 'sort'   |
-| 'address1'  | address line 1 |       |
-| 'address2'  | address line 2 |       |
+| field name    | description | synonyms |
+| ------------- | ----------- | -------- |
+| `'idar'`      | idar        | 'id'     |
+| `'kind'`      | kind        | default Address::REPOSITORY |
+| `'style'`     | style       |          |
+| `'addrname'`  | name        | 'name'   |
+| `'addrsort'`  | sort key    | 'sort'   |
+| `'address1'`  | address line 1 |       |
+| `'address2'`  | address line 2 |       |
 | 'city'      | city        |          |
 | 'state'     | state       |          |
 | 'zipcode'   | postal code |          |
@@ -26,8 +26,9 @@ This record presents the following fields:
 | 'email'     | email address      |          |
 | 'homepage'  | homepage URL   |          |
 | 'addrnotes' | Extended notes about the address.  May contain HTML.       | 'notes'  |
-| 'latitude'  | latitude xDDDMMSS.ddd   |          |
-| 'longitude' | longitude xDDDMMSS.ddd  |          |
+| `'latitude'`  | latitude xDDDMMSS.ddd   |          |
+| `'longitude'` | longitude xDDDMMSS.ddd  |          |
+| `'zoom'`      | map zoom level  |          |
 | 'private'   | private?  0=no, 1=yes    |          |
 | list1       | unsupported,  0=no, 1=yes |
 | list2       | unsupported,  0=no, 1=yes |
