@@ -9,12 +9,9 @@ The module locationCommon.js exports the following resources:
 3. [map](https://github.com/jcobban/Genealogy/wiki/location_map) is an instance of google.maps.Map
 4. [geocoder](https://github.com/jcobban/Genealogy/wiki/location_geocoder) is an instance of google.maps.geocoder
 5. [function initMap](https://github.com/jcobban/Genealogy/wiki/location_initMap) is a function invoked once the google.maps functionality is loaded
+6. [function showMap(event)](https://github.com/jcobban/Genealogy/wiki/location_showMap) is a function to handle clicking on a button to display a map of a Location, Address, or Temple
+6. [function displayMap(latlng, locn, button)](https://github.com/jcobban/Genealogy/wiki/location_displayMap) is a function to layout and display a Google map centred on `latlng`, with location name `locn`, for the button `button`.
 6. [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/evtLocAbbrs)
-7. [function gotLocationJSON(response)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotLocationJSON)
-7. [function locationChosen(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChosen)
-7. [function templeChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-templeChanged)
-7. [function gotTempleJSON(response)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotTempleJSON)
-7. [function templeChosen(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-templeChosen)
 
 
 Next: [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged)
