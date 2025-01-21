@@ -6,6 +6,7 @@ These methods are implemented in [locationCommon.js](https://github.com/jcobban/
 
 ### Table of Contents
 
+* [evtLocAbbrs](https://github.com/jcobban/Genealogy/wiki/evtLocAbbrs)
 * [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged)
 * [function gotLocationJSON(response)](https://github.com/jcobban/Genealogy/wiki/Javascript-gotLocationJSON)
 * [function locationChosen(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChosen)
