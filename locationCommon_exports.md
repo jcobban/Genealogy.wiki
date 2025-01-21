@@ -12,4 +12,4 @@ The module locationCommon.js exports the following resources:
 6. [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/evtLocAbbrs)
 
 
-Next: [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/evtLocAbbrs)
+Next: [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged)
