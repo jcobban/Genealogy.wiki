@@ -1,6 +1,6 @@
 # class Boundary
 
-Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
+Up: [exports](https://github.com/jcobban/Genealogy/wiki/locationCommon_exports)
 
 The `class Boundary` defines how and where the boundary of a region, or a line is drawn on a map.
 
