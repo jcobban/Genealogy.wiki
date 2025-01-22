@@ -4,4 +4,4 @@ Up: [locationCommon exports](https://github.com/jcobban/Genealogy/wiki/locationC
 
 map is an instance of Google.maps.map
 
-Next: [map](https://github.com/jcobban/Genealogy/wiki/location_map)
+Next: [geocoder](https://github.com/jcobban/Genealogy/wiki/location_geocoder)
