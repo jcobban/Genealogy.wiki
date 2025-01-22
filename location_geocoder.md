@@ -4,4 +4,4 @@ Up: [locationCommon exports](https://github.com/jcobban/Genealogy/wiki/locationC
 
 geocoder is an instance of Google.maps.Geocoder for interpreting locations.
 
-Next: [geocoder](https://github.com/jcobban/Genealogy/wiki/location_geocoder)
+Next: [function initMap](https://github.com/jcobban/Genealogy/wiki/location_initMap)
