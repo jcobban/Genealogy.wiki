@@ -1,6 +1,6 @@
 # table evtLocAbbrs
 
-Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
+Up: [exports](https://github.com/jcobban/Genealogy/wiki/locationCommon_exports)
 
 The table `evtLocAbbrs` provides expansion for common abbreviations, translations for common terms in locations, and ensures standard capitalization.  It is associated with any input field which represents a location name.
 
