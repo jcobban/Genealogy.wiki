@@ -1,4 +1,4 @@
-# locationCommon geocoder
+# locationCommon.js geocoder
 
 Up: [locationCommon exports](https://github.com/jcobban/Genealogy/wiki/locationCommon_exports)
 
