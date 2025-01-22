@@ -1,8 +1,8 @@
-# exports
+# locationCommon.js exports
 
 Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
 
-The module locationCommon.js exports the following resources:
+The module `locationCommon.js` exports the following resources:
 
 1. [class Boundary](https://github.com/jcobban/Genealogy/wiki/class_Boundary) implements the behaviour of a geographic region of a linear location as displayed on a map.
 2. [table evtLocAbbrs](https://github.com/jcobban/Genealogy/wiki/evtLocAbbrs) is used for standardizing the contents of a location field
