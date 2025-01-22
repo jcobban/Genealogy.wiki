@@ -1,6 +1,6 @@
 # map
 
-Up: [Location Services](https://github.com/jcobban/Genealogy/wiki/Javascript-Location-Services)
+Up: [exports](https://github.com/jcobban/Genealogy/wiki/locationCommon_exports)
 
 map is an instance of Google.maps.map
 
