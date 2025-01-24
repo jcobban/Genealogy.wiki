@@ -10,4 +10,4 @@ Up: [locationCommon exports](https://github.com/jcobban/Genealogy/wiki/locationC
 | location     | string describing the map |
 | button       | the Button element which initiated the display |
 
-Next: [function displayMap(latLng, locationname, button)](https://github.com/jcobban/Genealogy/wiki/location_displayMap)
+Next: [function locationChanged(event)](https://github.com/jcobban/Genealogy/wiki/Javascript-locationChanged)
