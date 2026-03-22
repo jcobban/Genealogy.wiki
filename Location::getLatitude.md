@@ -6,4 +6,4 @@ This method returns the latitude of the physical location associated with the in
 
 The return value is a double-precision floating point number between -90.0 and +90.0.
 
-Next: [$location->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLongitude)
+Next: [$location->getRawLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getRawLongitude)
