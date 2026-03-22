@@ -11,6 +11,6 @@ The return value is a double-precision floating point number in the internal for
 |   DD    | is the degrees between 0 and 90                                         |
 |   MM    | is the minutes between 0 and 59                                         |
 | SS.ssss | is the seconds as floating point                                        |    
-| ------- | ----------------------------------------------------------------------- |
+
 
 Next: [$location->getLongitude()](https://github.com/jcobban/Genealogy/wiki/Location::getLongitude)
