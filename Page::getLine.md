@@ -16,11 +16,11 @@ Given that `$page` is an instance of class Page you can either:
 or
 ```php
     $line      = new CensusLine(array('Census'		=> $page['census'],
-				      'District'	=> $page['distid'],
-				      'SubDistrict'	=> $page['sdid'],
-				      'Division'	=> $page['div'],
-	                              'Page'		=> $page['pagenum'],
-	                              'Line'            => $linenum));
+                                      'District'	=> $page['distid'],
+                                      'SubDistrict'	=> $page['sdid'],
+                                      'Division'	=> $page['div'],
+                                      'Page'		=> $page['pagenum'],
+                                      'Line'            => $linenum));
     if (!$line->isExisting)
         $msg   = "$linenum is not valid. " . $line->getErrors();
 ```
